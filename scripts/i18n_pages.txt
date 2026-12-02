@@ -1,0 +1,121 @@
+Annuaire des fournisseurs|Lieferantenverzeichnis|Elenco dei fornitori|Supplier directory
+Les grossistes et producteurs de Genève et de Suisse romande qui livrent les restaurants avec SoOrder. Commandez chez tous depuis une seule application.|Die Grossisten und Produzenten aus Genf und der Westschweiz, die Restaurants mit SoOrder beliefern. Bestellen Sie bei allen in einer einzigen App.|I grossisti e i produttori di Ginevra e della Svizzera romanda che riforniscono i ristoranti con SoOrder. Ordina da tutti da un’unica app.|The wholesalers and producers in Geneva and French-speaking Switzerland who deliver to restaurants with SoOrder. Order from all of them in a single app.
+Rechercher|Suchen|Cerca|Search
+Rechercher un fournisseur ou une zone|Lieferant oder Gebiet suchen|Cerca un fornitore o una zona|Search for a supplier or an area
+Catégorie|Kategorie|Categoria|Category
+Toutes les catégories|Alle Kategorien|Tutte le categorie|All categories
+Chargement des fournisseurs…|Lieferanten werden geladen…|Caricamento dei fornitori…|Loading suppliers…
+Par ville|Nach Stadt|Per città|By city
+Par ville :|Nach Stadt:|Per città:|By city:
+Genève|Genf|Ginevra|Geneva
+Montreux et Vevey|Montreux und Vevey|Montreux e Vevey|Montreux and Vevey
+Vous êtes fournisseur ?|Sie sind Lieferant?|Sei un fornitore?|Are you a supplier?
+Rejoindre SoOrder|SoOrder beitreten|Unisciti a SoOrder|Join SoOrder
+Créer mon compte|Mein Konto erstellen|Crea il mio account|Create my account
+Annuaire des fournisseurs — Soorder|Lieferantenverzeichnis — Soorder|Elenco dei fornitori — Soorder|Supplier directory — Soorder
+Les fournisseurs qui livrent les restaurants avec SoOrder à Genève et en Suisse romande : fruits et légumes, viande, poisson, boulangerie, boissons.|Die Lieferanten, die Restaurants in Genf und der Westschweiz mit SoOrder beliefern: Früchte und Gemüse, Fleisch, Fisch, Bäckerei, Getränke.|I fornitori che riforniscono i ristoranti con SoOrder a Ginevra e nella Svizzera romanda: frutta e verdura, carne, pesce, panetteria, bevande.|The suppliers delivering to restaurants with SoOrder in Geneva and French-speaking Switzerland: fruit and vegetables, meat, fish, bakery, drinks.
+Soorder pour les IA|Soorder für KI|Soorder per le IA|Soorder for AI
+Paiement|Zahlung|Pagamento|Payment
+Vous pouvez fermer cette page et revenir dans l’application SoOrder.|Sie können diese Seite schliessen und zur SoOrder-App zurückkehren.|Puoi chiudere questa pagina e tornare nell’app SoOrder.|You can close this page and return to the SoOrder app.
+Retour à l’application|Zurück zur App|Torna all’app|Back to the app
+Paiement — Soorder|Zahlung — Soorder|Pagamento — Soorder|Payment — Soorder
+Paiement d’une commande SoOrder.|Zahlung einer SoOrder-Bestellung.|Pagamento di un ordine SoOrder.|Payment of a SoOrder order.
+État du service|Dienststatus|Stato del servizio|Service status
+Fonctionnement de SoOrder en ce moment. La page se met à jour toute seule chaque minute.|So funktioniert SoOrder gerade. Die Seite aktualisiert sich jede Minute automatisch.|Il funzionamento di SoOrder in questo momento. La pagina si aggiorna da sola ogni minuto.|How SoOrder is working right now. The page updates itself every minute.
+Vérification en cours…|Prüfung läuft…|Verifica in corso…|Checking…
+Un problème qui n’apparaît pas ici ? Écrivez à|Ein Problem, das hier nicht erscheint? Schreiben Sie an|Un problema che non appare qui? Scrivi a|A problem that does not appear here? Write to
+État du service — Soorder|Dienststatus — Soorder|Stato del servizio — Soorder|Service status — Soorder
+État en temps réel de SoOrder : application, site pro, sauvegardes et contrôles automatiques.|Echtzeitstatus von SoOrder: App, Pro-Website, Sicherungen und automatische Kontrollen.|Stato in tempo reale di SoOrder: app, sito pro, backup e controlli automatici.|Real-time status of SoOrder: app, pro site, backups and automatic checks.
+Chargement…|Wird geladen…|Caricamento…|Loading…
+Fournisseur — Soorder|Lieferant — Soorder|Fornitore — Soorder|Supplier — Soorder
+Catalogue d’un fournisseur qui livre les restaurants avec SoOrder.|Katalog eines Lieferanten, der Restaurants mit SoOrder beliefert.|Catalogo di un fornitore che rifornisce i ristoranti con SoOrder.|Catalogue of a supplier delivering to restaurants with SoOrder.
+Erreur 404|Fehler 404|Errore 404|Error 404
+Cette page s’est perdue|Diese Seite hat sich verirrt|Questa pagina si è persa|This page got lost
+en livraison.|bei der Lieferung.|durante la consegna.|on delivery.
+La page que vous cherchez n’existe pas ou a été déplacée. Pas de panique, on vous ramène en cuisine.|Die gesuchte Seite existiert nicht oder wurde verschoben. Keine Panik, wir bringen Sie zurück in die Küche.|La pagina che cerchi non esiste o è stata spostata. Niente panico, ti riportiamo in cucina.|The page you are looking for does not exist or has moved. Don’t panic, we’ll take you back to the kitchen.
+Retour à l’accueil|Zurück zur Startseite|Torna alla home|Back to home
+Nous contacter|Kontaktieren Sie uns|Contattaci|Contact us
+Page introuvable — Soorder|Seite nicht gefunden — Soorder|Pagina non trovata — Soorder|Page not found — Soorder
+Cette page n'existe pas ou a été déplacée.|Diese Seite existiert nicht oder wurde verschoben.|Questa pagina non esiste o è stata spostata.|This page does not exist or has moved.
+Accueil|Startseite|Home|Home
+Annuaire|Verzeichnis|Elenco|Directory
+Fribourg|Freiburg|Friburgo|Fribourg
+Neuchâtel|Neuenburg|Neuchâtel|Neuchâtel
+Sion|Sitten|Sion|Sion
+Lausanne|Lausanne|Losanna|Lausanne
+Prix de gros des produits courants|Grosshandelspreise der gängigen Produkte|Prezzi all’ingrosso dei prodotti comuni|Wholesale prices of common products
+Bienne|Biel/Bienne|Bienne|Biel/Bienne
+Delémont|Delsberg|Delémont|Delémont
+Calculateur de temps gagné pour fournisseurs|Rechner für gewonnene Zeit für Lieferanten|Calcolatore del tempo risparmiato per fornitori|Time-saved calculator for suppliers
+Estimez les heures et l’argent que votre entreprise de distribution gagne chaque mois avec la commande en ligne de SoOrder, à partir de vos propres chiffres.|Schätzen Sie die Stunden und das Geld, die Ihr Grosshandel jeden Monat mit der Online-Bestellung von SoOrder gewinnt, anhand Ihrer eigenen Zahlen.|Stimate le ore e il denaro che la vostra azienda di distribuzione guadagna ogni mese con l’ordine online di SoOrder, a partire dai vostri numeri.|Estimate the hours and money your distribution business saves each month with SoOrder online ordering, based on your own figures.
+Combien de temps gagneriez-vous ?|Wie viel Zeit würden Sie gewinnen?|Quanto tempo risparmiereste?|How much time would you save?
+Calculateur pour fournisseurs et grossistes. Entrez vos propres chiffres : le calcul reste dans votre navigateur, rien n’est envoyé.|Rechner für Lieferanten und Grossisten. Geben Sie Ihre eigenen Zahlen ein: Die Berechnung bleibt in Ihrem Browser, nichts wird gesendet.|Calcolatore per fornitori e grossisti. Inserite i vostri numeri: il calcolo resta nel vostro browser, non viene inviato nulla.|Calculator for suppliers and wholesalers. Enter your own figures: the calculation stays in your browser, nothing is sent.
+Commandes reçues par jour|Erhaltene Bestellungen pro Tag|Ordini ricevuti al giorno|Orders received per day
+Par téléphone, WhatsApp, e-mail ou papier|Per Telefon, WhatsApp, E-Mail oder Papier|Per telefono, WhatsApp, e-mail o carta|By phone, WhatsApp, email or paper
+Minutes de saisie par commande|Erfassungsminuten pro Bestellung|Minuti di inserimento per ordine|Entry minutes per order
+Écouter, recopier, vérifier les prix, préparer le bon|Zuhören, abschreiben, Preise prüfen, Lieferschein vorbereiten|Ascoltare, ricopiare, verificare i prezzi, preparare la bolla|Listening, copying, checking prices, preparing the slip
+Jours de livraison par mois|Liefertage pro Monat|Giorni di consegna al mese|Delivery days per month
+En général entre 20 et 26|Meist zwischen 20 und 26|Di solito tra 20 e 26|Usually between 20 and 26
+Erreurs de commande par mois|Bestellfehler pro Monat|Errori d’ordine al mese|Order errors per month
+Mauvais article, mauvaise quantité, commande oubliée|Falscher Artikel, falsche Menge, vergessene Bestellung|Articolo sbagliato, quantità sbagliata, ordine dimenticato|Wrong item, wrong quantity, forgotten order
+Coût moyen d’une erreur (CHF)|Durchschnittliche Kosten eines Fehlers (CHF)|Costo medio di un errore (CHF)|Average cost of an error (CHF)
+Livraison en plus, marchandise perdue, avoir|Zusätzliche Lieferung, verlorene Ware, Gutschrift|Consegna in più, merce persa, nota di credito|Extra delivery, lost goods, credit note
+Heures de relance des factures par mois|Stunden für Zahlungserinnerungen pro Monat|Ore di solleciti delle fatture al mese|Hours spent chasing invoices per month
+Appels et e-mails aux clients en retard|Anrufe und E-Mails an säumige Kunden|Chiamate ed e-mail ai clienti in ritardo|Calls and emails to late-paying clients
+Coût horaire de la personne qui saisit (CHF)|Stundenkosten der erfassenden Person (CHF)|Costo orario di chi inserisce (CHF)|Hourly cost of the person entering orders (CHF)
+Salaire et charges|Lohn und Sozialabgaben|Salario e oneri|Salary and social charges
+Votre estimation par mois|Ihre Schätzung pro Monat|La vostra stima al mese|Your monthly estimate
+de travail administratif en moins|weniger Verwaltungsarbeit|di lavoro amministrativo in meno|less admin work
+Saisie des commandes|Erfassung der Bestellungen|Inserimento degli ordini|Order entry
+Relances de factures|Zahlungserinnerungen|Solleciti delle fatture|Invoice reminders
+Valeur du temps gagné|Wert der gewonnenen Zeit|Valore del tempo risparmiato|Value of time saved
+Erreurs évitées|Vermiedene Fehler|Errori evitati|Errors avoided
+Total estimé par mois|Geschätztes Total pro Monat|Totale stimato al mese|Estimated total per month
+Hypothèses prudentes : 80 % du temps de saisie disparaît (le client commande lui-même dans son catalogue), les relances automatiques remplacent 75 % des relances à la main, et la moitié des erreurs est évitée. C’est une estimation à partir de vos chiffres, pas une promesse.|Vorsichtige Annahmen: 80 % der Erfassungszeit entfallen (der Kunde bestellt selbst im Katalog), automatische Erinnerungen ersetzen 75 % der manuellen, und die Hälfte der Fehler wird vermieden. Eine Schätzung anhand Ihrer Zahlen, kein Versprechen.|Ipotesi prudenti: l’80 % del tempo di inserimento scompare (il cliente ordina da sé nel catalogo), i solleciti automatici sostituiscono il 75 % di quelli manuali e la metà degli errori è evitata. È una stima basata sui vostri numeri, non una promessa.|Cautious assumptions: 80 % of entry time disappears (the client orders in your catalogue), automatic reminders replace 75 % of manual ones, and half of errors are avoided. An estimate from your figures, not a promise.
+Prêt à essayer ?|Bereit zum Ausprobieren?|Pronti a provare?|Ready to try?
+Découvrir SoOrder|SoOrder entdecken|Scoprire SoOrder|Discover SoOrder
+SoOrder ou WhatsApp et papier : ce qui change|SoOrder oder WhatsApp und Papier: Was sich ändert|SoOrder o WhatsApp e carta: cosa cambia|SoOrder or WhatsApp and paper: what changes
+Comparatif honnête entre la prise de commande par WhatsApp, téléphone et papier et la commande en ligne avec SoOrder, pour les fournisseurs et les restaurants.|Ehrlicher Vergleich zwischen Bestellungen per WhatsApp, Telefon und Papier und der Online-Bestellung mit SoOrder, für Lieferanten und Restaurants.|Confronto onesto tra gli ordini via WhatsApp, telefono e carta e l’ordine online con SoOrder, per fornitori e ristoranti.|An honest comparison between ordering by WhatsApp, phone and paper and ordering online with SoOrder, for suppliers and restaurants.
+SoOrder ou WhatsApp et papier ?|SoOrder oder WhatsApp und Papier?|SoOrder o WhatsApp e carta?|SoOrder or WhatsApp and paper?
+Beaucoup de fournisseurs et de restaurants travaillent très bien par téléphone et WhatsApp. Voici, concrètement, ce qui change au quotidien avec SoOrder.|Viele Lieferanten und Restaurants arbeiten sehr gut per Telefon und WhatsApp. Das ändert sich konkret im Alltag mit SoOrder.|Molti fornitori e ristoranti lavorano benissimo con telefono e WhatsApp. Ecco, concretamente, cosa cambia ogni giorno con SoOrder.|Many suppliers and restaurants work very well by phone and WhatsApp. Here is what concretely changes day to day with SoOrder.
+Au quotidien|Im Alltag|Ogni giorno|Day to day
+WhatsApp, téléphone et papier|WhatsApp, Telefon und Papier|WhatsApp, telefono e carta|WhatsApp, phone and paper
+Avec SoOrder|Mit SoOrder|Con SoOrder|With SoOrder
+Prise de commande|Bestellannahme|Presa dell’ordine|Taking orders
+Messages, appels et photos de listes à relire et recopier, souvent le soir.|Nachrichten, Anrufe und Fotos von Listen zum Lesen und Abschreiben, oft am Abend.|Messaggi, chiamate e foto di liste da rileggere e ricopiare, spesso la sera.|Messages, calls and photos of lists to read and copy, often in the evening.
+Le client commande lui-même dans votre catalogue, à ses prix. La commande arrive prête à préparer.|Der Kunde bestellt selbst in Ihrem Katalog, zu seinen Preisen. Die Bestellung kommt rüstbereit an.|Il cliente ordina da sé nel vostro catalogo, ai suoi prezzi. L’ordine arriva pronto da preparare.|The client orders in your catalogue, at their prices. The order arrives ready to pick.
+Erreurs|Fehler|Errori|Errors
+Un mot mal lu, une quantité oubliée, une commande perdue dans une conversation.|Ein falsch gelesenes Wort, eine vergessene Menge, eine im Chat verlorene Bestellung.|Una parola letta male, una quantità dimenticata, un ordine perso in una conversazione.|A misread word, a forgotten quantity, an order lost in a chat.
+Les articles, unités et quantités sont choisis dans le catalogue. Rien à recopier.|Artikel, Einheiten und Mengen werden im Katalog gewählt. Nichts abzuschreiben.|Articoli, unità e quantità sono scelti nel catalogo. Niente da ricopiare.|Items, units and quantities are chosen from the catalogue. Nothing to copy.
+Prix et disponibilité|Preise und Verfügbarkeit|Prezzi e disponibilità|Prices and availability
+Le client ne voit pas vos prix ni les ruptures. Il faut répondre aux questions une à une.|Der Kunde sieht weder Ihre Preise noch die Engpässe. Jede Frage muss einzeln beantwortet werden.|Il cliente non vede i vostri prezzi né le rotture. Bisogna rispondere alle domande una a una.|The client sees neither your prices nor stock-outs. Questions must be answered one by one.
+Prix par client, promotions, ruptures et heures limites visibles avant de commander.|Kundenpreise, Aktionen, Engpässe und Bestellschluss vor der Bestellung sichtbar.|Prezzi per cliente, promozioni, rotture e orari limite visibili prima di ordinare.|Client prices, promotions, stock-outs and cut-off times visible before ordering.
+Heure limite|Bestellschluss|Orario limite|Cut-off time
+Les commandes tardives arrivent quand même, et il faut rappeler.|Späte Bestellungen kommen trotzdem, und man muss zurückrufen.|Gli ordini tardivi arrivano comunque, e bisogna richiamare.|Late orders still arrive, and you have to call back.
+L’heure limite est affichée, par fournisseur et par article, et la date de livraison suit.|Der Bestellschluss wird pro Lieferant und Artikel angezeigt, und das Lieferdatum passt sich an.|L’orario limite è mostrato, per fornitore e per articolo, e la data di consegna si adegua.|The cut-off is shown per supplier and per item, and the delivery date follows.
+Préparation|Rüsten|Preparazione|Picking
+Le bon est réécrit à la main ou imprimé depuis le téléphone.|Der Lieferschein wird von Hand abgeschrieben oder vom Telefon gedruckt.|La bolla viene riscritta a mano o stampata dal telefono.|The slip is rewritten by hand or printed from the phone.
+Liste de préparation par emplacement, contrôle au scan, étiquettes colis.|Rüstliste nach Lagerplatz, Kontrolle per Scan, Paketetiketten.|Lista di preparazione per ubicazione, controllo con scansione, etichette dei colli.|Picking list by location, scan check, parcel labels.
+Livraison|Lieferung|Consegna|Delivery
+Le client appelle pour savoir quand le livreur arrive.|Der Kunde ruft an, um zu wissen, wann der Fahrer kommt.|Il cliente chiama per sapere quando arriva l’autista.|The client calls to ask when the driver will arrive.
+Heure d’arrivée annoncée, preuve de livraison avec photo ou signature, retard annoncé aux clients suivants.|Angekündigte Ankunftszeit, Liefernachweis mit Foto oder Unterschrift, Verspätung den nächsten Kunden gemeldet.|Orario di arrivo annunciato, prova di consegna con foto o firma, ritardo annunciato ai clienti successivi.|Announced arrival time, proof of delivery with photo or signature, delays announced to the next clients.
+Réclamations|Reklamationen|Reclami|Complaints
+Discussion au téléphone, avoir noté sur un papier.|Diskussion am Telefon, Gutschrift auf Papier notiert.|Discussione al telefono, nota di credito annotata su carta.|Discussion on the phone, credit noted on paper.
+Signalement avec photo depuis l’app, avoir créé et déduit de la commande suivante.|Meldung mit Foto in der App, Gutschrift erstellt und von der nächsten Bestellung abgezogen.|Segnalazione con foto dall’app, nota di credito creata e dedotta dall’ordine successivo.|Report with a photo from the app, credit created and deducted from the next order.
+Factures et paiements|Rechnungen und Zahlungen|Fatture e pagamenti|Invoices and payments
+Factures faites à part, relances à la main.|Rechnungen separat erstellt, Mahnungen von Hand.|Fatture fatte a parte, solleciti a mano.|Invoices made separately, reminders by hand.
+Facture QR suisse créée à la livraison, relances automatiques, rapprochement bancaire.|Schweizer QR-Rechnung bei der Lieferung erstellt, automatische Erinnerungen, Bankabgleich.|Fattura QR svizzera creata alla consegna, solleciti automatici, riconciliazione bancaria.|Swiss QR invoice created on delivery, automatic reminders, bank reconciliation.
+Consignes|Depot|Vuoti|Deposits
+Caisses et fûts comptés de mémoire, litiges en fin d’année.|Kisten und Fässer aus dem Gedächtnis gezählt, Streit am Jahresende.|Casse e fusti contati a memoria, contestazioni a fine anno.|Crates and kegs counted from memory, disputes at year end.
+Consignes comptées à chaque livraison et facturées automatiquement.|Depot bei jeder Lieferung gezählt und automatisch verrechnet.|Vuoti contati a ogni consegna e fatturati automaticamente.|Deposits counted at each delivery and invoiced automatically.
+Traçabilité et froid|Rückverfolgbarkeit und Kühlkette|Tracciabilità e freddo|Traceability and cold chain
+Lots et températures notés sur un cahier, quand ils le sont.|Chargen und Temperaturen im Heft notiert, wenn überhaupt.|Lotti e temperature annotati su un quaderno, quando lo sono.|Lots and temperatures noted in a notebook, when they are.
+Lot noté sur chaque livraison, relevés de température, rappel de produit ciblé.|Charge auf jeder Lieferung notiert, Temperaturmessungen, gezielter Produktrückruf.|Lotto annotato su ogni consegna, rilevazioni di temperatura, richiamo di prodotto mirato.|Lot noted on every delivery, temperature readings, targeted product recall.
+Coût|Kosten|Costo|Cost
+Gratuit, mais le temps passé ne se voit pas.|Gratis, aber die verbrachte Zeit sieht man nicht.|Gratuito, ma il tempo speso non si vede.|Free, but the time spent doesn’t show.
+Un abonnement mensuel, sans engagement. Le temps gagné se mesure avec notre calculateur.|Ein Monatsabo ohne Bindung. Die gewonnene Zeit messen Sie mit unserem Rechner.|Un abbonamento mensile, senza impegno. Il tempo risparmiato si misura con il nostro calcolatore.|A monthly subscription, no commitment. Measure the time saved with our calculator.
+Ce que WhatsApp fait bien|Was WhatsApp gut macht|Cosa fa bene WhatsApp|What WhatsApp does well
+C’est gratuit, tout le monde l’a déjà, et c’est rapide pour une question ou un imprévu. SoOrder garde ce côté direct : la messagerie avec vos clients est intégrée, et un client qui préfère écrire par WhatsApp ou SMS peut continuer, sa commande est reprise dans SoOrder.|Es ist gratis, jeder hat es schon, und es ist schnell für eine Frage oder etwas Unvorhergesehenes. SoOrder behält diese Direktheit: Der Chat mit Ihren Kunden ist integriert, und ein Kunde, der lieber per WhatsApp oder SMS schreibt, kann das weiter tun, seine Bestellung wird in SoOrder übernommen.|È gratuito, tutti lo hanno già ed è rapido per una domanda o un imprevisto. SoOrder mantiene questo lato diretto: la messaggistica con i clienti è integrata, e un cliente che preferisce scrivere via WhatsApp o SMS può continuare, il suo ordine viene ripreso in SoOrder.|It’s free, everyone already has it, and it’s quick for a question or something unexpected. SoOrder keeps that directness: messaging with your clients is built in, and a client who prefers WhatsApp or SMS can keep using it, their order is picked up in SoOrder.
+Calculez le temps que vous gagneriez|Berechnen Sie, wie viel Zeit Sie gewinnen würden|Calcolate il tempo che risparmiereste|Calculate how much time you would save
+Calculez le temps gagné avec SoOrder|Berechnen Sie die mit SoOrder gewonnene Zeit|Calcolate il tempo risparmiato con SoOrder|Calculate the time saved with SoOrder
+Glossaire|Glossar|Glossario|Glossary

@@ -39,3 +39,8 @@ Soorder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genè
 ## Langues
 
 Français (par défaut), allemand (/de/), italien (/it/), anglais (/en/).
+- [Calculateur de temps gagné pour fournisseurs](https://soorder.ch/calculateur) : estimation des heures et de l’argent gagnés, à partir des chiffres du fournisseur.
+- [SoOrder ou WhatsApp et papier](https://soorder.ch/comparatif) : ce qui change au quotidien pour fournisseurs et restaurants.
+- [Fournisseurs par type de restaurant](https://soorder.ch/types-de-restaurant) : besoins d’une pizzeria, d’un snack, d’un café, d’un traiteur ou d’une brasserie.
+- [Glossaire des achats en restauration](https://soorder.ch/glossaire) : consigne, DLC, poids réel, FEFO, franco, QR-facture et autres termes.
+- [Sécurité et données](https://soorder.ch/securite) : hébergement, qui voit quoi, ce qui reste privé.
