@@ -119,3 +119,10 @@ C’est gratuit, tout le monde l’a déjà, et c’est rapide pour une question
 Calculez le temps que vous gagneriez|Berechnen Sie, wie viel Zeit Sie gewinnen würden|Calcolate il tempo che risparmiereste|Calculate how much time you would save
 Calculez le temps gagné avec SoOrder|Berechnen Sie die mit SoOrder gewonnene Zeit|Calcolate il tempo risparmiato con SoOrder|Calculate the time saved with SoOrder
 Glossaire|Glossar|Glossario|Glossary
+Modèles gratuits|Kostenlose Vorlagen|Modelli gratuiti|Free templates
+Devenir fournisseur|Lieferant werden|Diventare fornitore|Become a supplier
+Par spécialité :|Nach Spezialität:|Per specialità:|By speciality:
+bio|Bio|bio|organic
+halal|Halal|halal|halal
+locaux|lokal|locali|local
+sans gluten|glutenfrei|senza glutine|gluten-free

@@ -64,6 +64,53 @@ STYLE = """
 .who th,.who td{text-align:left;vertical-align:top;padding:13px 12px;border-bottom:1px solid #e7e9e8;line-height:1.55}
 .who thead th{font-size:14px;color:#5f6661;font-weight:700;border-bottom:2px solid #000}
 .who td:first-child{font-weight:700;width:18%}
+.sup-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:start}
+.sup-form{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:26px;border:1px solid #e7e9e8;border-radius:20px}
+.sup-form .full{grid-column:1/-1}
+.sup-form label{display:block;font-size:14px;font-weight:600;margin:0 0 6px}
+.sup-form input,.sup-form select,.sup-form textarea{box-sizing:border-box;width:100%;min-height:46px;border:1.5px solid #e7e9e8;border-radius:12px;padding:10px 12px;font:inherit;font-size:16px;background:#fff}
+.sup-form textarea{min-height:90px;resize:vertical}
+.sup-form input:focus,.sup-form select:focus,.sup-form textarea:focus{outline:none;border-color:#000}
+.sup-form button{justify-self:start}
+.sup-form .fine{font-size:13px;color:#5f6661;margin:0}
+.sup-side h2{margin:0 0 12px;font-size:20px;font-weight:800}
+.sup-side ul{margin:0 0 28px;padding-left:18px;font-size:16px;line-height:1.7;color:#3d4440}
+.sup-side ol{margin:0;padding-left:20px;font-size:16px;line-height:1.7;color:#3d4440}
+.qa{max-width:760px}
+.qa details{border-top:1px solid #e7e9e8;padding:18px 0}
+.qa summary{cursor:pointer;font-size:18px;font-weight:700;list-style-position:outside}
+.qa details p{margin:10px 0 0;font-size:16px;line-height:1.7;color:#3d4440}
+.tpl{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.tpl-card{padding:26px;border:1px solid #e7e9e8;border-radius:18px;display:flex;flex-direction:column;gap:10px}
+.tpl-card h2{margin:0;font-size:21px;font-weight:800}
+.tpl-card p{margin:0;font-size:15px;line-height:1.65;color:#3d4440}
+.tpl-card .btn-black{align-self:flex-start;margin-top:6px}
+.hiw h2.hiw-h{margin:44px 0 18px;font-size:26px;font-weight:800}
+.hiw-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:36px;align-items:center;margin-bottom:28px}
+.hiw-steps{margin:0;padding:0;list-style:none;counter-reset:s}
+.hiw-steps li{counter-increment:s;position:relative;padding:0 0 20px 46px}
+.hiw-steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:#000;color:#fff;font-weight:800;font-size:15px;display:flex;align-items:center;justify-content:center}
+.hiw-steps h3{margin:2px 0 6px;font-size:18px;font-weight:800}
+.hiw-steps p{margin:0;font-size:15.5px;line-height:1.65;color:#3d4440}
+.hiw-shots{display:flex;gap:14px;justify-content:center}
+.hiw-shots figure{margin:0;flex:1;max-width:260px}
+.hiw-shots.wide figure{max-width:none}
+.hiw-shots img{width:100%;height:auto;border-radius:18px;border:1px solid #e7e9e8;display:block}
+.hiw-shots figcaption{font-size:12.5px;color:#5f6661;margin-top:6px;text-align:center}
+.chain{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:26px 34px;max-width:960px}
+.chain h2{margin:0 0 6px;font-size:19px;font-weight:800}
+.chain p{margin:0;font-size:15.5px;line-height:1.65;color:#3d4440}
+.adv-list{display:grid;gap:16px;max-width:760px}
+.adv-card{display:block;padding:24px;border:1px solid #e7e9e8;border-radius:18px;color:inherit;text-decoration:none}
+.adv-card:hover{border-color:#000}
+.adv-card h2{margin:0 0 8px;font-size:21px;font-weight:800}
+.adv-card p{margin:0;font-size:15.5px;line-height:1.65;color:#3d4440}
+.adv-card time,.art time{font-size:13px;color:#5f6661}
+.art{max-width:720px}
+.art h2{margin:34px 0 10px;font-size:22px;font-weight:800}
+.art p{margin:0 0 12px;font-size:17px;line-height:1.75;color:#2b302d}
+@media (max-width:860px){.hiw-row{grid-template-columns:minmax(0,1fr)}.hiw-shots{flex-wrap:wrap}}
+@media (max-width:860px){.sup-grid{grid-template-columns:minmax(0,1fr)}.sup-form{grid-template-columns:1fr;padding:18px}}
 @media (max-width:860px){.ty-cols,.sec-list{grid-template-columns:minmax(0,1fr)}.who thead{display:none}.who tr{display:block;border-bottom:1px solid #e7e9e8;padding:8px 0}.who td{display:block;border:0;padding:4px 0;width:auto}.who td:first-child{width:auto}}
 @media (max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}.calc-out{position:static}.vs-table td:first-child{width:auto}.vs-table thead{display:none}.vs-table tr{display:block;border-bottom:1px solid #e7e9e8;padding:8px 0}.vs-table td{display:block;border:0;padding:6px 0}.vs-table td:last-child{padding:8px 10px;border-radius:10px}}
 """
@@ -151,7 +198,7 @@ page('/comparatif', 'SoOrder ou WhatsApp et papier : ce qui change | Soorder', '
 # --- Types de restaurant, glossaire, sécurité (contenu dans pages_content.py, quatre langues) ---
 import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from pages_content import UI, TYPES, CAT_NAMES, GLOSSARY, SECURITY
+from pages_content import UI, TYPES, CAT_NAMES, GLOSSARY, SECURITY, UI2, CLIENT_RANGES, CLIENT_RANGES_TR, SUP_FAQ, TEMPLATES, UI3, SPECIALTIES, ARTICLES
 gen = []  # lignes fr|de|it|en pour build_i18n.py
 def tr(key_fn):
   vals = [key_fn(l) for l in ('fr', 'de', 'it', 'en')]
@@ -185,6 +232,81 @@ page('/securite', u('sec_title') + ' | Soorder', u('sec_desc'),
      f'<div class="pg-head"><h1>{u("sec_h1")}</h1><p>{u("sec_intro")}</p></div>\n<div class="sec-list">{secs}</div>\n'
      f'<h2 class="ty-sub">{u("who")}</h2><table class="who"><thead><tr><th>{u("col_who")}</th><th>{u("col_sees")}</th><th>{u("col_not")}</th></tr></thead><tbody>{rows}</tbody></table>\n'
      f'<p style="margin:26px 0 0;font-size:16px"><a href="/confidentialite" style="text-decoration:underline">{u("policy")}</a></p>\n' + CTA2())
+# --- Devenir fournisseur ---
+u2 = lambda k: tr(lambda l: UI2[l][k])
+opts = ''.join(f'<option>{tr(lambda l, i=i: (CLIENT_RANGES if l == "fr" else CLIENT_RANGES_TR[l])[i])}</option>' for i in range(len(CLIENT_RANGES)))
+inp = lambda i, k, typ='text', req=True, extra='': f'<div><label for="{i}">{u2(k)}</label><input id="{i}" name="{i}" type="{typ}"{" required" if req else ""}{extra}></div>'
+form = (f'<form class="sup-form" action="https://formspree.io/f/mdavkvna" method="POST">'
+  '<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">'
+  '<input type="hidden" name="_subject" value="Demande fournisseur depuis soorder.ch">'
+  + inp('entreprise', 'f_company', extra=' autocomplete="organization"') + inp('nom', 'f_name', extra=' autocomplete="name"')
+  + inp('telephone', 'f_phone', 'tel', extra=' autocomplete="tel"') + inp('email', 'f_email', 'email', extra=' autocomplete="email"')
+  + inp('ville', 'f_city', extra=' autocomplete="address-level2"')
+  + f'<div><label for="clients">{u2("f_clients")}</label><select id="clients" name="clients"><option value="">{u2("f_choose")}</option>{opts}</select></div>'
+  + f'<div class="full"><label for="produits">{u2("f_products")}</label><input id="produits" name="produits" type="text" required placeholder="{u2("f_products_ph")}"></div>'
+  + f'<div class="full"><label for="message">{u2("f_msg")}</label><textarea id="message" name="message" maxlength="1000"></textarea></div>'
+  + f'<button type="submit" class="btn-black full">{u2("f_send")}</button>'
+  + f'<p class="fine full"><a href="/confidentialite" style="text-decoration:underline">{u2("f_privacy")}</a></p>'
+  + f'<p data-msg="ok" hidden>{u2("f_ok")}</p><p data-msg="err" hidden>{u2("f_err")}</p><p data-msg="sending" hidden>{u2("f_sending")}</p>'
+  + '</form>')
+why = ''.join(f'<li>{tr(lambda l, i=i: UI2[l]["why"][i])}</li>' for i in range(len(UI2['fr']['why'])))
+steps = ''.join(f'<li>{tr(lambda l, i=i: UI2[l]["steps"][i])}</li>' for i in range(len(UI2['fr']['steps'])))
+page('/devenir-fournisseur', u2('sup_title') + ' | Soorder', u2('sup_desc'),
+     f'<div class="pg-head"><h1>{u2("sup_h1")}</h1><p>{u2("sup_intro")}</p></div>\n<div class="sup-grid"><div class="sup-side"><h2>{u2("sup_why")}</h2><ul>{why}</ul><h2>{u2("sup_steps")}</h2><ol>{steps}</ol></div>{form}</div>',
+     '\n<script src="/assets/form.js" defer></script>')
+
+# --- Questions des fournisseurs ---
+qa = ''.join(f'<details><summary>{tr(lambda l, i=i: SUP_FAQ[l][i][0])}</summary><p>{tr(lambda l, i=i: SUP_FAQ[l][i][1])}</p></details>' for i in range(len(SUP_FAQ['fr'])))
+page('/questions-fournisseurs', u2('faq_title') + ' | Soorder', u2('faq_desc'),
+     f'<div class="pg-head"><h1>{u2("faq_h1")}</h1><p>{u2("faq_intro")}</p></div>\n<div class="qa">{qa}</div>\n'
+     f'<div class="pg-cta"><a href="/devenir-fournisseur" class="btn-black">{u2("faq_cta")}</a><a href="/fournisseurs" class="btn-line">{tr(lambda l: {"fr": "Page Fournisseurs", "de": "Seite Lieferanten", "it": "Pagina Fornitori", "en": "Suppliers page"}[l])}</a></div>')
+
+# --- Modèles gratuits ---
+cards = ''.join(f'<div class="tpl-card"><h2>{tr(lambda l, c=c: c[l][0])}</h2><p>{tr(lambda l, c=c: c[l][1])}</p><p><b>{u2("tpl_soorder")}</b> {tr(lambda l, c=c: c[l][2])}</p><a class="btn-black" href="/modeles/{tid}-fr.pdf" download>{u2("tpl_dl")}</a></div>' for tid, c in TEMPLATES)
+page('/modeles-gratuits', u2('tpl_title') + ' | Soorder', u2('tpl_desc'),
+     f'<div class="pg-head"><h1>{u2("tpl_h1")}</h1><p>{u2("tpl_intro")}</p></div>\n<div class="tpl">{cards}</div>\n' + CTA2())
+
+# --- Comment ça marche ---
+u3 = lambda k: tr(lambda l: UI3[l][k])
+def steps3(key):
+  return '<ol class="hiw-steps">' + ''.join(f'<li><h3>{tr(lambda l, i=i: UI3[l][key][i][0])}</h3><p>{tr(lambda l, i=i: UI3[l][key][i][1])}</p></li>' for i in range(3)) + '</ol>'
+fig = lambda src, alt: f'<figure><img src="/assets/ecrans/{src}.webp" alt="{u3(alt)}" loading="lazy" width="780" height="1560"><figcaption>{u3("example")}</figcaption></figure>'
+figw = lambda src, alt: f'<figure><img src="/assets/ecrans/{src}.webp" alt="{u3(alt)}" loading="lazy" width="2560" height="1600"><figcaption>{u3("example")}</figcaption></figure>'
+page('/comment-ca-marche', u3('how_title') + ' | Soorder', u3('how_desc'),
+     f'<div class="pg-head"><h1>{u3("how_h1")}</h1><p>{u3("how_intro")}</p></div>\n<div class="hiw">'
+     f'<h2 class="hiw-h">{u3("resto")}</h2><div class="hiw-row">{steps3("r_steps")}<div class="hiw-shots">{fig("app-catalogue", "alt_cat")}{fig("app-panier", "alt_cart")}</div></div>'
+     f'<h2 class="hiw-h">{u3("sup")}</h2><div class="hiw-row">{steps3("s_steps")}<div class="hiw-shots wide">{figw("pro-commandes", "alt_orders")}</div></div></div>\n' + CTA2())
+
+# --- Annuaire par spécialité ---
+spec_links = lambda cur: ''.join(f'<a href="/{sl}">{tr(lambda l, c=c: c[l][0])}</a>' for sl, _, c in SPECIALTIES if sl != cur) + f'<a href="/annuaire">{u3("all_dir")}</a>'
+for sl, key, c in SPECIALTIES:
+  name = tr(lambda l, c=c: c[l][0]); intro = tr(lambda l, c=c: c[l][1])
+  page('/' + sl, name + ' | Soorder', intro,
+       f'<div class="pg-head"><h1>{name}</h1><p>{intro}</p></div>\n<div id="dir" class="dir" aria-live="polite" data-spec="{key}"><p class="dir-empty">Chargement des fournisseurs…</p></div>\n'
+       f'<h2 class="ty-sub">{u3("spec_see")}</h2><div class="ty-links">{spec_links(sl)}</div>\n' + CTA2(),
+       '\n<script src="/assets/annuaire.js" defer></script>')
+
+# --- Chaînes et cuisines centrales ---
+items = ''.join(f'<div><h2>{tr(lambda l, i=i: UI3[l]["chain_items"][i][0])}</h2><p>{tr(lambda l, i=i: UI3[l]["chain_items"][i][1])}</p></div>' for i in range(len(UI3['fr']['chain_items'])))
+page('/chaines-et-cuisines-centrales', u3('chain_title') + ' | Soorder', u3('chain_desc'),
+     f'<div class="pg-head"><h1>{u3("chain_h1")}</h1><p>{u3("chain_intro")}</p></div>\n<div class="chain">{items}</div>\n'
+     f'<div class="pg-cta"><a href="mailto:contact@soorder.ch?subject=Groupe%20de%20restaurants" class="btn-black">{u3("chain_cta")}</a></div>')
+
+# --- Conseils ---
+os.makedirs(os.path.join(ROOT, 'conseils'), exist_ok=True)
+def fdate(d, l):
+  y, m, dd = d.split('-'); return f'{int(dd)}.{m}.{y}'
+cards = ''
+for slug, date, c in ARTICLES:
+  title = tr(lambda l, c=c: c[l][0]); lead = tr(lambda l, c=c: c[l][1])
+  secs = ''.join(f'<h2>{tr(lambda l, c=c, i=i: c[l][2][i][0])}</h2>' + ''.join(f'<p>{tr(lambda l, c=c, i=i, j=j: c[l][2][i][1][j])}</p>' for j in range(len(c['fr'][2][i][1]))) for i in range(len(c['fr'][2])))
+  page(f'/conseils/{slug}', title + ' | Soorder', lead,
+       f'<article class="art"><div class="pg-head"><time datetime="{date}">{fdate(date, "fr")}</time><h1>{title}</h1><p>{lead}</p></div>{secs}'
+       f'<p style="margin-top:30px"><a href="/conseils-achats" style="text-decoration:underline">{u3("back")}</a></p></article>\n' + CTA2())
+  cards += f'<a class="adv-card" href="/conseils/{slug}"><time datetime="{date}">{fdate(date, "fr")}</time><h2>{title}</h2><p>{lead}</p></a>'
+page('/conseils-achats', u3('adv_title') + ' | Soorder', u3('adv_desc'),
+     f'<div class="pg-head"><h1>{u3("adv_h1")}</h1><p>{u3("adv_intro")}</p></div>\n<div class="adv-list">{cards}</div>\n' + CTA2())
+
 seen = set(); out = []
 for g in gen:
   k = g.split('|')[0]

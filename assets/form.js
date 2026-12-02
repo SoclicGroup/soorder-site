@@ -1,7 +1,10 @@
 /* Envoi du formulaire de contact sans quitter la page. */
 (function () {
-  var M = window.SO_FORM || {};
+  var G = window.SO_FORM || {};
   document.querySelectorAll('form[action*="formspree"]').forEach(function (form) {
+    // Messages traduits posés dans le formulaire (data-msg), sinon ceux de la page
+    var M = {};
+    ['ok', 'err', 'sending'].forEach(function (k) { var el = form.querySelector('[data-msg="' + k + '"]'); M[k] = el ? el.textContent : G[k]; });
     var btn = form.querySelector('[type=submit]');
     var note = document.createElement('p');
     note.className = 'full'; note.setAttribute('role', 'status');
