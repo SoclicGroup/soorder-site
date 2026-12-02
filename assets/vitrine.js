@@ -3,6 +3,9 @@
   var T = window.SO_T || function (s) { return s; }, P = window.SO_P || function (p) { return p; };
   var box = document.getElementById('v');
   var slug = (new URLSearchParams(location.search).get('f') || '').toLowerCase();
+  // Article visé par le QR du catalogue PDF : mis en avant, avec un lien pour l'ouvrir dans l'app
+  var pid = new URLSearchParams(location.search).get('p') || '';
+  if (!/^[0-9a-f-]{36}$/.test(pid)) pid = '';
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function safeImg(u) { return /^https:\/\/roamxurdzxeokuglmiji\.supabase\.co\//.test(u || '') ? u : null; }
   function chf(n) { return 'CHF ' + Number(n).toFixed(2); }
@@ -24,13 +27,15 @@
       Object.keys(cats).sort().forEach(function (c) {
         html += '<h2 class="v-cat">' + esc(c) + '</h2><div class="v-grid">' + cats[c].map(function (p) {
           var img = safeImg(p.image);
-          return '<div class="v-p"><div class="ph"' + (img ? ' style="background-image:url(\'' + esc(img) + '\')"' : '') + '></div><div class="bd"><div class="nm">' + esc(p.name) + '</div>' +
+          var hit = pid && p.id === pid;
+          return '<div class="v-p' + (hit ? ' v-hit' : '') + '"' + (p.id ? ' id="p-' + esc(p.id) + '"' : '') + '><div class="ph"' + (img ? ' style="background-image:url(\'' + esc(img) + '\')"' : '') + '></div><div class="bd"><div class="nm">' + esc(p.name) + '</div>' +
             '<div class="sm">' + esc([p.pack, p.origin].filter(Boolean).join(', ')) + '</div>' +
-            (p.price != null ? '<div class="pr">' + chf(p.price) + T(' HT') + ' / ' + esc(p.unit) + (p.promo ? ' <span class="sm">(−' + p.promo + ' %)</span>' : '') + '</div>' : '<div class="sm">' + T('Vendu au ') + esc(p.unit) + '</div>') + '</div></div>';
+            (p.price != null ? '<div class="pr">' + chf(p.price) + T(' HT') + ' / ' + esc(p.unit) + (p.promo ? ' <span class="sm">(−' + p.promo + ' %)</span>' : '') + '</div>' : '<div class="sm">' + T('Vendu au ') + esc(p.unit) + '</div>') + (hit ? '<a class="btn-black v-app" href="soorder://produit/' + esc(p.id) + '">' + T('Ouvrir dans l’app SoOrder') + '</a>' : '') + '</div></div>';
         }).join('') + '</div>';
       });
       if (!(s.products || []).length) html += '<p class="dir-empty">' + T('Catalogue en préparation.') + '</p>';
       box.innerHTML = html;
+      if (pid) { var el = document.getElementById('p-' + pid); if (el) el.scrollIntoView({ block: 'center' }); }
     })
     .catch(function () { box.innerHTML = '<p class="dir-empty">' + T('Vitrine momentanément indisponible.') + '</p>'; });
 })();

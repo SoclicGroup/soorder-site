@@ -4,7 +4,7 @@
   var URL = 'https://roamxurdzxeokuglmiji.supabase.co/functions/v1/public-directory';
   var box = document.getElementById('dir'), q = document.getElementById('dir-q'), cat = document.getElementById('dir-cat');
   // Pages par ville ou par catégorie : filtre fixé par la page
-  var fCat = (box.getAttribute('data-cat') || '').split(',').filter(Boolean), fZone = box.getAttribute('data-zone') || '', fNpa = (box.getAttribute('data-npa') || '').split(',').filter(Boolean);
+  var fSpec = box.getAttribute('data-spec') || '', fCat = (box.getAttribute('data-cat') || '').split(',').filter(Boolean), fZone = box.getAttribute('data-zone') || '', fNpa = (box.getAttribute('data-npa') || '').split(',').filter(Boolean);
   var all = [];
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function norm(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
@@ -14,6 +14,7 @@
     var t = q ? norm(q.value.trim()) : '', c = cat ? cat.value : '';
     var list = all.filter(function (s) {
       if (c && s.category !== c) return false;
+      if (fSpec && (s.specs || []).indexOf(fSpec) < 0) return false;
       if (fCat.length && !fCat.some(function (k) { return norm(s.category).indexOf(k) >= 0; })) return false;
       if (fZone) {
         var zs = (s.zones || []).map(norm), city = norm(fZone).split(' et ');
@@ -23,7 +24,7 @@
       if (!t) return true;
       return norm(s.name + ' ' + (s.category || '') + ' ' + (s.zones || []).join(' ')).indexOf(t) >= 0;
     });
-    if (!list.length) { box.innerHTML = '<p class="dir-empty">' + (fCat.length || fZone ? T('Pas encore de fournisseur référencé ici.') + ' <a href="' + P('/annuaire') + '" style="text-decoration:underline">' + T('Voir tous les fournisseurs') + '</a>, ' + T('ou invitez le vôtre depuis l’app.') : all.length ? T('Aucun fournisseur ne correspond à votre recherche.') : T('Les premiers fournisseurs arrivent bientôt.')) + '</p>'; return; }
+    if (!list.length) { box.innerHTML = '<p class="dir-empty">' + (fCat.length || fZone || fSpec ? T('Pas encore de fournisseur référencé ici.') + ' <a href="' + P('/annuaire') + '" style="text-decoration:underline">' + T('Voir tous les fournisseurs') + '</a>, ' + T('ou invitez le vôtre depuis l’app.') : all.length ? T('Aucun fournisseur ne correspond à votre recherche.') : T('Les premiers fournisseurs arrivent bientôt.')) + '</p>'; return; }
     box.innerHTML = list.map(function (s) {
       var cover = safeImg(s.cover), logo = safeImg(s.logo);
       var meta = [];

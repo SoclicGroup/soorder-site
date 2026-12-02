@@ -33,7 +33,7 @@
       ' livre les restaurants': ' beliefert Restaurants', ' depuis ': ' ab ', '. Catalogue et commande en ligne sur SoOrder.': '. Katalog und Online-Bestellung auf SoOrder.',
       'basé à ': 'mit Sitz in ', 'livre ': 'liefert nach ', 'Commande avant ': 'Bestellung bis ', ' pour le lendemain': ' für den Folgetag', 'minimum ': 'Minimum ',
       'livraison offerte dès ': 'Gratislieferung ab ', 'Commander sur SoOrder': 'Auf SoOrder bestellen', 'Site web': 'Website', 'Vendu au ': 'Verkauft pro ',
-      'Catalogue en préparation.': 'Katalog in Vorbereitung.', 'Vitrine momentanément indisponible.': 'Schaufenster momentan nicht verfügbar.',
+      'Catalogue en préparation.': 'Katalog in Vorbereitung.', 'Ouvrir dans l’app SoOrder': 'In der SoOrder-App öffnen', 'Vitrine momentanément indisponible.': 'Schaufenster momentan nicht verfügbar.',
     },
     it: {
       'Aucun prix publié pour ce produit pour le moment.': 'Nessun prezzo pubblicato per questo prodotto per il momento.', 'Le moins cher': 'Il più economico', 'Prix médian': 'Prezzo mediano', 'Offres comparées': 'Offerte confrontate',
@@ -66,7 +66,7 @@
       ' livre les restaurants': ' rifornisce i ristoranti', ' depuis ': ' da ', '. Catalogue et commande en ligne sur SoOrder.': '. Catalogo e ordine online su SoOrder.',
       'basé à ': 'con sede a ', 'livre ': 'consegna a ', 'Commande avant ': 'Ordine entro le ', ' pour le lendemain': ' per il giorno dopo', 'minimum ': 'minimo ',
       'livraison offerte dès ': 'consegna gratuita da ', 'Commander sur SoOrder': 'Ordina su SoOrder', 'Site web': 'Sito web', 'Vendu au ': 'Venduto a ',
-      'Catalogue en préparation.': 'Catalogo in preparazione.', 'Vitrine momentanément indisponible.': 'Vetrina momentaneamente non disponibile.',
+      'Catalogue en préparation.': 'Catalogo in preparazione.', 'Ouvrir dans l’app SoOrder': 'Apri nell’app SoOrder', 'Vitrine momentanément indisponible.': 'Vetrina momentaneamente non disponibile.',
     },
     en: {
       'Aucun prix publié pour ce produit pour le moment.': 'No prices published for this product yet.', 'Le moins cher': 'Cheapest', 'Prix médian': 'Median price', 'Offres comparées': 'Offers compared',
@@ -99,7 +99,7 @@
       ' livre les restaurants': ' delivers to restaurants', ' depuis ': ' from ', '. Catalogue et commande en ligne sur SoOrder.': '. Catalogue and online ordering on SoOrder.',
       'basé à ': 'based in ', 'livre ': 'delivers to ', 'Commande avant ': 'Order before ', ' pour le lendemain': ' for the next day', 'minimum ': 'minimum ',
       'livraison offerte dès ': 'free delivery from ', 'Commander sur SoOrder': 'Order on SoOrder', 'Site web': 'Website', 'Vendu au ': 'Sold per ',
-      'Catalogue en préparation.': 'Catalogue in preparation.', 'Vitrine momentanément indisponible.': 'Showcase temporarily unavailable.',
+      'Catalogue en préparation.': 'Catalogue in preparation.', 'Ouvrir dans l’app SoOrder': 'Open in the SoOrder app', 'Vitrine momentanément indisponible.': 'Showcase temporarily unavailable.',
     },
   };
   window.SO_T = function (s) { return (D[L] && D[L][s]) || s; };

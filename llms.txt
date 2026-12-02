@@ -44,3 +44,10 @@ Français (par défaut), allemand (/de/), italien (/it/), anglais (/en/).
 - [Fournisseurs par type de restaurant](https://soorder.ch/types-de-restaurant) : besoins d’une pizzeria, d’un snack, d’un café, d’un traiteur ou d’une brasserie.
 - [Glossaire des achats en restauration](https://soorder.ch/glossaire) : consigne, DLC, poids réel, FEFO, franco, QR-facture et autres termes.
 - [Sécurité et données](https://soorder.ch/securite) : hébergement, qui voit quoi, ce qui reste privé.
+- [Devenir fournisseur](https://soorder.ch/devenir-fournisseur) : formulaire de rappel pour les fournisseurs.
+- [Questions des fournisseurs](https://soorder.ch/questions-fournisseurs) : catalogue, prix par client, livreurs, factures, arrêt.
+- [Modèles gratuits](https://soorder.ch/modeles-gratuits) : bon de commande et registre des températures en PDF.
+- [Comment ça marche](https://soorder.ch/comment-ca-marche) : SoOrder en trois étapes pour restaurants et fournisseurs.
+- [Fournisseurs par spécialité](https://soorder.ch/fournisseurs-bio) : bio, halal, locaux, sans gluten.
+- [Chaînes et cuisines centrales](https://soorder.ch/chaines-et-cuisines-centrales) : plusieurs sites, validation, budgets, factures.
+- [Conseils achats](https://soorder.ch/conseils-achats) : un article par mois sur les achats en restauration.
