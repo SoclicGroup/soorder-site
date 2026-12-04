@@ -29,4 +29,29 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Google-CloudVertexBot
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+# Sommaire pour les assistants IA : https://soorder.ch/llms.txt
 Sitemap: https://soorder.ch/sitemap.xml

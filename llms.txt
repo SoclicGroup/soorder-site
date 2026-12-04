@@ -14,6 +14,13 @@ Soorder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genè
 - Restaurateurs : tous leurs fournisseurs dans une seule app, commande en 3 clics, suivi des livraisons en temps réel, historique des achats.
 - Fournisseurs : commandes reçues en temps réel, catalogue produits en ligne, gestion des clients, des livreurs et des ventes, visibilité avec le Top Rank Soorder.
 - Les fournisseurs préparent et livrent eux-mêmes les commandes ; Soorder transmet la commande et en assure le suivi.
+- Préparation au dépôt : bon de préparation, scanner de codes-barres, poids réel, preuve de livraison signée ou photographiée.
+- Factures, rappels automatiques des impayés et paiement par carte en ligne.
+- En option pour les fournisseurs : CRM pour les commerciaux (plan d'appels, offres de prix par lien, visites, ouverture d'un client sur place).
+- IA (modèle Claude d'Anthropic) : lecture des commandes reçues par message ou photo, offre préparée depuis un document, fiches produits complétées. Chaque proposition est validée par l'utilisateur.
+- Intégrations : Bexio, webhook signé, API pour le logiciel de gestion du fournisseur, Make et Zapier, export CSV, import Excel.
+- Langues : français, allemand, italien, anglais. TVA suisse, prix en francs.
+- Données hébergées dans l'Union européenne (Irlande). Détails sur https://soorder.ch/securite
 
 ## Tarifs
 
@@ -28,26 +35,153 @@ Soorder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genè
 
 ## Pages
 
-- [Accueil](https://soorder.ch/): présentation, fonctionnement, tarifs, FAQ, contact
-- [Restaurateurs](https://soorder.ch/restaurateurs): avantages et tarif pour les établissements
-- [Fournisseurs](https://soorder.ch/fournisseurs): avantages et tarif pour les fournisseurs
-- [Parrainage](https://soorder.ch/parrainage): commissions et inscription au programme
-- [Mentions légales](https://soorder.ch/mentions-legales)
-- [Politique de confidentialité](https://soorder.ch/confidentialite)
-- [Conditions générales d'utilisation](https://soorder.ch/cgu): abonnement mensuel sans engagement, paiement, résiliation, responsabilités
+### Pages principales
+
+- [Soorder — Commandez à tous vos fournisseurs en 3 clics](https://soorder.ch/): Soorder est l'application B2B qui connecte restaurateurs et fournisseurs en Suisse. Fruits, légumes, boissons, viandes : commandez et suivez vos livraisons depuis une seule app.
+- [Soorder pour les restaurateurs — Tous vos fournisseurs, une app](https://soorder.ch/restaurateurs): Restaurants, bars, hôtels, traiteurs : commandez à tous vos fournisseurs en 3 clics et suivez vos livraisons en temps réel. CHF 29/mois, sans engagement.
+- [Soorder pour les fournisseurs — Développez votre réseau clients](https://soorder.ch/fournisseurs): Recevez les commandes des restaurateurs en temps réel, gérez clients, livreurs et ventes, et gagnez en visibilité avec le Top Rank. CHF 59/mois.
+- [Questions des restaurateurs](https://soorder.ch/questions-restaurateurs): Prix, fournisseurs, minimum de commande, livraison, factures, plusieurs établissements, abonnement : les réponses aux questions des restaurants sur SoOrder.
+- [Comment ça marche](https://soorder.ch/comment-ca-marche): SoOrder en trois étapes, pour les restaurants et pour les fournisseurs : le catalogue, la commande, la livraison et la facture.
+- [Démo de SoOrder](https://soorder.ch/demo): Démo interactive de SoOrder sans inscription : passez une commande comme un restaurant, puis voyez ce que reçoit le fournisseur.
+- [Calculateur de temps gagné pour fournisseurs](https://soorder.ch/calculateur): Estimez les heures et l’argent que votre entreprise de distribution gagne chaque mois avec la commande en ligne de SoOrder, à partir de vos propres chiffres.
+- [SoOrder ou WhatsApp et papier : ce qui change](https://soorder.ch/comparatif): Comparatif honnête entre la prise de commande par WhatsApp, téléphone et papier et la commande en ligne avec SoOrder, pour les fournisseurs et les restaurants.
+- [Avant et après SoOrder : la commande étape par étape](https://soorder.ch/avant-apres): Téléphone, WhatsApp, e-mail ou SoOrder : comment se passent concrètement la commande, la livraison et la facture entre un restaurant et son fournisseur, étape par étape.
+- [Nouveautés](https://soorder.ch/nouveautes): Les dernières fonctions de SoOrder pour les restaurants et les fournisseurs, mois par mois.
+
+### Réponses courtes
+
+- [Réponses courtes](https://soorder.ch/reponses): Les questions que se posent restaurateurs et fournisseurs en Suisse sur la commande en ligne, chacune avec une réponse courte et concrète.
+- [Comment arrêter de prendre les commandes par WhatsApp quand on est fournisseur ?](https://soorder.ch/reponses/arreter-commandes-whatsapp): Ouvrez un catalogue en ligne où vos clients commandent eux-mêmes, puis faites-les passer un par un, sans couper WhatsApp du jour au lendemain. Les messages qui arrivent encore ne sont pas perdus : dans SoOrder, vous collez le message ou la photo, et la commande se remplit avec vos articles.
+- [Comment commander chez plusieurs fournisseurs depuis une seule application ?](https://soorder.ch/reponses/commander-plusieurs-fournisseurs): Avec SoOrder, un restaurant retrouve tous ses fournisseurs dans une seule application, chacun avec son catalogue, ses prix, son heure limite et son minimum de commande. Chaque commande part directement chez le bon fournisseur, et les factures arrivent au même endroit.
+- [Comment envoyer automatiquement les commandes de ses clients dans Bexio ?](https://soorder.ch/reponses/commandes-dans-bexio): Dans SoOrder, connectez Bexio dans Comptabilité, puis activez l’envoi des commandes dans Réglages : chaque commande confirmée crée une commande client dans Bexio, avec vos prix, la TVA et la référence SoOrder, sans doublon. En cas d’échec, SoOrder réessaie pendant deux jours et vous prévient.
+- [Comment éviter les erreurs de préparation de commandes dans un dépôt alimentaire ?](https://soorder.ch/reponses/eviter-erreurs-preparation): Préparez depuis un bon unique trié par emplacement, scannez chaque article au moment de le prendre, et pesez ce qui se vend au poids avant le départ. Dans SoOrder, le bon de préparation se fait tout seul, le scanner signale tout de suite un mauvais article, et la livraison est signée chez le client.
+- [Quel logiciel de prise de commande choisir pour un grossiste alimentaire en Suisse ?](https://soorder.ch/reponses/logiciel-commande-grossiste): Choisissez un outil où vos clients restaurants commandent eux-mêmes dans votre catalogue, avec leurs prix, votre heure limite et vos jours de livraison, et qui envoie ensuite les commandes vers votre comptabilité. En Suisse, vérifiez aussi les langues, la TVA suisse et les prix en francs.
+- [Comment donner un prix différent à chaque client restaurant ?](https://soorder.ch/reponses/prix-par-client): Dans SoOrder, chaque restaurant peut avoir ses propres prix négociés, en plus des remises par quantité valables pour tous. Le restaurant voit uniquement ses prix dans votre catalogue, jamais ceux des autres clients.
+- [Comment relancer les restaurants qui ne paient pas leurs factures ?](https://soorder.ch/reponses/relancer-factures-impayees): Le plus efficace est une relance régulière et automatique : un premier rappel poli juste après l’échéance, puis un second plus ferme, avec un lien pour payer tout de suite. Dans SoOrder, les rappels partent tout seuls après l’échéance, et le commercial reçoit une tâche quand un client reste impayé.
+- [Comment trouver un grossiste ou un fournisseur pour son restaurant à Genève ?](https://soorder.ch/reponses/trouver-fournisseur-restaurant-geneve): Partez des catégories dont vous avez besoin, puis comparez trois points pour chaque fournisseur : les jours de livraison dans votre quartier, le minimum de commande et l’heure limite pour être livré le lendemain. L’annuaire SoOrder réunit les fournisseurs qui livrent Genève avec ces conditions.
+
+### Pour les fournisseurs
+
+- [Devenir fournisseur sur SoOrder](https://soorder.ch/devenir-fournisseur): Grossistes, producteurs, boulangers, bouchers : recevez les commandes de vos restaurants clients en ligne. Laissez vos coordonnées, nous vous rappelons sous 24 heures.
+- [Questions des fournisseurs](https://soorder.ch/questions-fournisseurs): Catalogue, prix, mise en route, livreurs, factures, arrêt de l’abonnement : les réponses aux questions que posent les fournisseurs avant de passer à SoOrder.
+- [CRM pour fournisseurs](https://soorder.ch/crm-fournisseurs): Plan d’appels du matin, prospects, offres de prix suivies, visites sur la carte, objectifs : le CRM de SoOrder pour les fournisseurs et grossistes.
+- [Intégrations et API](https://soorder.ch/integrations): Bexio, webhook signé, API pour votre logiciel de gestion, Make et Zapier, paiement par carte, commandes reçues par SMS ou WhatsApp : comment SoOrder se branche sur les outils d’un fournisseur.
+- [Ce que fait l’IA dans SoOrder](https://soorder.ch/ia): Commandes lues dans un message ou une photo, offres préparées depuis une facture, fiches produits complétées, traductions : là où SoOrder utilise l’IA, et ce qui reste calculé simplement.
+- [Outils pour faire passer vos clients sur SoOrder](https://soorder.ch/outils-fournisseurs): Affichette et étiquettes avec QR code, bouton pour votre site, catalogue PDF et lien de parrainage : de quoi amener vos restaurants à commander chez vous sur SoOrder.
+- [Aperçu de votre catalogue sur SoOrder](https://soorder.ch/apercu-catalogue): Collez votre liste de prix et voyez tout de suite à quoi ressemble votre catalogue dans SoOrder, sans inscription. Rien n’est envoyé.
+- [SoOrder pour les fiduciaires](https://soorder.ch/fiduciaires): Accès en lecture seule aux factures, avoirs et écritures de vos clients qui utilisent SoOrder, avec un journal CSV prêt pour Banana, Bexio ou Excel.
+- [Chaînes et cuisines centrales](https://soorder.ch/chaines-et-cuisines-centrales): Plusieurs restaurants, une cuisine centrale ou un dépôt : commandes par site, validation, budgets, prix négociés et factures regroupées avec SoOrder.
+- [SoOrder par métier](https://soorder.ch/metiers): Boucherie, primeur, boissons, boulangerie, poissonnerie, produits laitiers : ce que SoOrder change pour chaque métier de la distribution alimentaire.
+- [SoOrder pour les distributeurs de boissons](https://soorder.ch/metiers/boissons): Des caisses, des fûts, des consignes et des minimums de commande : SoOrder compte tout à chaque livraison.
+- [SoOrder pour les boucheries et charcuteries](https://soorder.ch/metiers/boucherie): Des commandes au poids, des pièces à découper la veille, des lots à suivre : SoOrder s’adapte à la façon dont une boucherie travaille avec les restaurants.
+- [SoOrder pour les boulangeries et pâtisseries](https://soorder.ch/metiers/boulangerie): Des commandes pour le lendemain matin, des quantités qui changent selon le jour : la fournée se prépare sur des chiffres sûrs.
+- [SoOrder pour les fournisseurs d’emballages et de produits d’hygiène](https://soorder.ch/metiers/emballages): Boîtes à emporter, gobelets, sacs, produits d’entretien : des commandes régulières que vos clients peuvent passer seuls, au bon rythme.
+- [SoOrder pour les épiceries en gros et produits secs](https://soorder.ch/metiers/epicerie): Des centaines de références, des conditionnements variés, des clients qui commandent un peu de tout : chaque restaurant retrouve ses articles en quelques secondes.
+- [SoOrder pour les poissonneries et mareyeurs](https://soorder.ch/metiers/poissonnerie): Des arrivages du jour, des prix au cours, une chaîne du froid à prouver : SoOrder suit le rythme de la marée.
+- [SoOrder pour les primeurs et grossistes en fruits et légumes](https://soorder.ch/metiers/primeur): Des prix qui changent chaque semaine, des arrivages, des ruptures : vos restaurants voient tout avant de commander.
+- [SoOrder pour les crèmeries et grossistes en produits laitiers](https://soorder.ch/metiers/produits-laitiers): Des dates courtes, des produits frais à écouler, des fromages à la coupe : moins de pertes, plus de commandes justes.
+
+### Institutions et application
+
+- [SoOrder pour les institutions et la restauration collective](https://soorder.ch/institutions): EMS, hôpitaux, cantines scolaires, crèches, restaurants d’entreprise : validation des commandes, budgets, références d’achat, allergènes et plusieurs sites avec SoOrder.
+- [SoOrder pour la restauration scolaire](https://soorder.ch/institutions/cantines-scolaires): Des menus planifiés à l’avance, des effectifs qui changent, des allergies d’enfants à respecter : les commandes suivent le calendrier de l’école.
+- [SoOrder pour les crèches et l’accueil de jour](https://soorder.ch/institutions/creches): De petites quantités, souvent, avec des produits adaptés aux tout-petits : la commande prend deux minutes, entre deux activités.
+- [SoOrder pour les EMS et maisons de retraite](https://soorder.ch/institutions/ems): Des repas adaptés chaque jour, des régimes et des allergies à respecter, un budget serré : les commandes passent par un responsable avant de partir.
+- [SoOrder pour les hôpitaux et cliniques](https://soorder.ch/institutions/hopitaux): Plusieurs cuisines ou services, des volumes importants et une traçabilité à tenir : chaque commande est référencée, validée et suivie jusqu’à la réception.
+- [SoOrder pour les restaurants d’entreprise](https://soorder.ch/institutions/restaurants-entreprise): Des volumes réguliers, un prestataire ou une équipe interne, et une direction qui veut des chiffres : commandes, budgets et factures au même endroit.
+- [L’application livreur de SoOrder](https://soorder.ch/livreurs): Tournée dans le bon ordre, colis scannés au chargement, preuve de livraison, retours, encaissement et fin de journée : l’app livreur de SoOrder pour les fournisseurs qui livrent eux-mêmes.
+- [L’application SoOrder pour iPhone et Android](https://soorder.ch/application): L’application SoOrder pour les restaurants et les livreurs : commander chez tous ses fournisseurs, suivre les livraisons, recevoir les factures, sur iPhone et Android.
+
+### Pages en allemand et en italien
+
+- [Bestellsystem für Gastro-Lieferanten und Grosshändler | SoOrder](https://soorder.ch/de/bestellsystem-gastro-lieferanten): Online-Bestellsystem für Gastro-Grosshändler, Getränkehändler, Metzgereien und Gemüsehändler in der Schweiz: Restaurants bestellen selbst im Katalog, mit Kundenpreisen, Bestellschluss, Rüstschein und Bexio-Anbindung.
+- [Bestell-App für die Gastronomie: bei allen Lieferanten bestellen | SoOrder](https://soorder.ch/de/bestell-app-gastronomie): Bestell-App für Restaurants, Hotels, Bars und Kantinen in der Schweiz: bei allen Gastro-Lieferanten in einer App bestellen, Lieferungen verfolgen und Rechnungen an einem Ort.
+- [Sistema di ordini online per fornitori della ristorazione | SoOrder](https://soorder.ch/it/sistema-ordini-fornitori-ristorazione): Sistema di ordinazione online per grossisti della ristorazione, distributori di bevande, macellerie e fruttivendoli in Ticino e in Svizzera: i ristoranti ordinano da soli nel catalogo, con prezzi per cliente, orario limite e collegamento a Bexio.
+- [App per ordinare dai fornitori: per ristoranti, grotti e mense | SoOrder](https://soorder.ch/it/app-ordini-ristorante): App per ristoranti, alberghi, grotti, bar e mense in Ticino e in Svizzera: ordinare da tutti i fornitori della ristorazione in un’unica app, seguire le consegne e ritrovare le fatture.
+
+### Trouver des fournisseurs
+
+- [Annuaire des fournisseurs — Soorder](https://soorder.ch/annuaire): Les fournisseurs qui livrent les restaurants avec SoOrder à Genève et en Suisse romande : fruits et légumes, viande, poisson, boulangerie, boissons.
+- [Fournisseurs par type de restaurant](https://soorder.ch/types-de-restaurant): Ce dont une pizzeria, un snack, un café, un traiteur ou une brasserie a besoin côté fournisseurs, et comment SoOrder simplifie les commandes.
+- [Fournisseurs bio pour restaurants](https://soorder.ch/fournisseurs-bio): Fournisseurs qui proposent des articles bio ou Bourgeon Bio Suisse, signalés par un label dans leur catalogue SoOrder.
+- [Fournisseurs halal pour restaurants](https://soorder.ch/fournisseurs-halal): Fournisseurs qui proposent des articles halal, signalés par un label dans leur catalogue SoOrder.
+- [Fournisseurs locaux et suisses](https://soorder.ch/fournisseurs-locaux): Fournisseurs qui proposent des articles Suisse Garantie, IP-Suisse, AOP ou Bourgeon, signalés par un label dans leur catalogue SoOrder.
+- [Fournisseurs sans gluten](https://soorder.ch/fournisseurs-sans-gluten): Fournisseurs qui proposent des articles sans gluten, signalés par un label dans leur catalogue SoOrder. Les allergènes de chaque article restent à vérifier sur sa fiche.
+- [Inviter mon fournisseur](https://soorder.ch/inviter-mon-fournisseur): Donnez-nous le contact de votre fournisseur : nous lui présentons SoOrder de votre part, pour que vous puissiez commander chez lui dans la même app.
+
+### Ressources
+
+- [Passer d’Excel à SoOrder en une heure : le guide pour fournisseurs](https://soorder.ch/guide-excel): Guide pas à pas pour les fournisseurs qui gèrent leur liste de prix dans Excel : importer le catalogue, régler la livraison, les prix par client et inviter les premiers restaurants.
+- [Calendrier des fruits et légumes suisses de saison](https://soorder.ch/calendrier-saison): Calendrier des fruits et légumes de saison en Suisse pour restaurants et primeurs : récolte et conservation, mois par mois, en un tableau.
+- [Calendrier des fêtes et pics d’activité pour restaurants](https://soorder.ch/calendrier-restauration): Les fêtes, jours fériés et saisons qui font bouger les commandes des restaurants en Suisse, avec les dates de l’année à venir et ce qu’il faut prévoir.
+- [Modèles gratuits pour la restauration](https://soorder.ch/modeles-gratuits): Bon de commande, liste de prix Excel, contrôle à la réception et registre des températures à télécharger gratuitement, pour restaurants et fournisseurs.
+- [Lettre mensuelle pour les restaurateurs](https://soorder.ch/lettre): Inscrivez-vous à la lettre mensuelle de SoOrder : produits de saison, nouveautés des fournisseurs et dates qui comptent pour la restauration. Gratuite, désinscription en un clic.
+- [Conseils achats](https://soorder.ch/conseils-achats): Des conseils pratiques pour acheter mieux en restauration : coûts, fournisseurs, stocks, commandes. Un nouvel article chaque mois.
+- [Sécurité et données](https://soorder.ch/securite): Où sont vos données, qui voit quoi, ce qui reste privé : prix d’achat, fournisseurs privés, position des livreurs. Comment SoOrder protège vos comptes.
+
+### Centre d’aide
+
+- [Centre d’aide SoOrder](https://soorder.ch/aide): Guides pas à pas pour utiliser SoOrder : créer son catalogue, importer ses articles, inviter ses clients, recevoir et préparer les commandes, commander chez ses fournisseurs et suivre ses livraisons.
+- [Ajouter un fournisseur | Centre d’aide](https://soorder.ch/aide/ajouter-fournisseur): Retrouvez vos fournisseurs dans l’application et suivez-les pour commander chez eux.
+- [Démarrer comme fournisseur | Centre d’aide](https://soorder.ch/aide/demarrer-fournisseur): La page Démarrage liste ce qu’il faut faire pour recevoir vos premières commandes, et coche chaque étape faite.
+- [Importer son catalogue depuis Excel | Centre d’aide](https://soorder.ch/aide/importer-catalogue): Mettez tous vos articles en ligne en une fois, depuis votre liste de prix Excel ou CSV.
+- [Inviter ses clients | Centre d’aide](https://soorder.ch/aide/inviter-clients): Faites passer vos clients actuels sur SoOrder : inscrits avec votre lien, ils vous suivent automatiquement.
+- [Passer une commande | Centre d’aide](https://soorder.ch/aide/passer-commande): Remplissez un seul panier, même chez plusieurs fournisseurs : chacun reçoit sa commande.
+- [Préparer les commandes et imprimer les étiquettes | Centre d’aide](https://soorder.ch/aide/preparation-etiquettes): La page Préparation regroupe les commandes du jour, avec la liste de prélèvement et une étiquette par colis.
+- [Recevoir et confirmer une commande | Centre d’aide](https://soorder.ch/aide/recevoir-commandes): Les commandes arrivent dans Commandes, en direct. Confirmez-les avant l’heure limite.
+- [Suivre une commande et sa livraison | Centre d’aide](https://soorder.ch/aide/suivre-commande): De l’envoi à la livraison, chaque étape de la commande est visible dans l’application.
+
+### Glossaire
+
+- [Glossaire des achats en restauration](https://soorder.ch/glossaire): Consigne, DLC, poids réel, FEFO, franco de port, QR-facture : les mots des commandes entre restaurants et fournisseurs, expliqués simplement.
+- [Allergènes : définition](https://soorder.ch/glossaire/allergenes): Les 14 allergènes principaux à déclarer, comme le gluten, le lait, les œufs ou les fruits à coque. En Suisse, le restaurant doit pouvoir renseigner ses clients sur ceux présents dans chaque plat.
+- [Avoir : définition](https://soorder.ch/glossaire/avoir): Montant que le fournisseur doit au client, par exemple pour un produit manquant ou abîmé. Il est déduit d’une prochaine facture.
+- [Bon de commande : définition](https://soorder.ch/glossaire/bon-de-commande): Document qui liste ce que le client commande : articles, quantités, prix et date de livraison souhaitée. C’est la référence en cas de désaccord à la livraison.
+- [Bon de livraison : définition](https://soorder.ch/glossaire/bon-de-livraison): Le document qui accompagne la marchandise et liste ce qui est livré. Le client le contrôle et le signe à la réception.
+- [Centrale d’achat : définition](https://soorder.ch/glossaire/centrale-achat): Structure qui achète pour plusieurs établissements d’un même groupe, pour obtenir de meilleures conditions et garder les mêmes produits partout.
+- [Chaîne du froid : définition](https://soorder.ch/glossaire/chaine-du-froid): Le maintien des produits frais et surgelés à la bonne température, du dépôt jusqu’à la cuisine.
+- [Colisage et unité de vente : définition](https://soorder.ch/glossaire/colisage): Le colisage indique combien d’unités contient un carton ou un colis. L’unité de vente est ce que le client achète : la pièce, le kilo ou le carton.
+- [Commande habituelle : définition](https://soorder.ch/glossaire/commande-habituelle): Commande qui revient presque à l’identique chaque semaine. La refaire de mémoire prend du temps et fait oublier des articles.
+- [Consigne : définition](https://soorder.ch/glossaire/consigne): Montant payé pour un emballage réutilisable (caisse, bouteille, fût, palette) et rendu quand l’emballage revient au fournisseur.
+- [Délai de paiement : définition](https://soorder.ch/glossaire/delai-de-paiement): Nombre de jours dont le client dispose pour payer une facture, par exemple 30 jours. Ensuite, la facture est échue et le fournisseur relance.
+- [DLC et DDM : définition](https://soorder.ch/glossaire/dlc): La date limite de consommation (DLC) concerne les produits périssables : après, on ne les sert plus. La date de durabilité minimale (DDM, « à consommer de préférence avant ») concerne surtout les produits secs.
+- [Escompte : définition](https://soorder.ch/glossaire/escompte): Remise accordée quand une facture est payée avant l’échéance, par exemple 2 % si payé sous 10 jours.
+- [FEFO : définition](https://soorder.ch/glossaire/fefo): Premier périmé, premier sorti : on prépare d’abord le lot dont la date limite est la plus proche, pour limiter les pertes.
+- [Fiche technique : définition](https://soorder.ch/glossaire/fiche-technique): Recette détaillée d’un plat : ingrédients, quantités, étapes et nombre de portions. Elle garantit le même plat à chaque fois et permet d’en calculer le coût.
+- [Coût matière : définition](https://soorder.ch/glossaire/food-cost): Part du prix de vente d’un plat qui part dans les ingrédients. On le calcule plat par plat pour fixer les prix de la carte et repérer les plats qui rapportent peu.
+- [Franco de port et minimum de commande : définition](https://soorder.ch/glossaire/franco): Le franco est le montant à partir duquel la livraison est offerte. Le minimum de commande est le montant en dessous duquel le fournisseur ne livre pas.
+- [Grossiste : définition](https://soorder.ch/glossaire/grossiste): Entreprise qui achète en grande quantité aux producteurs et revend aux professionnels, souvent avec livraison. Le cash and carry est un grossiste où le client vient chercher lui-même.
+- [HACCP : définition](https://soorder.ch/glossaire/haccp): Méthode d’analyse des dangers en cuisine : on repère les étapes à risque, comme la réception, le stockage, la cuisson ou le refroidissement, et on les contrôle, par exemple avec des relevés de température.
+- [Heure limite : définition](https://soorder.ch/glossaire/heure-limite): L’heure jusqu’à laquelle une commande est prise pour une livraison le lendemain. Certains produits, comme le poisson, ont leur propre heure limite.
+- [HT et TTC : définition](https://soorder.ch/glossaire/ht-ttc): Hors taxes (HT) : le prix sans la TVA. Toutes taxes comprises (TTC) : le prix avec la TVA. En Suisse, la plupart des denrées alimentaires sont au taux réduit.
+- [Inventaire : définition](https://soorder.ch/glossaire/inventaire): Comptage du stock à une date donnée. Il sert à savoir ce qu’il faut commander et à calculer ce qui a vraiment été consommé.
+- [Lot et traçabilité : définition](https://soorder.ch/glossaire/lot): Le numéro de lot identifie une série de production. Il permet de retrouver qui a reçu quoi en cas de problème.
+- [Mercuriale : définition](https://soorder.ch/glossaire/mercuriale): Liste des prix du moment chez un fournisseur, surtout pour les produits frais dont le prix suit le marché : fruits, légumes, poisson. Elle est souvent envoyée chaque semaine.
+- [Note de crédit : définition](https://soorder.ch/glossaire/note-de-credit): Nom utilisé en Suisse pour un avoir : un document du fournisseur qui réduit ce que le client doit payer, par exemple après une marchandise abîmée ou un retour.
+- [Pertes et gaspillage : définition](https://soorder.ch/glossaire/pertes): Marchandise jetée parce qu’elle est périmée, abîmée, mal conservée ou préparée en trop. La suivre montre où part l’argent.
+- [Poids réel : définition](https://soorder.ch/glossaire/poids-reel): Pour la viande, le poisson ou le fromage, on commande un poids estimé, et la facture suit le poids réellement pesé à la préparation.
+- [Prix client et conditions : définition](https://soorder.ch/glossaire/prix-client): Prix négocié pour un client précis, différent du prix catalogue : remise, prix spécial sur certains articles, délai de paiement.
+- [QR-facture : définition](https://soorder.ch/glossaire/qr-facture): La facture suisse avec un code QR à scanner dans l’e-banking : le montant, l’IBAN et la référence se remplissent seuls.
+- [Rappel de produit : définition](https://soorder.ch/glossaire/rappel-produit): Retrait d’un produit dangereux ou non conforme, décidé par le fabricant, le fournisseur ou les autorités. Il faut savoir vite qui a reçu le lot concerné.
+- [Ristourne : définition](https://soorder.ch/glossaire/ristourne): Remise accordée en fin d’année selon le chiffre d’affaires réalisé avec un fournisseur, souvent par paliers.
+- [Rupture de stock : définition](https://soorder.ch/glossaire/rupture): Un article n’est plus disponible chez le fournisseur. Si personne ne prévient, le restaurant le découvre à la livraison.
+- [Tournée de livraison : définition](https://soorder.ch/glossaire/tournee): Ordre dans lequel le livreur passe chez les clients d’une même zone, souvent les mêmes jours chaque semaine.
+
+### Programmes
+
+- [Parrainage Soorder — Gagnez jusqu'à CHF 100 par recommandation](https://soorder.ch/parrainage): Recommandez Soorder à un restaurateur (CHF 50) ou à un fournisseur (CHF 100) et touchez une commission à chaque inscription.
+- [Programme ambassadeur pour fournisseurs](https://soorder.ch/ambassadeur): Le programme ambassadeur de SoOrder : un fournisseur qui fait venir ses restaurants clients gagne des mois d’abonnement offerts.
+
+### Informations légales
+
+- [Mentions légales — Soorder](https://soorder.ch/mentions-legales): Informations légales sur l'éditeur du site soorder.ch, Soclic Group Sàrl, Genève.
+- [Politique de confidentialité — Soorder](https://soorder.ch/confidentialite): Comment Soorder collecte et protège vos données personnelles, conformément à la nLPD suisse et au RGPD.
+- [Conditions générales d’utilisation — Soorder](https://soorder.ch/cgu): CGU de la plateforme Soorder : abonnements, paiement, résiliation, responsabilités et droit applicable.
 
 ## Langues
 
-Français (par défaut), allemand (/de/), italien (/it/), anglais (/en/).
-- [Calculateur de temps gagné pour fournisseurs](https://soorder.ch/calculateur) : estimation des heures et de l’argent gagnés, à partir des chiffres du fournisseur.
-- [SoOrder ou WhatsApp et papier](https://soorder.ch/comparatif) : ce qui change au quotidien pour fournisseurs et restaurants.
-- [Fournisseurs par type de restaurant](https://soorder.ch/types-de-restaurant) : besoins d’une pizzeria, d’un snack, d’un café, d’un traiteur ou d’une brasserie.
-- [Glossaire des achats en restauration](https://soorder.ch/glossaire) : consigne, DLC, poids réel, FEFO, franco, QR-facture et autres termes.
-- [Sécurité et données](https://soorder.ch/securite) : hébergement, qui voit quoi, ce qui reste privé.
-- [Devenir fournisseur](https://soorder.ch/devenir-fournisseur) : formulaire de rappel pour les fournisseurs.
-- [Questions des fournisseurs](https://soorder.ch/questions-fournisseurs) : catalogue, prix par client, livreurs, factures, arrêt.
-- [Modèles gratuits](https://soorder.ch/modeles-gratuits) : bon de commande et registre des températures en PDF.
-- [Comment ça marche](https://soorder.ch/comment-ca-marche) : SoOrder en trois étapes pour restaurants et fournisseurs.
-- [Fournisseurs par spécialité](https://soorder.ch/fournisseurs-bio) : bio, halal, locaux, sans gluten.
-- [Chaînes et cuisines centrales](https://soorder.ch/chaines-et-cuisines-centrales) : plusieurs sites, validation, budgets, factures.
-- [Conseils achats](https://soorder.ch/conseils-achats) : un article par mois sur les achats en restauration.
+Français (par défaut), allemand (/de/), italien (/it/), anglais (/en/), et pour les pages principales portugais (/pt/) et espagnol (/es/). Les pages ont la même adresse précédée de la langue, par exemple https://soorder.ch/de/fournisseurs.
+
+## Texte complet
+
+Le texte des pages principales est réuni dans https://soorder.ch/llms-full.txt

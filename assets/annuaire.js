@@ -31,9 +31,9 @@
       if (s.zones && s.zones.length) meta.push(T('Livre : ') + esc(s.zones.join(', ')));
       if (s.minOrder) meta.push(T('Minimum ') + chf(s.minOrder) + T(' HT'));
       if (s.freeFrom) meta.push(T('Livraison offerte dès ') + chf(s.freeFrom) + T(' HT'));
-      var href = s.showcase && s.slug ? P('/vitrine') + '?f=' + encodeURIComponent(s.slug) : null;
+      var href = s.showcase && s.slug ? P('/' + encodeURIComponent(s.slug)) : null;
       return (href ? '<a href="' + href + '" style="display:contents">' : '') + '<article class="dsup"><div class="dsup-cover"' + (cover ? ' style="background-image:url(\'' + esc(cover) + '\')"' : '') + '></div><div class="dsup-body">' +
-        '<div class="dsup-name">' + (logo ? '<img src="' + esc(logo) + '" alt="">' : '') + '<span>' + esc(s.name) + '</span></div>' +
+        '<div class="dsup-name">' + (logo ? '<img src="' + esc(logo) + '" alt="">' : '') + '<span>' + esc(s.name) + '</span>' + (s.verified ? ' <span class="vbadge" title="' + T('Entreprise inscrite au registre du commerce') + '"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#00a866"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>' + T('Vérifié') + '</span>' : '') + '</div>' +
         (s.category ? '<div class="dsup-cat">' + esc(T(s.category)) + '</div>' : '') +
         (meta.length ? '<div class="dsup-meta">' + meta.join('<br>') + '</div>' : '') + (href ? '<div class="dsup-cat" style="text-decoration:underline">' + T('Voir le catalogue') + '</div>' : '') + '</div></article>' + (href ? '</a>' : '');
     }).join('');

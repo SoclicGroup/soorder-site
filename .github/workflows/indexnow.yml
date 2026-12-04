@@ -1,0 +1,46 @@
+# Après chaque publication du site, signale les pages modifiées à Bing, Yandex, Seznam et Naver (protocole IndexNow).
+# ChatGPT s'appuie en grande partie sur l'index de Bing : une page signalée y apparaît en quelques heures.
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ['**.html', 'sitemap.xml', 'llms.txt', 'llms-full.txt']
+permissions:
+  contents: read
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Attendre la mise en ligne
+        run: sleep 90
+      - name: Signaler les pages modifiées
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess, urllib.request
+          key = open('scripts/data/indexnow_key.txt').read().strip()
+          try:
+            changed = subprocess.check_output(['git', 'diff', '--name-only', 'HEAD~1', 'HEAD'], text=True).split()
+          except subprocess.CalledProcessError:
+            changed = []
+          urls = []
+          for f in changed:
+            if not f.endswith('.html') or not os.path.exists(f) or f.startswith(('scripts/', '.github/')) or f.endswith(('404.html', 'hors-ligne.html')): continue
+            if 'noindex' in open(f, encoding='utf-8').read()[:6000]: continue
+            p = f[:-5]
+            p = '' if p == 'index' else (p[:-5] if p.endswith('/index') else p)
+            urls.append('https://soorder.ch/' + p)
+          for extra in ('llms.txt', 'llms-full.txt', 'sitemap.xml'):
+            if extra in changed: urls.append('https://soorder.ch/' + extra)
+          urls = urls[:10000]
+          print(len(urls), 'adresses')
+          if urls:
+            body = json.dumps({'host': 'soorder.ch', 'key': key, 'keyLocation': f'https://soorder.ch/{key}.txt', 'urlList': urls}).encode()
+            req = urllib.request.Request('https://api.indexnow.org/indexnow', data=body, headers={'Content-Type': 'application/json; charset=utf-8'})
+            try:
+              print('IndexNow', urllib.request.urlopen(req, timeout=30).status)
+            except urllib.error.HTTPError as e:
+              print('IndexNow', e.code, e.read()[:300])
+          PY

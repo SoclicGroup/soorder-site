@@ -9,11 +9,11 @@ from html.parser import HTMLParser
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://soorder.ch'
 LANGS = {'de': 'de-CH', 'it': 'it-CH', 'en': 'en'}
-PAGES = ['annuaire', 'paiement', 'statut', 'vitrine', '404', 'calculateur', 'comparatif', 'types-de-restaurant', 'glossaire', 'securite', 'devenir-fournisseur', 'questions-fournisseurs', 'modeles-gratuits', 'comment-ca-marche', 'fournisseurs-bio', 'fournisseurs-halal', 'fournisseurs-locaux', 'fournisseurs-sans-gluten', 'chaines-et-cuisines-centrales', 'conseils-achats']
+PAGES = ['aide', 'avant-apres', 'lettre', 'questions-restaurateurs', 'institutions', 'livreurs', 'merci', 'application', 'calendrier-saison', 'calendrier-restauration', 'guide-excel', 'integrations', 'reponses', 'ia', 'hors-ligne', 'outils-fournisseurs', 'apercu-catalogue', 'fiduciaires', 'annuaire', 'paiement', 'statut', 'vitrine', '404', 'calculateur', 'comparatif', 'types-de-restaurant', 'glossaire', 'securite', 'devenir-fournisseur', 'questions-fournisseurs', 'modeles-gratuits', 'comment-ca-marche', 'fournisseurs-bio', 'fournisseurs-halal', 'fournisseurs-locaux', 'fournisseurs-sans-gluten', 'chaines-et-cuisines-centrales', 'conseils-achats', 'metiers', 'demo', 'crm-fournisseurs', 'inviter-mon-fournisseur', 'ambassadeur', 'nouveautes']
 # Pages qui existent dans les deux langues (chemins sans extension)
-TRANSLATED = {'/', '/restaurateurs', '/fournisseurs', '/parrainage', '/cgu', '/confidentialite', '/mentions-legales', '/annuaire', '/statut', '/paiement', '/vitrine', '/calculateur', '/comparatif', '/types-de-restaurant', '/glossaire', '/securite', '/devenir-fournisseur', '/questions-fournisseurs', '/modeles-gratuits', '/comment-ca-marche', '/fournisseurs-bio', '/fournisseurs-halal', '/fournisseurs-locaux', '/fournisseurs-sans-gluten', '/chaines-et-cuisines-centrales', '/conseils-achats'}
-EN = {'/', '/restaurateurs', '/fournisseurs', '/parrainage', '/cgu', '/confidentialite', '/mentions-legales', '/annuaire', '/statut', '/paiement', '/vitrine', '/calculateur', '/comparatif', '/types-de-restaurant', '/glossaire', '/securite', '/devenir-fournisseur', '/questions-fournisseurs', '/modeles-gratuits', '/comment-ca-marche', '/fournisseurs-bio', '/fournisseurs-halal', '/fournisseurs-locaux', '/fournisseurs-sans-gluten', '/chaines-et-cuisines-centrales', '/conseils-achats'}
-has_en = lambda p: p in EN or p.startswith(('/fournisseurs-restaurants/', '/prix-fournisseurs', '/type-restaurant/', '/conseils/'))
+TRANSLATED = {'/aide', '/avant-apres', '/lettre', '/questions-restaurateurs', '/institutions', '/livreurs', '/merci', '/application', '/calendrier-saison', '/calendrier-restauration', '/guide-excel', '/integrations', '/reponses', '/ia', '/hors-ligne', '/outils-fournisseurs', '/apercu-catalogue', '/fiduciaires', '/', '/restaurateurs', '/fournisseurs', '/parrainage', '/cgu', '/confidentialite', '/mentions-legales', '/annuaire', '/statut', '/paiement', '/vitrine', '/calculateur', '/comparatif', '/types-de-restaurant', '/glossaire', '/securite', '/devenir-fournisseur', '/questions-fournisseurs', '/modeles-gratuits', '/comment-ca-marche', '/fournisseurs-bio', '/fournisseurs-halal', '/fournisseurs-locaux', '/fournisseurs-sans-gluten', '/chaines-et-cuisines-centrales', '/conseils-achats', '/metiers', '/demo', '/crm-fournisseurs', '/inviter-mon-fournisseur', '/ambassadeur', '/nouveautes'}
+EN = {'/aide', '/avant-apres', '/lettre', '/questions-restaurateurs', '/institutions', '/livreurs', '/merci', '/application', '/calendrier-saison', '/calendrier-restauration', '/guide-excel', '/integrations', '/reponses', '/ia', '/hors-ligne', '/outils-fournisseurs', '/apercu-catalogue', '/fiduciaires', '/', '/restaurateurs', '/fournisseurs', '/parrainage', '/cgu', '/confidentialite', '/mentions-legales', '/annuaire', '/statut', '/paiement', '/vitrine', '/calculateur', '/comparatif', '/types-de-restaurant', '/glossaire', '/securite', '/devenir-fournisseur', '/questions-fournisseurs', '/modeles-gratuits', '/comment-ca-marche', '/fournisseurs-bio', '/fournisseurs-halal', '/fournisseurs-locaux', '/fournisseurs-sans-gluten', '/chaines-et-cuisines-centrales', '/conseils-achats', '/metiers', '/demo', '/crm-fournisseurs', '/inviter-mon-fournisseur', '/ambassadeur', '/nouveautes'}
+has_en = lambda p: p in EN or p.startswith(('/fournisseurs-restaurants/', '/prix-fournisseurs', '/type-restaurant/', '/conseils/', '/metiers/', '/reponses/', '/institutions/', '/glossaire/', '/aide/'))
 norm = lambda s: ' '.join(s.split())
 
 
@@ -63,7 +63,7 @@ def tr_path(href, l):
   if re.match(r'^/(de|it|en)(/|$)', p): return href
   base = p[:-5] if p.endswith('.html') else p
   if base == '/index': base = '/'
-  if base in TRANSLATED or base.startswith(('/fournisseurs-restaurants/', '/prix-fournisseurs', '/type-restaurant/', '/conseils/')):
+  if base in TRANSLATED or base.startswith(('/fournisseurs-restaurants/', '/prix-fournisseurs', '/type-restaurant/', '/conseils/', '/metiers/', '/reponses/', '/institutions/', '/glossaire/', '/aide/')):
     return ('/' + l + '/' if base == '/' else '/' + l + base) + rest
   return href
 
@@ -110,7 +110,8 @@ def translate(h, d, l):
       elif tag in ('/script', '/style'): skip = False
       part = re.sub(r'((?:placeholder|title|aria-label|alt|content)=")([^"]*)"', attr, part)
       part = re.sub(r'href="(/[^"]*)"', lambda m: f'href="{tr_path(m.group(1), l)}"', part)
-      part = re.sub(r'(href="/modeles/[a-z-]+)-fr\.pdf"', lambda m: f'{m.group(1)}-{l}.pdf"', part)  # modèles PDF dans la langue de la page
+      part = re.sub(r'(src="/assets/aide/[a-z_]+)_fr\.webp"', lambda m: f'{m.group(1)}_{l}.webp"', part)  # captures du centre d'aide dans la langue de la page
+      part = re.sub(r'(href="/modeles/[a-z-]+)-fr\.(pdf|xlsx)"', lambda m: f'{m.group(1)}-{l}.{m.group(2)}"', part)  # modèles PDF dans la langue de la page
       out.append(part)
     else:
       out.append(part if skip else text(part))
@@ -121,7 +122,7 @@ def translate(h, d, l):
 
 def main():
   d = chrome_dict()
-  frs = [f'{ROOT}/{p}.html' for p in PAGES] + sorted(glob.glob(f'{ROOT}/fournisseurs-restaurants/*.html')) + sorted(glob.glob(f'{ROOT}/prix-fournisseurs/*.html')) + sorted(glob.glob(f'{ROOT}/type-restaurant/*.html')) + sorted(glob.glob(f'{ROOT}/conseils/*.html'))
+  frs = [f'{ROOT}/{p}.html' for p in PAGES] + sorted(glob.glob(f'{ROOT}/fournisseurs-restaurants/*.html')) + sorted(glob.glob(f'{ROOT}/prix-fournisseurs/*.html')) + sorted(glob.glob(f'{ROOT}/type-restaurant/*.html')) + sorted(glob.glob(f'{ROOT}/conseils/*.html')) + sorted(glob.glob(f'{ROOT}/metiers/*.html')) + sorted(glob.glob(f'{ROOT}/reponses/*.html')) + sorted(glob.glob(f'{ROOT}/institutions/*.html')) + sorted(glob.glob(f'{ROOT}/glossaire/*.html')) + sorted(glob.glob(f'{ROOT}/aide/*.html'))
   n = 0
   for f in frs:
     p = path_of(f)

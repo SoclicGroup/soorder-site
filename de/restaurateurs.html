@@ -2,7 +2,7 @@
 <html lang="de-CH">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' ; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' ; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://formspree.io https://roamxurdzxeokuglmiji.supabase.co; form-action https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Soorder für Gastronomen — Alle Lieferanten in einer App</title>
@@ -13,6 +13,8 @@
 <link rel="alternate" hreflang="de" href="https://soorder.ch/de/restaurateurs">
 <link rel="alternate" hreflang="it" href="https://soorder.ch/it/restaurateurs">
 <link rel="alternate" hreflang="en" href="https://soorder.ch/en/restaurateurs">
+<link rel="alternate" hreflang="pt" href="https://soorder.ch/pt/restaurateurs">
+<link rel="alternate" hreflang="es" href="https://soorder.ch/es/restaurateurs">
 <link rel="alternate" hreflang="x-default" href="https://soorder.ch/restaurateurs">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Soorder">
@@ -34,8 +36,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="text/markdown" title="Soorder pour les IA" href="https://soorder.ch/llms.txt">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://soorder.ch/#organization", "name": "Soorder", "legalName": "Soclic Group Sàrl", "url": "https://soorder.ch/", "logo": "https://soorder.ch/Logo-soorder.png", "taxID": "CHE-430.016.769", "email": "contact@soorder.ch", "address": {"@type": "PostalAddress", "streetAddress": "Rue de la Navigation 1", "postalCode": "1201", "addressLocality": "Genève", "addressCountry": "CH"}, "areaServed": "CH", "sameAs": ["https://www.instagram.com/soorder.ch"]}, {"@type": "WebSite", "@id": "https://soorder.ch/#website", "url": "https://soorder.ch/", "name": "Soorder", "inLanguage": ["fr-CH", "de-CH", "it-CH", "en"], "publisher": {"@id": "https://soorder.ch/#organization"}}, {"@type": "WebPage", "url": "https://soorder.ch/de/restaurateurs", "name": "Soorder für Gastronomen — Alle Lieferanten in einer App", "description": "Restaurants, Bars, Hotels, Caterer: Bestellen Sie mit 3 Klicks bei allen Lieferanten und verfolgen Sie Ihre Lieferungen in Echtzeit. CHF 29/Monat, ohne Vertragsbindung.", "inLanguage": "de-CH", "isPartOf": {"@id": "https://soorder.ch/#website"}}]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/montserrat-latin.woff" as="font" type="font/woff" crossorigin><style>@font-face{font-family:'Montserrat';font-style:normal;font-weight:300 800;font-display:swap;src:url(/assets/fonts/montserrat-latin.woff) format('woff')}:where(img[width][height]){height:auto}:where(a,button,summary,[tabindex]):focus-visible{outline:2.5px solid #00a866;outline-offset:2px;border-radius:4px}.skip{position:absolute;left:12px;top:-60px;z-index:100;background:#000;color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;text-decoration:none}.skip:focus{top:12px}.nav-logo{display:inline-flex;align-items:center;min-height:44px}.foot h2.foot-h{margin:0 0 20px;font-size:14px;font-weight:700;letter-spacing:2px;color:#00d782}.qa summary{min-height:28px}/*nl*/.nl-sec{padding:56px 20px}.nl-box{box-sizing:border-box;max-width:980px;margin:0 auto;padding:34px 28px;border:1px solid #d5ece0;border-radius:20px;background:#f3fbf7}.nl-box h2{margin:0 0 8px;font-size:24px;font-weight:800;line-height:1.25}.nl-box>p{margin:0 0 18px;font-size:16px;line-height:1.6;color:#3d4440;max-width:680px}.nl-form{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin:0}.nl-form label{display:block;font-size:14px;font-weight:600;margin:0 0 5px}.nl-form input[type=email],.nl-form select{box-sizing:border-box;height:48px;border:1.5px solid #b9c2bd;border-radius:12px;padding:0 14px;font:inherit;font-size:16px;background:#fff;color:#000}.nl-form input[type=email]{width:320px;max-width:100%}.nl-form button{border:0;cursor:pointer;min-height:48px;font:inherit;font-weight:700}.nl-form button:disabled{opacity:.6;cursor:default}.nl-hp{display:none!important}.nl-msgs p{margin:14px 0 0;font-weight:600;font-size:16px}.nl-msgs p[hidden]{display:none}.nl-small{font-size:13px!important;color:#5f6661!important;margin:12px 0 0!important}.nl-small a{color:inherit;text-decoration:underline}.nl-status{margin:0 0 30px;padding:18px 22px;border-radius:16px;background:#e6f9f0;font-size:17px;font-weight:600;max-width:760px}.nl-status p{margin:0}.nl-status p[hidden]{display:none}@media (max-width:600px){.nl-box{padding:24px 18px}.nl-form>div,.nl-form input[type=email],.nl-form select,.nl-form button{width:100%}}/*/nl*/</style>
 <style>
 
 body{margin:0;background:#ffffff}
@@ -258,7 +259,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .how-t{display:block;margin:8px 0 0;font-size:24px;font-weight:700;letter-spacing:-.02em}
 .how-item:not(.on) .how-t{color:#5f6661}
 .how-subs{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
-.how-sub{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:500;color:#8a918d;transition:color .3s}
+.how-sub{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:500;color:#646b67;transition:color .3s}
 .how-sub i{width:22px;height:22px;border-radius:50%;border:1.5px solid #c9d0cc;display:grid;place-items:center;color:#000000;flex-shrink:0;transition:background-color .3s,border-color .3s}
 .how-sub i svg{opacity:0;transition:opacity .2s}
 .how-sub.ok{color:#000000}
@@ -280,7 +281,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .scr-avatar{width:28px;height:28px;border-radius:50%;background:#00d782;color:#000000;display:grid;place-items:center;font-size:11px;font-weight:800}
 .scr{flex:1;display:flex;flex-direction:column;gap:11px;padding:6px 16px 12px;position:relative;animation:scrIn .45s cubic-bezier(.2,.7,.2,1) both}
 @keyframes scrIn{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:none}}
-.scr-kicker{font-size:10px;font-weight:700;letter-spacing:2px;color:#00a866}
+.scr-kicker{color:#0a6b43!important;font-size:10px;font-weight:700;letter-spacing:2px;color:#00a866}
 .scr-title{font-size:21px;font-weight:800;letter-spacing:-.02em;line-height:1.15;margin-top:-5px}
 .tabbar{display:flex;justify-content:space-around;align-items:center;height:56px;border-top:1px solid #eef1ef;color:#9aa19d;flex-shrink:0}
 .tb{width:40px;height:34px;border-radius:12px;display:grid;place-items:center}
@@ -294,7 +295,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .fld{border:1.5px solid #e3e7e5;border-radius:14px;padding:8px 13px;transition:border-color .25s,box-shadow .25s,background-color .25s}
 .fld.focus{border-color:#00d782;box-shadow:0 0 0 4px rgba(0,215,130,.15)}
 .fld.done{background:#f6fbf8;border-color:#cfeedd}
-.fld small{display:block;font-size:10px;color:#6b726e;font-weight:500}
+.fld small{display:block;font-size:10px;color:#5f6661;font-weight:500}
 .fld .type{display:inline-block;max-width:0;overflow:hidden;white-space:nowrap;vertical-align:bottom;font-size:13px;font-weight:600;transition:max-width .6s steps(16)}
 .fld.done .type{max-width:230px}
 .pills{display:flex;gap:6px}
@@ -306,7 +307,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .scr-btn .b-done{display:none}.scr-btn.done .b-done{display:flex;align-items:center;gap:8px}.scr-btn.done .b-go{display:none}
 
 /* screen 2 */
-.srch{display:flex;align-items:center;gap:8px;border-radius:999px;background:#f1f4f2;padding:10px 14px;font-size:12px;color:#6b726e}
+.srch{display:flex;align-items:center;gap:8px;border-radius:999px;background:#f1f4f2;padding:10px 14px;font-size:12px;color:#5f6661}
 .chips{display:flex;gap:6px}
 .chip{font-size:11px;font-weight:700;padding:6px 10px;border-radius:999px;white-space:nowrap;transition:all .3s}
 .c-all{background:#000000;color:#ffffff}
@@ -321,7 +322,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .sup-img img{width:32px;height:32px;object-fit:contain}
 .bg-g{background:#dff7ea}.bg-o{background:#ffe9cc}.bg-r{background:#ffe0dc}.bg-y{background:#fff3c4}.bg-b{background:#dde8ff}
 .sup b{display:block;font-size:13px;font-weight:700}
-.sup span{display:block;font-size:11px;color:#6b726e}
+.sup span{display:block;font-size:11px;color:#5f6661}
 .sup-add{margin-left:auto;width:30px;height:30px;border-radius:50%;border:1.5px solid #000000;display:grid;place-items:center;font-size:16px;font-weight:600;flex-shrink:0;color:#000000;transition:all .3s}
 .sup-add .tick{display:none}
 .added .sup-add.go{background:#00d782;border-color:#00d782}
@@ -437,7 +438,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .fl input,.fl textarea,.fl select{font:inherit;font-size:17px;color:#000000;background:#ffffff;border:1.5px solid #dfe4e1;border-radius:14px;padding:15px 16px;outline:none;transition:border-color .2s,box-shadow .2s}
 .fl textarea{min-height:130px;resize:vertical}
 .fl input:focus,.fl textarea:focus,.fl select:focus{border-color:#00d782;box-shadow:0 0 0 4px rgba(0,215,130,.18)}
-.fl input::placeholder,.fl textarea::placeholder{color:#8a918d}
+.fl input::placeholder,.fl textarea::placeholder{color:#646b67}
 fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 .seg{display:flex;gap:10px;flex-wrap:wrap}
 .seg label{position:relative;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 18px;border-radius:14px;background:#ffffff;border:1.5px solid #dfe4e1;font-size:16px;font-weight:600;cursor:pointer;transition:border-color .2s,background-color .2s}
@@ -464,7 +465,7 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 .cmp-a{background:#f6f8f7}
 .cmp-b{background:#000000;color:#ffffff}
 .cmp-col h3{margin:0 0 28px;font-size:14px;font-weight:700;letter-spacing:3px;text-transform:uppercase}
-.cmp-a h3{color:#8a918d}.cmp-b h3{color:#00d782}
+.cmp-a h3{color:#646b67}.cmp-b h3{color:#00d782}
 .cmp-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:20px}
 .cmp-col li{display:flex;gap:14px;align-items:flex-start;font-size:19px;line-height:1.45;font-weight:500}
 .cmp-a li{color:#5f6661}
@@ -566,11 +567,12 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 </style>
 </head>
 <body>
+<a class="skip" href="#contenu">Zum Inhalt</a>
 <div class="s">
 <section class="ph">
 <div class="wrap">
 <header class="nav light">
-<a href="/de/" class="nav-logo" aria-label="Soorder — Startseite"><img src="/assets/logo-noir.svg" alt="Soorder"></a>
+<a href="/de/" class="nav-logo" aria-label="Soorder — Startseite"><img width="1110" height="160" decoding="async" src="/assets/logo-noir.svg" alt="Soorder"></a>
 <nav class="nav-links" aria-label="Hauptnavigation">
 <a href="/de/restaurateurs" aria-current="page">Restaurants</a>
 <a href="/de/fournisseurs">Lieferanten</a>
@@ -578,20 +580,20 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 <a href="#faq">FAQ</a>
 </nav>
 <div class="nav-actions">
-<details class="lang"><summary aria-label="Sprache"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>DE</span></summary><div class="lang-menu"><a href="/restaurateurs" lang="fr">Français</a><a href="/de/restaurateurs" lang="de-CH" aria-current="true">Deutsch</a><a href="/it/restaurateurs" lang="it-CH">Italiano</a><a href="/en/restaurateurs" lang="en">English</a></div></details>
+<details class="lang"><summary aria-label="Sprache"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>DE</span></summary><div class="lang-menu"><a href="/restaurateurs" lang="fr">Français</a><a href="/de/restaurateurs" lang="de-CH" aria-current="true">Deutsch</a><a href="/it/restaurateurs" lang="it-CH">Italiano</a><a href="/en/restaurateurs" lang="en">English</a><a href="/pt/restaurateurs" lang="pt">Português</a><a href="/es/restaurateurs" lang="es">Español</a></div></details>
 <a href="/de/" class="btn-green">Loslegen</a>
 </div>
 </header>
 <div class="ph-grid" style="margin-top: 40px">
 <div style="display: flex; flex-direction: column; gap: 32px">
 <div class="eyebrow rise" style="color: #243f2f; --d: .1s">Für Gastronomen</div>
-<h1 class="h1 rise" style="--d: .2s">Alle Ihre Lieferanten.<span class="light">Eine einzige App.</span></h1>
+<h1 id="contenu" tabindex="-1" class="h1 rise" style="--d: .2s">Alle Ihre Lieferanten.<span class="light">Eine einzige App.</span></h1>
 <p class="lead rise" style="--d: .35s">Schluss mit Telefon, Nachrichten und Papierzetteln. Bestellen Sie Obst, Gemüse, Getränke, Fleisch und Verpackungen mit wenigen Klicks, auch mitten im Service.</p>
 <div class="rise" style="display: flex; gap: 12px; flex-wrap: wrap; --d: .5s"><a href="#tarifs" class="btn-black">Konto erstellen</a><a href="#comment" class="btn-line">So funktioniert’s</a></div>
 </div>
 <div class="ph-panel rise" style="--d: .3s">
-<img class="big" src="/assets/salade.webp" alt="" aria-hidden="true">
-<img class="sm" src="/assets/tomate.webp" alt="" aria-hidden="true" style="left: 40px; top: 40px; width: 110px; height: 110px; animation: bob 7s ease-in-out infinite"><img class="sm" src="/assets/citron.webp" alt="" aria-hidden="true" style="right: 50px; top: 70px; width: 100px; height: 110px; animation: bob 6s ease-in-out infinite -2s"><img class="sm" src="/assets/piments.webp" alt="" aria-hidden="true" style="right: 70px; bottom: 120px; width: 80px; height: 130px; animation: sway 8s ease-in-out infinite">
+<img width="560" height="519" decoding="async" class="big" src="/assets/salade.webp" alt="" aria-hidden="true">
+<img width="556" height="560" decoding="async" class="sm" src="/assets/tomate.webp" alt="" aria-hidden="true" style="left: 40px; top: 40px; width: 110px; height: 110px; animation: bob 7s ease-in-out infinite"><img width="495" height="560" decoding="async" class="sm" src="/assets/citron.webp" alt="" aria-hidden="true" style="right: 50px; top: 70px; width: 100px; height: 110px; animation: bob 6s ease-in-out infinite -2s"><img width="317" height="560" decoding="async" class="sm" src="/assets/piments.webp" alt="" aria-hidden="true" style="right: 70px; bottom: 120px; width: 80px; height: 130px; animation: sway 8s ease-in-out infinite">
 <div class="ph-card"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><div><b>Bestellung gesendet</b><span>Ihr Lieferant ist benachrichtigt</span></div></div>
 </div>
 </div>
@@ -610,7 +612,7 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 <div class="st3 reveal"><div><b>01</b><h3>Konto erstellen</h3><p>Geben Sie Ihren Betrieb und Ihre Tätigkeit an: Restaurant, Bar, Hotel oder Catering.</p></div><div><b>02</b><h3>Lieferanten finden</h3><p>Fügen Sie Ihre bisherigen Lieferanten hinzu oder entdecken Sie neue.</p></div><div><b>03</b><h3>Bestellen und verfolgen</h3><p>Bestellen Sie mit 3 Klicks und verfolgen Sie jede Lieferung bis vor Ihre Tür.</p></div></div>
 </div></section>
 <section class="section" id="tarifs" style="background: #000000; color: #ffffff; padding-top: 0"><div class="wrap">
-<div class="solo reveal"><div class="solo-side"><div class="eyebrow" style="color: #00d782">Preis</div><h2 class="h2" style="color: #ffffff; margin-top: 20px">Ein einziges Abo.<br><span class="light">Alles inklusive.</span></h2><p>Ein fester Monatspreis, unabhängig von der Anzahl Lieferanten und Bestellungen. Ohne Vertragsbindung.</p></div><div class="pr-card pr-a"><img class="pr-fruit" src="/assets/tomate.webp" alt="" aria-hidden="true"><span class="pr-tag">Restaurants</span><h3>Schneller bestellen</h3><div class="pr-price"><small>CHF</small><b>29</b><span>/ Monat</span></div><div class="pr-note">Ohne Vertragsbindung</div><a href="/de/" class="pr-cta">Konto erstellen <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><div class="pr-inc">Inklusive</div><ul class="pr-list"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00a866" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Alle Ihre Lieferanten in einer App</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00a866" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Bestellung mit 3 Klicks</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00a866" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Lieferungen in Echtzeit verfolgen</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00a866" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Vollständiger Bestellverlauf</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00a866" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>App für iOS und Android</span></li></ul></div></div>
+<div class="solo reveal"><div class="solo-side"><div class="eyebrow" style="color: #00d782">Preis</div><h2 class="h2" style="color: #ffffff; margin-top: 20px">Ein einziges Abo.<br><span class="light">Alles inklusive.</span></h2><p>Ein fester Monatspreis, unabhängig von der Anzahl Lieferanten und Bestellungen. Ohne Vertragsbindung.</p></div><div class="pr-card pr-a"><img width="556" height="560" decoding="async" class="pr-fruit" src="/assets/tomate.webp" alt="" aria-hidden="true"><span class="pr-tag">Restaurants</span><h3>Schneller bestellen</h3><div class="pr-price"><small>CHF</small><b>29</b><span>/ Monat</span></div><div class="pr-note">Ohne Vertragsbindung</div><a href="/de/" class="pr-cta">Konto erstellen <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><div class="pr-inc">Inklusive</div><ul class="pr-list"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00a866" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Alle Ihre Lieferanten in einer App</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00a866" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Bestellung mit 3 Klicks</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00a866" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Lieferungen in Echtzeit verfolgen</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00a866" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Vollständiger Bestellverlauf</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00a866" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>App für iOS und Android</span></li></ul></div></div>
 </div></section>
 <section class="section" style="padding-bottom: 0"><div class="wrap">
 <div class="faq" id="faq">
@@ -625,21 +627,26 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 </div>
 </div></section>
 <section class="section" style="padding-bottom: 0"><div class="wrap"><div class="cta-band reveal"><div><h2 class="h2">Bereit, anders<br><span class="light">zu bestellen?</span></h2><p>Erstellen Sie Ihr Konto in wenigen Minuten und geben Sie noch heute Ihre erste Bestellung auf.</p></div><div style="display: flex; gap: 12px; flex-wrap: wrap"><a href="#tarifs" class="btn-black">Konto erstellen</a><a href="/de/" class="btn-line">Kontakt aufnehmen</a></div></div></div></section>
+<!-- soorder-lettre --><section class="nl-sec"><div class="nl-box"><h2 id="nlh-h">Der Monatsbrief für Restaurants</h2><p>Einmal im Monat: Saisonprodukte, Neuheiten der Lieferanten auf SoOrder und die wichtigen Termine für die Gastronomie.</p><form class="nl-form" data-src="restaurateurs" novalidate aria-labelledby="nlh-h"><div><label for="nlh-e">Ihre E-Mail-Adresse</label><input id="nlh-e" type="email" name="email" autocomplete="email" required maxlength="200"></div><div><label for="nlh-l">Sprache</label><select id="nlh-l" name="lang"><option value="fr">Français</option><option value="de" selected>Deutsch</option><option value="it">Italiano</option><option value="en">English</option><option value="pt">Português</option><option value="es">Español</option></select></div><div class="nl-hp" aria-hidden="true"><label for="nlh-w">Website</label><input id="nlh-w" type="text" name="website" tabindex="-1" autocomplete="off"></div><div><button type="submit" class="btn-black">Anmelden</button></div></form><div class="nl-msgs" aria-live="polite"><p data-k="ok" hidden>Danke. Bestätigen Sie Ihre Anmeldung mit dem Link, den wir Ihnen soeben per E-Mail geschickt haben.</p><p data-k="invalide" hidden>Diese E-Mail-Adresse scheint nicht gültig zu sein.</p><p data-k="erreur" hidden>Die Anmeldung hat nicht funktioniert. Versuchen Sie es in einem Moment noch einmal.</p></div><p class="nl-small">Höchstens ein Brief pro Monat. Abmeldung mit einem Klick in jeder E-Mail. Ihre Adresse wird nur für diesen Brief verwendet. <a href="/de/confidentialite">Datenschutz</a></p></div></section><script src="/assets/lettre.js" defer></script><!-- /soorder-lettre -->
 <footer class="foot">
 <div class="wrap">
 <div class="foot-grid">
 <div>
-<img src="/assets/logo-blanc.svg" alt="Soorder">
+<img width="1110" height="160" loading="lazy" decoding="async" src="/assets/logo-blanc.svg" alt="Soorder">
 <p>Die Plattform, die Gastronomen mit ihren Lieferanten verbindet.</p>
 </div>
-<div><h4>PLATTFORM</h4><ul><li><a href="/de/restaurateurs">Restaurants</a></li><li><a href="/de/fournisseurs">Lieferanten</a></li><li><a href="/de/">Preise</a></li></ul></div>
-<div><h4>HILFE</h4><ul><li><a href="/de/">FAQ</a></li><li><a href="/de/">Kontakt</a></li><li><a href="/de/parrainage">Empfehlungsprogramm</a></li></ul></div>
-<div><h4>RECHTLICHES</h4><ul><li><a href="/de/mentions-legales">Impressum</a></li><li><a href="/de/confidentialite">Datenschutzerklärung</a></li><li><a href="/de/cgu">AGB</a></li></ul></div>
+<div><h2 class="foot-h">PLATTFORM</h2><ul><li><a href="/de/restaurateurs">Restaurants</a></li><li><a href="/de/fournisseurs">Lieferanten</a></li><li><a href="/de/">Preise</a></li></ul></div>
+<div><h2 class="foot-h">HILFE</h2><ul><li><a href="/de/">FAQ</a></li><li><a href="/de/">Kontakt</a></li><li><a href="/de/parrainage">Empfehlungsprogramm</a></li></ul></div>
+<div><h2 class="foot-h">RECHTLICHES</h2><ul><li><a href="/de/mentions-legales">Impressum</a></li><li><a href="/de/confidentialite">Datenschutzerklärung</a></li><li><a href="/de/cgu">AGB</a></li></ul></div>
 </div>
 <div class="foot-legal"><span>© 2026 Soorder — Soclic Group Sàrl, Genf</span><span>soorder.ch</span></div>
 </div>
 </footer>
 </div>
 
+<script src="/assets/aide.js" defer></script>
+<script src="/assets/ref.js" defer></script>
+<script src="/assets/banner.js" defer></script>
+<script src="/assets/stats.js" defer></script>
 </body>
 </html>

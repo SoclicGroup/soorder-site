@@ -2,7 +2,7 @@
 <html lang="de-CH">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' ; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://roamxurdzxeokuglmiji.supabase.co; connect-src 'self' https://formspree.io https://roamxurdzxeokuglmiji.supabase.co; form-action https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' ; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://roamxurdzxeokuglmiji.supabase.co; connect-src 'self' https://formspree.io https://roamxurdzxeokuglmiji.supabase.co; form-action https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://soorder.ch/de/fournisseurs-restaurants/poissonnerie">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -28,8 +28,23 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="text/markdown" title="Soorder für KI" href="https://soorder.ch/llms.txt">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/montserrat-latin.woff" as="font" type="font/woff" crossorigin><style>@font-face{font-family:'Montserrat';font-style:normal;font-weight:300 800;font-display:swap;src:url(/assets/fonts/montserrat-latin.woff) format('woff')}.vbadge{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:700;color:#0a6b43;background:#e6f9f0;border-radius:999px;padding:3px 10px 3px 6px;white-space:nowrap;vertical-align:middle}.v-ver{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 10px;font-size:14px;color:#3d4440}
+:where(img[width][height]){height:auto}:where(a,button,summary,[tabindex]):focus-visible{outline:2.5px solid #00a866;outline-offset:2px;border-radius:4px}.skip{position:absolute;left:12px;top:-60px;z-index:100;background:#000;color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;text-decoration:none}.skip:focus{top:12px}.nav-logo{display:inline-flex;align-items:center;min-height:44px}.foot h2.foot-h{margin:0 0 20px;font-size:14px;font-weight:700;letter-spacing:2px;color:#00d782}.qa summary{min-height:28px}
+.seo-intro{max-width:760px;font-size:17px;line-height:1.75;color:#3d4440;margin:0 0 30px}
+.seo-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;margin-top:56px;padding-top:40px;border-top:1px solid #e7e9e8}
+.seo-grid h2{margin:0 0 16px;font-size:26px;font-weight:800;letter-spacing:-.02em}
+.seo-list{margin:0;padding:0 0 0 20px;font-size:16px;line-height:1.7;color:#3d4440}
+.seo-list li+li{margin-top:8px}
+.seo-faq h3{margin:0 0 6px;font-size:17px;font-weight:700}
+.seo-faq p{margin:0 0 20px;font-size:16px;line-height:1.7;color:#3d4440}
+.seo-links{margin-top:48px;padding-top:32px;border-top:1px solid #e7e9e8}
+.seo-links h2{margin:0 0 14px;font-size:20px;font-weight:800}
+.seo-links ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.seo-links a{display:inline-block;padding:8px 14px;border:1px solid #e7e9e8;border-radius:999px;font-size:14px;font-weight:600;color:#3d4440}
+.seo-links a:hover{border-color:#000;color:#000}
+.crumbs{font-size:14px;color:#5f6661;margin-top:24px}.crumbs a{color:#5f6661;text-decoration:underline}
+@media (max-width:860px){.seo-grid{grid-template-columns:minmax(0,1fr)}}
+</style>
 <style>
 
 body{margin:0;background:#ffffff}
@@ -252,7 +267,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .how-t{display:block;margin:8px 0 0;font-size:24px;font-weight:700;letter-spacing:-.02em}
 .how-item:not(.on) .how-t{color:#5f6661}
 .how-subs{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
-.how-sub{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:500;color:#8a918d;transition:color .3s}
+.how-sub{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:500;color:#646b67;transition:color .3s}
 .how-sub i{width:22px;height:22px;border-radius:50%;border:1.5px solid #c9d0cc;display:grid;place-items:center;color:#000000;flex-shrink:0;transition:background-color .3s,border-color .3s}
 .how-sub i svg{opacity:0;transition:opacity .2s}
 .how-sub.ok{color:#000000}
@@ -274,7 +289,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .scr-avatar{width:28px;height:28px;border-radius:50%;background:#00d782;color:#000000;display:grid;place-items:center;font-size:11px;font-weight:800}
 .scr{flex:1;display:flex;flex-direction:column;gap:11px;padding:6px 16px 12px;position:relative;animation:scrIn .45s cubic-bezier(.2,.7,.2,1) both}
 @keyframes scrIn{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:none}}
-.scr-kicker{font-size:10px;font-weight:700;letter-spacing:2px;color:#00a866}
+.scr-kicker{color:#0a6b43!important;font-size:10px;font-weight:700;letter-spacing:2px;color:#00a866}
 .scr-title{font-size:21px;font-weight:800;letter-spacing:-.02em;line-height:1.15;margin-top:-5px}
 .tabbar{display:flex;justify-content:space-around;align-items:center;height:56px;border-top:1px solid #eef1ef;color:#9aa19d;flex-shrink:0}
 .tb{width:40px;height:34px;border-radius:12px;display:grid;place-items:center}
@@ -288,7 +303,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .fld{border:1.5px solid #e3e7e5;border-radius:14px;padding:8px 13px;transition:border-color .25s,box-shadow .25s,background-color .25s}
 .fld.focus{border-color:#00d782;box-shadow:0 0 0 4px rgba(0,215,130,.15)}
 .fld.done{background:#f6fbf8;border-color:#cfeedd}
-.fld small{display:block;font-size:10px;color:#6b726e;font-weight:500}
+.fld small{display:block;font-size:10px;color:#5f6661;font-weight:500}
 .fld .type{display:inline-block;max-width:0;overflow:hidden;white-space:nowrap;vertical-align:bottom;font-size:13px;font-weight:600;transition:max-width .6s steps(16)}
 .fld.done .type{max-width:230px}
 .pills{display:flex;gap:6px}
@@ -300,7 +315,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .scr-btn .b-done{display:none}.scr-btn.done .b-done{display:flex;align-items:center;gap:8px}.scr-btn.done .b-go{display:none}
 
 /* screen 2 */
-.srch{display:flex;align-items:center;gap:8px;border-radius:999px;background:#f1f4f2;padding:10px 14px;font-size:12px;color:#6b726e}
+.srch{display:flex;align-items:center;gap:8px;border-radius:999px;background:#f1f4f2;padding:10px 14px;font-size:12px;color:#5f6661}
 .chips{display:flex;gap:6px}
 .chip{font-size:11px;font-weight:700;padding:6px 10px;border-radius:999px;white-space:nowrap;transition:all .3s}
 .c-all{background:#000000;color:#ffffff}
@@ -315,7 +330,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .sup-img img{width:32px;height:32px;object-fit:contain}
 .bg-g{background:#dff7ea}.bg-o{background:#ffe9cc}.bg-r{background:#ffe0dc}.bg-y{background:#fff3c4}.bg-b{background:#dde8ff}
 .sup b{display:block;font-size:13px;font-weight:700}
-.sup span{display:block;font-size:11px;color:#6b726e}
+.sup span{display:block;font-size:11px;color:#5f6661}
 .sup-add{margin-left:auto;width:30px;height:30px;border-radius:50%;border:1.5px solid #000000;display:grid;place-items:center;font-size:16px;font-weight:600;flex-shrink:0;color:#000000;transition:all .3s}
 .sup-add .tick{display:none}
 .added .sup-add.go{background:#00d782;border-color:#00d782}
@@ -431,7 +446,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .fl input,.fl textarea,.fl select{font:inherit;font-size:17px;color:#000000;background:#ffffff;border:1.5px solid #dfe4e1;border-radius:14px;padding:15px 16px;outline:none;transition:border-color .2s,box-shadow .2s}
 .fl textarea{min-height:130px;resize:vertical}
 .fl input:focus,.fl textarea:focus,.fl select:focus{border-color:#00d782;box-shadow:0 0 0 4px rgba(0,215,130,.18)}
-.fl input::placeholder,.fl textarea::placeholder{color:#8a918d}
+.fl input::placeholder,.fl textarea::placeholder{color:#646b67}
 fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 .seg{display:flex;gap:10px;flex-wrap:wrap}
 .seg label{position:relative;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 18px;border-radius:14px;background:#ffffff;border:1.5px solid #dfe4e1;font-size:16px;font-weight:600;cursor:pointer;transition:border-color .2s,background-color .2s}
@@ -458,7 +473,7 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 .cmp-a{background:#f6f8f7}
 .cmp-b{background:#000000;color:#ffffff}
 .cmp-col h3{margin:0 0 28px;font-size:14px;font-weight:700;letter-spacing:3px;text-transform:uppercase}
-.cmp-a h3{color:#8a918d}.cmp-b h3{color:#00d782}
+.cmp-a h3{color:#646b67}.cmp-b h3{color:#00d782}
 .cmp-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:20px}
 .cmp-col li{display:flex;gap:14px;align-items:flex-start;font-size:19px;line-height:1.45;font-weight:500}
 .cmp-a li{color:#5f6661}
@@ -602,21 +617,6 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 .dir-cta p{margin:0 auto 0 0;font-size:17px;font-weight:600}
 @media (max-width:640px){.wrap{padding:0 16px}}
 
-
-.seo-intro{max-width:760px;font-size:17px;line-height:1.75;color:#3d4440;margin:0 0 30px}
-.seo-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;margin-top:56px;padding-top:40px;border-top:1px solid #e7e9e8}
-.seo-grid h2{margin:0 0 16px;font-size:26px;font-weight:800;letter-spacing:-.02em}
-.seo-list{margin:0;padding:0 0 0 20px;font-size:16px;line-height:1.7;color:#3d4440}
-.seo-list li+li{margin-top:8px}
-.seo-faq h3{margin:0 0 6px;font-size:17px;font-weight:700}
-.seo-faq p{margin:0 0 20px;font-size:16px;line-height:1.7;color:#3d4440}
-.seo-links{margin-top:48px;padding-top:32px;border-top:1px solid #e7e9e8}
-.seo-links h2{margin:0 0 14px;font-size:20px;font-weight:800}
-.seo-links ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-.seo-links a{display:inline-block;padding:8px 14px;border:1px solid #e7e9e8;border-radius:999px;font-size:14px;font-weight:600;color:#3d4440}
-.seo-links a:hover{border-color:#000;color:#000}
-.crumbs{font-size:14px;color:#5f6661;margin-top:24px}.crumbs a{color:#5f6661;text-decoration:underline}
-@media (max-width:860px){.seo-grid{grid-template-columns:minmax(0,1fr)}}
 </style>
 <link rel="canonical" href="https://soorder.ch/annuaire">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://soorder.ch/de/"}, {"@type": "ListItem", "position": 2, "name": "Verzeichnis", "item": "https://soorder.ch/de/annuaire"}, {"@type": "ListItem", "position": 3, "name": "Fisch", "item": "https://soorder.ch/de/fournisseurs-restaurants/poissonnerie"}]}</script>
@@ -628,11 +628,12 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 <link rel="alternate" hreflang="x-default" href="https://soorder.ch/fournisseurs-restaurants/poissonnerie">
 </head>
 <body>
+<a class="skip" href="#contenu">Zum Inhalt</a>
 <div class="s">
 <section class="pg">
 <div class="wrap">
 <header class="nav light">
-<a href="/de/" class="nav-logo" aria-label="Soorder — Startseite"><img src="/assets/logo-noir.svg" alt="Soorder"></a>
+<a href="/de/" class="nav-logo" aria-label="Soorder — Startseite"><img width="1110" height="160" decoding="async" src="/assets/logo-noir.svg" alt="Soorder"></a>
 <nav class="nav-links" aria-label="Hauptnavigation">
 <a href="/de/restaurateurs">Restaurants</a>
 <a href="/de/fournisseurs">Lieferanten</a>
@@ -640,13 +641,13 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 <a href="/de/">FAQ</a>
 </nav>
 <div class="nav-actions">
-<details class="lang"><summary aria-label="Sprache"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>DE</span></summary><div class="lang-menu"><a href="/fournisseurs-restaurants/poissonnerie" lang="fr">Français</a><a href="/de/fournisseurs-restaurants/poissonnerie" lang="de-CH" aria-current="true">Deutsch</a><a href="/it/fournisseurs-restaurants/poissonnerie" lang="it-CH">Italiano</a><a href="/en/fournisseurs-restaurants/poissonnerie" lang="en">English</a></div></details>
+<details class="lang"><summary aria-label="Sprache"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>DE</span></summary><div class="lang-menu"><a href="/fournisseurs-restaurants/poissonnerie" lang="fr">Français</a><a href="/de/fournisseurs-restaurants/poissonnerie" lang="de-CH" aria-current="true">Deutsch</a><a href="/it/fournisseurs-restaurants/poissonnerie" lang="it-CH">Italiano</a><a href="/en/fournisseurs-restaurants/poissonnerie" lang="en">English</a><a href="/pt/" lang="pt">Português</a><a href="/es/" lang="es">Español</a></div></details>
 <a href="/de/" class="btn-green">Loslegen</a>
 </div>
 </header>
 <div class="crumbs"><a href="/de/">Startseite</a> / <a href="/de/annuaire">Verzeichnis</a> / Fisch</div>
 <div class="pg-head">
-<h1>Lieferanten für Fisch und Meeresfrüchte für Restaurants</h1>
+<h1 id="contenu" tabindex="-1">Lieferanten für Fisch und Meeresfrüchte für Restaurants</h1>
 <p>Die Lieferanten für Fisch und Meeresfrüchte, die Restaurants in der Westschweiz beliefern. Katalog, Preise, Mindestbestellwert und Lieferung an einem Ort.</p>
 </div>
 <p class="seo-intro">Für ein Restaurant wirkt sich die Wahl der Lieferanten für Fisch und Meeresfrüchte auf die Qualität der Karte wie auf die Marge aus. Hier sind jene, die mit SoOrder liefern, und die Punkte, die Sie vor der Bestellung prüfen sollten.</p>
@@ -673,12 +674,12 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 <div class="wrap">
 <div class="foot-grid">
 <div>
-<img src="/assets/logo-blanc.svg" alt="Soorder">
+<img width="1110" height="160" decoding="async" src="/assets/logo-blanc.svg" alt="Soorder">
 <p>Die Plattform, die Gastronomen mit ihren Lieferanten verbindet.</p>
 </div>
-<div><h4>PLATTFORM</h4><ul><li><a href="/de/restaurateurs">Restaurants</a></li><li><a href="/de/fournisseurs">Lieferanten</a></li><li><a href="/de/">Preise</a></li></ul></div>
-<div><h4>HILFE</h4><ul><li><a href="/de/">FAQ</a></li><li><a href="/de/">Kontakt</a></li><li><a href="/de/parrainage">Empfehlungsprogramm</a></li></ul></div>
-<div><h4>RECHTLICHES</h4><ul><li><a href="/de/mentions-legales">Impressum</a></li><li><a href="/de/confidentialite">Datenschutzerklärung</a></li><li><a href="/de/cgu">AGB</a></li></ul></div>
+<div><h2 class="foot-h">PLATTFORM</h2><ul><li><a href="/de/restaurateurs">Restaurants</a></li><li><a href="/de/fournisseurs">Lieferanten</a></li><li><a href="/de/">Preise</a></li><li><a href="/de/metiers">Nach Branche</a></li><li><a href="/de/demo">Demo</a></li><li><a href="/de/crm-fournisseurs">CRM</a></li><li><a href="/de/nouveautes">Neuigkeiten</a></li></ul></div>
+<div><h2 class="foot-h">HILFE</h2><ul><li><a href="/de/">FAQ</a></li><li><a href="/de/">Kontakt</a></li><li><a href="/de/parrainage">Empfehlungsprogramm</a></li><li><a href="/de/inviter-mon-fournisseur">Meinen Lieferanten einladen</a></li><li><a href="/de/ambassadeur">Botschafter</a></li><li><a href="/de/outils-fournisseurs">Werkzeuge für Lieferanten</a></li><li><a href="/de/apercu-catalogue">Katalog-Vorschau</a></li><li><a href="/de/fiduciaires">Treuhänder</a></li><li><a href="/de/ia">KI in SoOrder</a></li><li><a href="/de/integrations">Integrationen und API</a></li><li><a href="/de/reponses">Kurze Antworten</a></li><li><a href="/de/guide-excel">Excel-Leitfaden</a></li><li><a href="/de/calendrier-saison">Saisonkalender</a></li><li><a href="/de/calendrier-restauration">Kalender der Feiertage</a></li><li><a href="/de/institutions">Institutionen</a></li><li><a href="/de/livreurs">Fahrer-App</a></li><li><a href="/de/application">App</a></li><li><a href="/de/questions-restaurateurs">Fragen der Restaurants</a></li><li><a href="/de/avant-apres">Vorher und nachher</a></li><li><a href="/de/lettre">Monatsbrief</a></li><li><a href="/de/aide">Hilfe-Center</a></li></ul></div>
+<div><h2 class="foot-h">RECHTLICHES</h2><ul><li><a href="/de/mentions-legales">Impressum</a></li><li><a href="/de/confidentialite">Datenschutzerklärung</a></li><li><a href="/de/cgu">AGB</a></li></ul></div>
 </div>
 <div class="foot-legal"><span>© 2026 Soorder — Soclic Group Sàrl, Genf</span><span>soorder.ch</span></div>
 </div>
@@ -686,5 +687,8 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 </div>
 <script src="/assets/i18n.js" defer></script>
 <script src="/assets/annuaire.js" defer></script>
+<script src="/assets/ref.js" defer></script>
+<script src="/assets/banner.js" defer></script>
+<script src="/assets/stats.js" defer></script>
 </body>
 </html>

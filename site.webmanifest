@@ -1,12 +1,40 @@
 {
-  "name": "Soorder",
-  "short_name": "Soorder",
+  "name": "SoOrder",
+  "short_name": "SoOrder",
+  "description": "Commandes entre restaurants et fournisseurs, annuaire et vitrines des fournisseurs.",
+  "id": "/",
+  "start_url": "/?source=app",
+  "scope": "/",
+  "lang": "fr",
   "icons": [
-    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ],
   "theme_color": "#000000",
-  "background_color": "#000000",
-  "display": "standalone"
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "shortcuts": [
+    {
+      "name": "Annuaire des fournisseurs",
+      "url": "/annuaire"
+    },
+    {
+      "name": "Démo",
+      "url": "/demo"
+    }
+  ]
 }

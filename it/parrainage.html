@@ -2,7 +2,7 @@
 <html lang="it-CH">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UtsSKuNyAHlbpaQxdHBriMcmrO475y/8Wa1bIkxg7qc=' 'sha256-fgxC8KP/EcvjfBabRAOqDSmyM/BAouYyM1bPMAOFuCI='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UtsSKuNyAHlbpaQxdHBriMcmrO475y/8Wa1bIkxg7qc=' 'sha256-fgxC8KP/EcvjfBabRAOqDSmyM/BAouYyM1bPMAOFuCI='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://formspree.io https://roamxurdzxeokuglmiji.supabase.co; form-action https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Programma di referral Soorder — Fino a CHF 100 per segnalazione</title>
@@ -34,8 +34,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="text/markdown" title="Soorder pour les IA" href="https://soorder.ch/llms.txt">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://soorder.ch/#organization", "name": "Soorder", "legalName": "Soclic Group Sàrl", "url": "https://soorder.ch/", "logo": "https://soorder.ch/Logo-soorder.png", "taxID": "CHE-430.016.769", "email": "contact@soorder.ch", "address": {"@type": "PostalAddress", "streetAddress": "Rue de la Navigation 1", "postalCode": "1201", "addressLocality": "Genève", "addressCountry": "CH"}, "areaServed": "CH", "sameAs": ["https://www.instagram.com/soorder.ch"]}, {"@type": "WebSite", "@id": "https://soorder.ch/#website", "url": "https://soorder.ch/", "name": "Soorder", "inLanguage": ["fr-CH", "de-CH", "it-CH", "en"], "publisher": {"@id": "https://soorder.ch/#organization"}}, {"@type": "WebPage", "url": "https://soorder.ch/it/parrainage", "name": "Programma di referral Soorder — Fino a CHF 100 per segnalazione", "description": "Consigliate Soorder a un ristoratore (CHF 50) o a un fornitore (CHF 100) e ricevete una commissione per ogni iscrizione.", "inLanguage": "it-CH", "isPartOf": {"@id": "https://soorder.ch/#website"}}]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/montserrat-latin.woff" as="font" type="font/woff" crossorigin><style>@font-face{font-family:'Montserrat';font-style:normal;font-weight:300 800;font-display:swap;src:url(/assets/fonts/montserrat-latin.woff) format('woff')}:where(img[width][height]){height:auto}:where(a,button,summary,[tabindex]):focus-visible{outline:2.5px solid #00a866;outline-offset:2px;border-radius:4px}.skip{position:absolute;left:12px;top:-60px;z-index:100;background:#000;color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;text-decoration:none}.skip:focus{top:12px}.nav-logo{display:inline-flex;align-items:center;min-height:44px}.foot h2.foot-h{margin:0 0 20px;font-size:14px;font-weight:700;letter-spacing:2px;color:#00d782}.qa summary{min-height:28px}</style>
 <style>
 
 body{margin:0;background:#ffffff}
@@ -258,7 +257,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .how-t{display:block;margin:8px 0 0;font-size:24px;font-weight:700;letter-spacing:-.02em}
 .how-item:not(.on) .how-t{color:#5f6661}
 .how-subs{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
-.how-sub{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:500;color:#8a918d;transition:color .3s}
+.how-sub{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:500;color:#646b67;transition:color .3s}
 .how-sub i{width:22px;height:22px;border-radius:50%;border:1.5px solid #c9d0cc;display:grid;place-items:center;color:#000000;flex-shrink:0;transition:background-color .3s,border-color .3s}
 .how-sub i svg{opacity:0;transition:opacity .2s}
 .how-sub.ok{color:#000000}
@@ -280,7 +279,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .scr-avatar{width:28px;height:28px;border-radius:50%;background:#00d782;color:#000000;display:grid;place-items:center;font-size:11px;font-weight:800}
 .scr{flex:1;display:flex;flex-direction:column;gap:11px;padding:6px 16px 12px;position:relative;animation:scrIn .45s cubic-bezier(.2,.7,.2,1) both}
 @keyframes scrIn{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:none}}
-.scr-kicker{font-size:10px;font-weight:700;letter-spacing:2px;color:#00a866}
+.scr-kicker{color:#0a6b43!important;font-size:10px;font-weight:700;letter-spacing:2px;color:#00a866}
 .scr-title{font-size:21px;font-weight:800;letter-spacing:-.02em;line-height:1.15;margin-top:-5px}
 .tabbar{display:flex;justify-content:space-around;align-items:center;height:56px;border-top:1px solid #eef1ef;color:#9aa19d;flex-shrink:0}
 .tb{width:40px;height:34px;border-radius:12px;display:grid;place-items:center}
@@ -294,7 +293,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .fld{border:1.5px solid #e3e7e5;border-radius:14px;padding:8px 13px;transition:border-color .25s,box-shadow .25s,background-color .25s}
 .fld.focus{border-color:#00d782;box-shadow:0 0 0 4px rgba(0,215,130,.15)}
 .fld.done{background:#f6fbf8;border-color:#cfeedd}
-.fld small{display:block;font-size:10px;color:#6b726e;font-weight:500}
+.fld small{display:block;font-size:10px;color:#5f6661;font-weight:500}
 .fld .type{display:inline-block;max-width:0;overflow:hidden;white-space:nowrap;vertical-align:bottom;font-size:13px;font-weight:600;transition:max-width .6s steps(16)}
 .fld.done .type{max-width:230px}
 .pills{display:flex;gap:6px}
@@ -306,7 +305,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .scr-btn .b-done{display:none}.scr-btn.done .b-done{display:flex;align-items:center;gap:8px}.scr-btn.done .b-go{display:none}
 
 /* screen 2 */
-.srch{display:flex;align-items:center;gap:8px;border-radius:999px;background:#f1f4f2;padding:10px 14px;font-size:12px;color:#6b726e}
+.srch{display:flex;align-items:center;gap:8px;border-radius:999px;background:#f1f4f2;padding:10px 14px;font-size:12px;color:#5f6661}
 .chips{display:flex;gap:6px}
 .chip{font-size:11px;font-weight:700;padding:6px 10px;border-radius:999px;white-space:nowrap;transition:all .3s}
 .c-all{background:#000000;color:#ffffff}
@@ -321,7 +320,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .sup-img img{width:32px;height:32px;object-fit:contain}
 .bg-g{background:#dff7ea}.bg-o{background:#ffe9cc}.bg-r{background:#ffe0dc}.bg-y{background:#fff3c4}.bg-b{background:#dde8ff}
 .sup b{display:block;font-size:13px;font-weight:700}
-.sup span{display:block;font-size:11px;color:#6b726e}
+.sup span{display:block;font-size:11px;color:#5f6661}
 .sup-add{margin-left:auto;width:30px;height:30px;border-radius:50%;border:1.5px solid #000000;display:grid;place-items:center;font-size:16px;font-weight:600;flex-shrink:0;color:#000000;transition:all .3s}
 .sup-add .tick{display:none}
 .added .sup-add.go{background:#00d782;border-color:#00d782}
@@ -437,7 +436,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .fl input,.fl textarea,.fl select{font:inherit;font-size:17px;color:#000000;background:#ffffff;border:1.5px solid #dfe4e1;border-radius:14px;padding:15px 16px;outline:none;transition:border-color .2s,box-shadow .2s}
 .fl textarea{min-height:130px;resize:vertical}
 .fl input:focus,.fl textarea:focus,.fl select:focus{border-color:#00d782;box-shadow:0 0 0 4px rgba(0,215,130,.18)}
-.fl input::placeholder,.fl textarea::placeholder{color:#8a918d}
+.fl input::placeholder,.fl textarea::placeholder{color:#646b67}
 fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 .seg{display:flex;gap:10px;flex-wrap:wrap}
 .seg label{position:relative;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 18px;border-radius:14px;background:#ffffff;border:1.5px solid #dfe4e1;font-size:16px;font-weight:600;cursor:pointer;transition:border-color .2s,background-color .2s}
@@ -464,7 +463,7 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 .cmp-a{background:#f6f8f7}
 .cmp-b{background:#000000;color:#ffffff}
 .cmp-col h3{margin:0 0 28px;font-size:14px;font-weight:700;letter-spacing:3px;text-transform:uppercase}
-.cmp-a h3{color:#8a918d}.cmp-b h3{color:#00d782}
+.cmp-a h3{color:#646b67}.cmp-b h3{color:#00d782}
 .cmp-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:20px}
 .cmp-col li{display:flex;gap:14px;align-items:flex-start;font-size:19px;line-height:1.45;font-weight:500}
 .cmp-a li{color:#5f6661}
@@ -591,11 +590,12 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 </style>
 </head>
 <body>
+<a class="skip" href="#contenu">Vai al contenuto</a>
 <div class="s">
 <section class="ph">
 <div class="wrap">
 <header class="nav light">
-<a href="/it/" class="nav-logo" aria-label="Soorder — home"><img src="/assets/logo-noir.svg" alt="Soorder"></a>
+<a href="/it/" class="nav-logo" aria-label="Soorder — home"><img width="1110" height="160" decoding="async" src="/assets/logo-noir.svg" alt="Soorder"></a>
 <nav class="nav-links" aria-label="Navigazione principale">
 <a href="/it/restaurateurs">Ristoratori</a>
 <a href="/it/fournisseurs">Fornitori</a>
@@ -603,20 +603,20 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 <a href="#faq">FAQ</a>
 </nav>
 <div class="nav-actions">
-<details class="lang"><summary aria-label="Lingua"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>IT</span></summary><div class="lang-menu"><a href="/parrainage" lang="fr">Français</a><a href="/de/parrainage" lang="de-CH">Deutsch</a><a href="/it/parrainage" lang="it-CH" aria-current="true">Italiano</a><a href="/en/parrainage" lang="en">English</a></div></details>
+<details class="lang"><summary aria-label="Lingua"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>IT</span></summary><div class="lang-menu"><a href="/parrainage" lang="fr">Français</a><a href="/de/parrainage" lang="de-CH">Deutsch</a><a href="/it/parrainage" lang="it-CH" aria-current="true">Italiano</a><a href="/en/parrainage" lang="en">English</a><a href="/pt/" lang="pt">Português</a><a href="/es/" lang="es">Español</a></div></details>
 <a href="/it/" class="btn-green">Inizia</a>
 </div>
 </header>
 <div class="ph-grid" style="margin-top: 40px">
 <div style="display: flex; flex-direction: column; gap: 32px">
 <div class="eyebrow rise" style="color: #243f2f; --d: .1s">Programma di referral</div>
-<h1 class="h1 rise" style="--d: .2s">Raccomandate Soorder.<span class="light">Guadagnate fino a CHF 100.</span></h1>
+<h1 id="contenu" tabindex="-1" class="h1 rise" style="--d: .2s">Raccomandate Soorder.<span class="light">Guadagnate fino a CHF 100.</span></h1>
 <p class="lead rise" style="--d: .35s">Conoscete un ristoratore o un fornitore che perde tempo con gli ordini? Presentategli Soorder e ricevete una commissione alla sua iscrizione.</p>
 <div class="rise" style="display: flex; gap: 12px; flex-wrap: wrap; --d: .5s"><a href="#devenir-parrain" class="btn-black">Diventa referente</a><a href="#simulateur" class="btn-line">Calcola i guadagni</a></div>
 </div>
 <div class="ph-panel rise" style="--d: .3s">
-<img class="big" src="/assets/citron.webp" alt="" aria-hidden="true">
-<img class="sm" src="/assets/tomate.webp" alt="" aria-hidden="true" style="left: 40px; top: 40px; width: 110px; height: 110px; animation: bob 7s ease-in-out infinite"><img class="sm" src="/assets/orange.webp" alt="" aria-hidden="true" style="right: 40px; top: 60px; width: 120px; height: 120px; animation: bob 6s ease-in-out infinite -2s"><img class="sm" src="/assets/piments.webp" alt="" aria-hidden="true" style="left: 70px; bottom: 120px; width: 80px; height: 130px; animation: sway 8s ease-in-out infinite">
+<img width="495" height="560" decoding="async" class="big" src="/assets/citron.webp" alt="" aria-hidden="true">
+<img width="556" height="560" decoding="async" class="sm" src="/assets/tomate.webp" alt="" aria-hidden="true" style="left: 40px; top: 40px; width: 110px; height: 110px; animation: bob 7s ease-in-out infinite"><img width="560" height="502" decoding="async" class="sm" src="/assets/orange.webp" alt="" aria-hidden="true" style="right: 40px; top: 60px; width: 120px; height: 120px; animation: bob 6s ease-in-out infinite -2s"><img width="317" height="560" decoding="async" class="sm" src="/assets/piments.webp" alt="" aria-hidden="true" style="left: 70px; bottom: 120px; width: 80px; height: 130px; animation: sway 8s ease-in-out infinite">
 <div class="ph-card"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><div><b>Commissione confermata</b><span>Un ristoratore si è iscritto grazie a voi</span></div></div>
 </div>
 </div>
@@ -625,8 +625,8 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 <section class="section" style="padding-top: 40px"><div class="wrap">
 <div class="section-head reveal"><div style="display: flex; flex-direction: column; gap: 20px"><div class="eyebrow" style="color: #243f2f">Le vostre commissioni</div><h2 class="h2">Un premio<br><span class="light">per ogni iscrizione.</span></h2></div><p>L’importo dipende dal profilo della persona che raccomandate. Nessun tetto: più raccomandate, più guadagnate.</p></div>
 <div class="amt reveal">
-<div class="amt-card amt-a"><small>Per ristoratore</small><b>CHF 50</b><p>Per ogni ristorante, bar, hotel o catering che si abbona grazie a voi.</p><img src="/assets/tomate.webp" alt="" aria-hidden="true"></div>
-<div class="amt-card amt-b"><small>Per fornitore</small><b>CHF 100</b><p>Per ogni grossista, ortofrutta o distributore che si unisce a Soorder grazie a voi.</p><img src="/assets/ananas.webp" alt="" aria-hidden="true" style="width: 100px; height: 160px"></div>
+<div class="amt-card amt-a"><small>Per ristoratore</small><b>CHF 50</b><p>Per ogni ristorante, bar, hotel o catering che si abbona grazie a voi.</p><img width="556" height="560" decoding="async" src="/assets/tomate.webp" alt="" aria-hidden="true"></div>
+<div class="amt-card amt-b"><small>Per fornitore</small><b>CHF 100</b><p>Per ogni grossista, ortofrutta o distributore che si unisce a Soorder grazie a voi.</p><img width="276" height="560" loading="lazy" decoding="async" src="/assets/ananas.webp" alt="" aria-hidden="true" style="width: 100px; height: 160px"></div>
 </div>
 </div></section>
 <section class="section dark" id="simulateur"><div class="wrap">
@@ -684,12 +684,12 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 <div class="wrap">
 <div class="foot-grid">
 <div>
-<img src="/assets/logo-blanc.svg" alt="Soorder">
+<img width="1110" height="160" loading="lazy" decoding="async" src="/assets/logo-blanc.svg" alt="Soorder">
 <p>La piattaforma che collega i ristoratori ai loro fornitori.</p>
 </div>
-<div><h4>PIATTAFORMA</h4><ul><li><a href="/it/restaurateurs">Ristoratori</a></li><li><a href="/it/fournisseurs">Fornitori</a></li><li><a href="/it/">Prezzi</a></li></ul></div>
-<div><h4>AIUTO</h4><ul><li><a href="/it/">FAQ</a></li><li><a href="/it/">Contatto</a></li><li><a href="/it/parrainage">Programma di referral</a></li></ul></div>
-<div><h4>LEGALE</h4><ul><li><a href="/it/mentions-legales">Note legali</a></li><li><a href="/it/confidentialite">Informativa sulla privacy</a></li><li><a href="/it/cgu">Condizioni generali</a></li></ul></div>
+<div><h2 class="foot-h">PIATTAFORMA</h2><ul><li><a href="/it/restaurateurs">Ristoratori</a></li><li><a href="/it/fournisseurs">Fornitori</a></li><li><a href="/it/">Prezzi</a></li></ul></div>
+<div><h2 class="foot-h">AIUTO</h2><ul><li><a href="/it/">FAQ</a></li><li><a href="/it/">Contatto</a></li><li><a href="/it/parrainage">Programma di referral</a></li></ul></div>
+<div><h2 class="foot-h">LEGALE</h2><ul><li><a href="/it/mentions-legales">Note legali</a></li><li><a href="/it/confidentialite">Informativa sulla privacy</a></li><li><a href="/it/cgu">Condizioni generali</a></li></ul></div>
 </div>
 <div class="foot-legal"><span>© 2026 Soorder — Soclic Group Sàrl, Ginevra</span><span>soorder.ch</span></div>
 </div>
@@ -718,5 +718,9 @@ DC.mount(Component);
 </script>
 <script>window.SO_FORM={"ok": "Grazie! Il messaggio è stato inviato. Vi risponderemo al più presto.", "err": "Invio non riuscito. Riprovate o scriveteci a contact@soorder.ch.", "sending": "Invio…"}</script>
 <script src="/assets/form.js"></script>
+<script src="/assets/aide.js" defer></script>
+<script src="/assets/ref.js" defer></script>
+<script src="/assets/banner.js" defer></script>
+<script src="/assets/stats.js" defer></script>
 </body>
 </html>

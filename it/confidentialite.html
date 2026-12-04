@@ -2,7 +2,7 @@
 <html lang="it-CH">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' ; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' ; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://formspree.io https://roamxurdzxeokuglmiji.supabase.co; form-action https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Informativa sulla privacy — Soorder</title>
@@ -34,8 +34,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="text/markdown" title="Soorder pour les IA" href="https://soorder.ch/llms.txt">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://soorder.ch/#organization", "name": "Soorder", "legalName": "Soclic Group Sàrl", "url": "https://soorder.ch/", "logo": "https://soorder.ch/Logo-soorder.png", "taxID": "CHE-430.016.769", "email": "contact@soorder.ch", "address": {"@type": "PostalAddress", "streetAddress": "Rue de la Navigation 1", "postalCode": "1201", "addressLocality": "Genève", "addressCountry": "CH"}, "areaServed": "CH", "sameAs": ["https://www.instagram.com/soorder.ch"]}, {"@type": "WebSite", "@id": "https://soorder.ch/#website", "url": "https://soorder.ch/", "name": "Soorder", "inLanguage": ["fr-CH", "de-CH", "it-CH", "en"], "publisher": {"@id": "https://soorder.ch/#organization"}}, {"@type": "WebPage", "url": "https://soorder.ch/it/confidentialite", "name": "Informativa sulla privacy — Soorder", "description": "Come Soorder raccoglie e protegge i vostri dati personali, nel rispetto della LPD svizzera e del GDPR.", "inLanguage": "it-CH", "isPartOf": {"@id": "https://soorder.ch/#website"}}]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/montserrat-latin.woff" as="font" type="font/woff" crossorigin><style>@font-face{font-family:'Montserrat';font-style:normal;font-weight:300 800;font-display:swap;src:url(/assets/fonts/montserrat-latin.woff) format('woff')}:where(img[width][height]){height:auto}:where(a,button,summary,[tabindex]):focus-visible{outline:2.5px solid #00a866;outline-offset:2px;border-radius:4px}.skip{position:absolute;left:12px;top:-60px;z-index:100;background:#000;color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;text-decoration:none}.skip:focus{top:12px}.nav-logo{display:inline-flex;align-items:center;min-height:44px}.foot h2.foot-h{margin:0 0 20px;font-size:14px;font-weight:700;letter-spacing:2px;color:#00d782}.qa summary{min-height:28px}</style>
 <style>
 
 body{margin:0;background:#ffffff}
@@ -258,7 +257,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .how-t{display:block;margin:8px 0 0;font-size:24px;font-weight:700;letter-spacing:-.02em}
 .how-item:not(.on) .how-t{color:#5f6661}
 .how-subs{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
-.how-sub{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:500;color:#8a918d;transition:color .3s}
+.how-sub{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:500;color:#646b67;transition:color .3s}
 .how-sub i{width:22px;height:22px;border-radius:50%;border:1.5px solid #c9d0cc;display:grid;place-items:center;color:#000000;flex-shrink:0;transition:background-color .3s,border-color .3s}
 .how-sub i svg{opacity:0;transition:opacity .2s}
 .how-sub.ok{color:#000000}
@@ -280,7 +279,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .scr-avatar{width:28px;height:28px;border-radius:50%;background:#00d782;color:#000000;display:grid;place-items:center;font-size:11px;font-weight:800}
 .scr{flex:1;display:flex;flex-direction:column;gap:11px;padding:6px 16px 12px;position:relative;animation:scrIn .45s cubic-bezier(.2,.7,.2,1) both}
 @keyframes scrIn{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:none}}
-.scr-kicker{font-size:10px;font-weight:700;letter-spacing:2px;color:#00a866}
+.scr-kicker{color:#0a6b43!important;font-size:10px;font-weight:700;letter-spacing:2px;color:#00a866}
 .scr-title{font-size:21px;font-weight:800;letter-spacing:-.02em;line-height:1.15;margin-top:-5px}
 .tabbar{display:flex;justify-content:space-around;align-items:center;height:56px;border-top:1px solid #eef1ef;color:#9aa19d;flex-shrink:0}
 .tb{width:40px;height:34px;border-radius:12px;display:grid;place-items:center}
@@ -294,7 +293,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .fld{border:1.5px solid #e3e7e5;border-radius:14px;padding:8px 13px;transition:border-color .25s,box-shadow .25s,background-color .25s}
 .fld.focus{border-color:#00d782;box-shadow:0 0 0 4px rgba(0,215,130,.15)}
 .fld.done{background:#f6fbf8;border-color:#cfeedd}
-.fld small{display:block;font-size:10px;color:#6b726e;font-weight:500}
+.fld small{display:block;font-size:10px;color:#5f6661;font-weight:500}
 .fld .type{display:inline-block;max-width:0;overflow:hidden;white-space:nowrap;vertical-align:bottom;font-size:13px;font-weight:600;transition:max-width .6s steps(16)}
 .fld.done .type{max-width:230px}
 .pills{display:flex;gap:6px}
@@ -306,7 +305,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .scr-btn .b-done{display:none}.scr-btn.done .b-done{display:flex;align-items:center;gap:8px}.scr-btn.done .b-go{display:none}
 
 /* screen 2 */
-.srch{display:flex;align-items:center;gap:8px;border-radius:999px;background:#f1f4f2;padding:10px 14px;font-size:12px;color:#6b726e}
+.srch{display:flex;align-items:center;gap:8px;border-radius:999px;background:#f1f4f2;padding:10px 14px;font-size:12px;color:#5f6661}
 .chips{display:flex;gap:6px}
 .chip{font-size:11px;font-weight:700;padding:6px 10px;border-radius:999px;white-space:nowrap;transition:all .3s}
 .c-all{background:#000000;color:#ffffff}
@@ -321,7 +320,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .sup-img img{width:32px;height:32px;object-fit:contain}
 .bg-g{background:#dff7ea}.bg-o{background:#ffe9cc}.bg-r{background:#ffe0dc}.bg-y{background:#fff3c4}.bg-b{background:#dde8ff}
 .sup b{display:block;font-size:13px;font-weight:700}
-.sup span{display:block;font-size:11px;color:#6b726e}
+.sup span{display:block;font-size:11px;color:#5f6661}
 .sup-add{margin-left:auto;width:30px;height:30px;border-radius:50%;border:1.5px solid #000000;display:grid;place-items:center;font-size:16px;font-weight:600;flex-shrink:0;color:#000000;transition:all .3s}
 .sup-add .tick{display:none}
 .added .sup-add.go{background:#00d782;border-color:#00d782}
@@ -437,7 +436,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .fl input,.fl textarea,.fl select{font:inherit;font-size:17px;color:#000000;background:#ffffff;border:1.5px solid #dfe4e1;border-radius:14px;padding:15px 16px;outline:none;transition:border-color .2s,box-shadow .2s}
 .fl textarea{min-height:130px;resize:vertical}
 .fl input:focus,.fl textarea:focus,.fl select:focus{border-color:#00d782;box-shadow:0 0 0 4px rgba(0,215,130,.18)}
-.fl input::placeholder,.fl textarea::placeholder{color:#8a918d}
+.fl input::placeholder,.fl textarea::placeholder{color:#646b67}
 fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 .seg{display:flex;gap:10px;flex-wrap:wrap}
 .seg label{position:relative;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 18px;border-radius:14px;background:#ffffff;border:1.5px solid #dfe4e1;font-size:16px;font-weight:600;cursor:pointer;transition:border-color .2s,background-color .2s}
@@ -464,7 +463,7 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 .cmp-a{background:#f6f8f7}
 .cmp-b{background:#000000;color:#ffffff}
 .cmp-col h3{margin:0 0 28px;font-size:14px;font-weight:700;letter-spacing:3px;text-transform:uppercase}
-.cmp-a h3{color:#8a918d}.cmp-b h3{color:#00d782}
+.cmp-a h3{color:#646b67}.cmp-b h3{color:#00d782}
 .cmp-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:20px}
 .cmp-col li{display:flex;gap:14px;align-items:flex-start;font-size:19px;line-height:1.45;font-weight:500}
 .cmp-a li{color:#5f6661}
@@ -564,7 +563,7 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 .lg-head p{margin:20px 0 0;font-size:17px;color:#5f6661}
 .legal{display:grid;grid-template-columns:260px minmax(0,1fr);gap:72px;padding:64px 0 0}
 .lg-toc{position:sticky;top:24px;align-self:start;display:flex;flex-direction:column;gap:4px}
-.lg-toc b{font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#8a918d;margin-bottom:10px}
+.lg-toc b{font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#646b67;margin-bottom:10px}
 .lg-toc a{font-size:15px;font-weight:500;color:#4d5651;padding:8px 12px;border-radius:10px;border-left:2px solid transparent}
 .lg-toc a:hover{background:#f2f4f3;color:#000000;border-left-color:#00d782}
 .lg-body{max-width:760px}
@@ -588,10 +587,11 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 </style>
 </head>
 <body>
+<a class="skip" href="#contenu">Vai al contenuto</a>
 <div class="s">
 <section class="ph" style="padding-bottom: 0"><div class="wrap">
 <header class="nav light">
-<a href="/it/" class="nav-logo" aria-label="Soorder — home"><img src="/assets/logo-noir.svg" alt="Soorder"></a>
+<a href="/it/" class="nav-logo" aria-label="Soorder — home"><img width="1110" height="160" decoding="async" src="/assets/logo-noir.svg" alt="Soorder"></a>
 <nav class="nav-links" aria-label="Navigazione principale">
 <a href="/it/restaurateurs">Ristoratori</a>
 <a href="/it/fournisseurs">Fornitori</a>
@@ -599,28 +599,32 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 <a href="/it/">FAQ</a>
 </nav>
 <div class="nav-actions">
-<details class="lang"><summary aria-label="Lingua"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>IT</span></summary><div class="lang-menu"><a href="/confidentialite" lang="fr">Français</a><a href="/de/confidentialite" lang="de-CH">Deutsch</a><a href="/it/confidentialite" lang="it-CH" aria-current="true">Italiano</a><a href="/en/confidentialite" lang="en">English</a></div></details>
+<details class="lang"><summary aria-label="Lingua"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>IT</span></summary><div class="lang-menu"><a href="/confidentialite" lang="fr">Français</a><a href="/de/confidentialite" lang="de-CH">Deutsch</a><a href="/it/confidentialite" lang="it-CH" aria-current="true">Italiano</a><a href="/en/confidentialite" lang="en">English</a><a href="/pt/" lang="pt">Português</a><a href="/es/" lang="es">Español</a></div></details>
 <a href="/it/" class="btn-green">Inizia</a>
 </div>
 </header>
-<div class="lg-head"><div class="eyebrow" style="color: #243f2f">Informazioni legali</div><h1 class="h1" style="margin-top: 20px">Informativa sulla<br>privacy</h1><p>Ultimo aggiornamento: 12 ottobre 2026</p></div>
+<div class="lg-head"><div class="eyebrow" style="color: #243f2f">Informazioni legali</div><h1 id="contenu" tabindex="-1" class="h1" style="margin-top: 20px">Informativa sulla<br>privacy</h1><p>Ultimo aggiornamento: 12 ottobre 2026</p></div>
 <div class="legal"><nav class="lg-toc" aria-label="Indice"><b>Indice</b><a href="#responsable">Titolare del trattamento</a><a href="#collecte">Dati raccolti</a><a href="#finalites">Finalità del trattamento</a><a href="#bases">Basi giuridiche</a><a href="#destinataires">Destinatari e responsabili del trattamento</a><a href="#transferts">Trasferimenti all’estero</a><a href="#conservation">Durata di conservazione</a><a href="#securite">Sicurezza</a><a href="#droits">I vostri diritti</a><a href="#cookies">Cookie e misurazione del pubblico</a><a href="#modifications">Modifiche</a><a href="#contact">Contatto</a></nav><article class="lg-body"><section id="responsable"><h2>Titolare del trattamento</h2><div class="lg-card"><p><b>Soclic Group Sàrl</b><br>Rue de la Navigation 1, 1201 Ginevra, Svizzera<br>IDI: CHE-430.016.769<br>Email: <a href="mailto:contact@soorder.ch">contact@soorder.ch</a></p></div><p>La presente informativa spiega come raccogliamo e trattiamo i vostri dati personali quando utilizzate il sito soorder.ch e l’app Soorder, in conformità alla legge federale svizzera sulla protezione dei dati (nLPD) e, ove applicabile, al Regolamento generale europeo sulla protezione dei dati (RGPD).</p></section><section id="collecte"><h2>Dati raccolti</h2><h3>Moduli del sito</h3><ul><li>Nome e cognome, nome dell’esercizio</li><li>Indirizzo email e numero di telefono</li><li>Profilo (ristoratore, fornitore, altro) e contenuto del vostro messaggio</li></ul><h3>Account e utilizzo dell’app</h3><ul><li>Informazioni sul vostro esercizio o sulla vostra azienda</li><li>Ordini, cataloghi, fornitori e clienti associati</li><li>Dati di accesso e di utilizzo dell’app</li></ul><h3>Programma di referral</h3><ul><li>I vostri recapiti e le informazioni necessarie al versamento delle commissioni</li><li>I recapiti delle persone che raccomandate, con il loro consenso</li></ul><h3>Dati tecnici</h3><ul><li>Indirizzo IP, tipo di browser, pagine consultate, registrati nei log tecnici dell’hosting</li></ul></section><section id="finalites"><h2>Finalità del trattamento</h2><ul><li>Rispondere alle vostre richieste di contatto e di dimostrazione</li><li>Creare e gestire il vostro account, trasmettere e seguire i vostri ordini</li><li>Gestire gli abbonamenti, la fatturazione e il programma di referral</li><li>Garantire la sicurezza e il buon funzionamento del sito e dell’app</li><li>Migliorare i nostri servizi</li><li>Rispettare i nostri obblighi legali</li></ul></section><section id="bases"><h2>Basi giuridiche</h2><p>Trattiamo i vostri dati sulla base dell’esecuzione di un contratto o di misure precontrattuali (account, ordini, abbonamento), del vostro consenso (moduli), del nostro interesse legittimo (sicurezza, miglioramento del servizio) e del rispetto dei nostri obblighi legali (contabilità, fiscalità).</p></section><section id="destinataires"><h2>Destinatari e responsabili del trattamento</h2><p>I vostri dati non vengono mai venduti. Possono essere trasmessi:</p><ul><li>ai ristoratori o fornitori interessati, nella misura necessaria all’esecuzione degli ordini;</li><li>ai nostri fornitori tecnici: hosting del sito (GitHub, Inc., Stati Uniti), gestione dei moduli (Formspree, Inc., Stati Uniti), distribuzione delle app (Apple, Google);</li><li>alle autorità, quando la legge lo richiede.</li></ul></section><section id="transferts"><h2>Trasferimenti all’estero</h2><p>Alcuni fornitori si trovano fuori dalla Svizzera, in particolare negli Stati Uniti. Questi trasferimenti sono coperti da garanzie adeguate, come lo Swiss-U.S. Data Privacy Framework o clausole contrattuali tipo riconosciute dall’Incaricato federale della protezione dei dati e della trasparenza (IFPDT).</p></section><section id="conservation"><h2>Durata di conservazione</h2><p>I dati di contatto sono conservati per il tempo necessario a gestire la vostra richiesta, poi al massimo 3 anni senza nuovi scambi. I dati legati all’account sono conservati per la durata del rapporto contrattuale. I documenti contabili sono conservati 10 anni in conformità al diritto svizzero.</p></section><section id="securite"><h2>Sicurezza</h2><p>Adottiamo misure tecniche e organizzative adeguate per proteggere i vostri dati da perdita, accesso non autorizzato o divulgazione, in particolare la cifratura degli scambi (HTTPS).</p></section><section id="droits"><h2>I vostri diritti</h2><p>Disponete del diritto di accesso, rettifica, cancellazione, opposizione, limitazione e portabilità dei vostri dati, nonché del diritto di revocare il consenso in qualsiasi momento. Per esercitarli, scriveteci a <a href="mailto:contact@soorder.ch">contact@soorder.ch</a>.</p><p>Potete inoltre presentare un reclamo all’Incaricato federale della protezione dei dati e della trasparenza (IFPDT) o all’autorità di controllo del vostro paese di residenza nell’Unione europea.</p></section><section id="cookies"><h2>Cookie e misurazione del pubblico</h2><p>Il sito soorder.ch attualmente non utilizza cookie pubblicitari né strumenti di misurazione del pubblico. I caratteri tipografici sono caricati da Google Fonts (Google LLC), che in questa occasione riceve il vostro indirizzo IP; non viene installato alcun cookie. Se in futuro dovessimo utilizzare cookie o uno strumento di analisi, questa sezione sarà aggiornata e, ove richiesto dalla legge, vi sarà chiesto preventivamente il consenso.</p></section><section id="modifications"><h2>Modifiche</h2><p>Possiamo aggiornare la presente informativa per riflettere l’evoluzione dei nostri servizi o della normativa. La data dell’ultimo aggiornamento figura in alto in questa pagina.</p></section><section id="contact"><h2>Contatto</h2><p>Per qualsiasi domanda relativa ai vostri dati personali: <a href="mailto:contact@soorder.ch">contact@soorder.ch</a> o per posta a Soclic Group Sàrl, Rue de la Navigation 1, 1201 Ginevra.</p></section></article></div>
 </div></section>
 <footer class="foot">
 <div class="wrap">
 <div class="foot-grid">
 <div>
-<img src="/assets/logo-blanc.svg" alt="Soorder">
+<img width="1110" height="160" decoding="async" src="/assets/logo-blanc.svg" alt="Soorder">
 <p>La piattaforma che collega i ristoratori ai loro fornitori.</p>
 </div>
-<div><h4>PIATTAFORMA</h4><ul><li><a href="/it/restaurateurs">Ristoratori</a></li><li><a href="/it/fournisseurs">Fornitori</a></li><li><a href="/it/">Prezzi</a></li></ul></div>
-<div><h4>AIUTO</h4><ul><li><a href="/it/">FAQ</a></li><li><a href="/it/">Contatto</a></li><li><a href="/it/parrainage">Programma di referral</a></li></ul></div>
-<div><h4>LEGALE</h4><ul><li><a href="/it/mentions-legales">Note legali</a></li><li><a href="/it/confidentialite">Informativa sulla privacy</a></li><li><a href="/it/cgu">Condizioni generali</a></li></ul></div>
+<div><h2 class="foot-h">PIATTAFORMA</h2><ul><li><a href="/it/restaurateurs">Ristoratori</a></li><li><a href="/it/fournisseurs">Fornitori</a></li><li><a href="/it/">Prezzi</a></li></ul></div>
+<div><h2 class="foot-h">AIUTO</h2><ul><li><a href="/it/">FAQ</a></li><li><a href="/it/">Contatto</a></li><li><a href="/it/parrainage">Programma di referral</a></li></ul></div>
+<div><h2 class="foot-h">LEGALE</h2><ul><li><a href="/it/mentions-legales">Note legali</a></li><li><a href="/it/confidentialite">Informativa sulla privacy</a></li><li><a href="/it/cgu">Condizioni generali</a></li></ul></div>
 </div>
 <div class="foot-legal"><span>© 2026 Soorder — Soclic Group Sàrl, Ginevra</span><span>soorder.ch</span></div>
 </div>
 </footer>
 </div>
 
+<script src="/assets/aide.js" defer></script>
+<script src="/assets/ref.js" defer></script>
+<script src="/assets/banner.js" defer></script>
+<script src="/assets/stats.js" defer></script>
 </body>
 </html>

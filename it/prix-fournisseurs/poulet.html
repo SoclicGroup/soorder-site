@@ -2,7 +2,7 @@
 <html lang="it-CH">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' ; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://roamxurdzxeokuglmiji.supabase.co; connect-src 'self' https://formspree.io https://roamxurdzxeokuglmiji.supabase.co; form-action https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' ; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://roamxurdzxeokuglmiji.supabase.co; connect-src 'self' https://formspree.io https://roamxurdzxeokuglmiji.supabase.co; form-action https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Prezzi all’ingrosso: Pollo per ristoranti | Soorder</title>
@@ -27,8 +27,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="text/markdown" title="Soorder per le IA" href="https://soorder.ch/llms.txt">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/montserrat-latin.woff" as="font" type="font/woff" crossorigin><style>@font-face{font-family:'Montserrat';font-style:normal;font-weight:300 800;font-display:swap;src:url(/assets/fonts/montserrat-latin.woff) format('woff')}:where(img[width][height]){height:auto}:where(a,button,summary,[tabindex]):focus-visible{outline:2.5px solid #00a866;outline-offset:2px;border-radius:4px}.skip{position:absolute;left:12px;top:-60px;z-index:100;background:#000;color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;text-decoration:none}.skip:focus{top:12px}.nav-logo{display:inline-flex;align-items:center;min-height:44px}.foot h2.foot-h{margin:0 0 20px;font-size:14px;font-weight:700;letter-spacing:2px;color:#00d782}.qa summary{min-height:28px}</style>
 <style>
 
 body{margin:0;background:#ffffff}
@@ -251,7 +250,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .how-t{display:block;margin:8px 0 0;font-size:24px;font-weight:700;letter-spacing:-.02em}
 .how-item:not(.on) .how-t{color:#5f6661}
 .how-subs{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
-.how-sub{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:500;color:#8a918d;transition:color .3s}
+.how-sub{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:500;color:#646b67;transition:color .3s}
 .how-sub i{width:22px;height:22px;border-radius:50%;border:1.5px solid #c9d0cc;display:grid;place-items:center;color:#000000;flex-shrink:0;transition:background-color .3s,border-color .3s}
 .how-sub i svg{opacity:0;transition:opacity .2s}
 .how-sub.ok{color:#000000}
@@ -273,7 +272,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .scr-avatar{width:28px;height:28px;border-radius:50%;background:#00d782;color:#000000;display:grid;place-items:center;font-size:11px;font-weight:800}
 .scr{flex:1;display:flex;flex-direction:column;gap:11px;padding:6px 16px 12px;position:relative;animation:scrIn .45s cubic-bezier(.2,.7,.2,1) both}
 @keyframes scrIn{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:none}}
-.scr-kicker{font-size:10px;font-weight:700;letter-spacing:2px;color:#00a866}
+.scr-kicker{color:#0a6b43!important;font-size:10px;font-weight:700;letter-spacing:2px;color:#00a866}
 .scr-title{font-size:21px;font-weight:800;letter-spacing:-.02em;line-height:1.15;margin-top:-5px}
 .tabbar{display:flex;justify-content:space-around;align-items:center;height:56px;border-top:1px solid #eef1ef;color:#9aa19d;flex-shrink:0}
 .tb{width:40px;height:34px;border-radius:12px;display:grid;place-items:center}
@@ -287,7 +286,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .fld{border:1.5px solid #e3e7e5;border-radius:14px;padding:8px 13px;transition:border-color .25s,box-shadow .25s,background-color .25s}
 .fld.focus{border-color:#00d782;box-shadow:0 0 0 4px rgba(0,215,130,.15)}
 .fld.done{background:#f6fbf8;border-color:#cfeedd}
-.fld small{display:block;font-size:10px;color:#6b726e;font-weight:500}
+.fld small{display:block;font-size:10px;color:#5f6661;font-weight:500}
 .fld .type{display:inline-block;max-width:0;overflow:hidden;white-space:nowrap;vertical-align:bottom;font-size:13px;font-weight:600;transition:max-width .6s steps(16)}
 .fld.done .type{max-width:230px}
 .pills{display:flex;gap:6px}
@@ -299,7 +298,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .scr-btn .b-done{display:none}.scr-btn.done .b-done{display:flex;align-items:center;gap:8px}.scr-btn.done .b-go{display:none}
 
 /* screen 2 */
-.srch{display:flex;align-items:center;gap:8px;border-radius:999px;background:#f1f4f2;padding:10px 14px;font-size:12px;color:#6b726e}
+.srch{display:flex;align-items:center;gap:8px;border-radius:999px;background:#f1f4f2;padding:10px 14px;font-size:12px;color:#5f6661}
 .chips{display:flex;gap:6px}
 .chip{font-size:11px;font-weight:700;padding:6px 10px;border-radius:999px;white-space:nowrap;transition:all .3s}
 .c-all{background:#000000;color:#ffffff}
@@ -314,7 +313,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .sup-img img{width:32px;height:32px;object-fit:contain}
 .bg-g{background:#dff7ea}.bg-o{background:#ffe9cc}.bg-r{background:#ffe0dc}.bg-y{background:#fff3c4}.bg-b{background:#dde8ff}
 .sup b{display:block;font-size:13px;font-weight:700}
-.sup span{display:block;font-size:11px;color:#6b726e}
+.sup span{display:block;font-size:11px;color:#5f6661}
 .sup-add{margin-left:auto;width:30px;height:30px;border-radius:50%;border:1.5px solid #000000;display:grid;place-items:center;font-size:16px;font-weight:600;flex-shrink:0;color:#000000;transition:all .3s}
 .sup-add .tick{display:none}
 .added .sup-add.go{background:#00d782;border-color:#00d782}
@@ -430,7 +429,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .fl input,.fl textarea,.fl select{font:inherit;font-size:17px;color:#000000;background:#ffffff;border:1.5px solid #dfe4e1;border-radius:14px;padding:15px 16px;outline:none;transition:border-color .2s,box-shadow .2s}
 .fl textarea{min-height:130px;resize:vertical}
 .fl input:focus,.fl textarea:focus,.fl select:focus{border-color:#00d782;box-shadow:0 0 0 4px rgba(0,215,130,.18)}
-.fl input::placeholder,.fl textarea::placeholder{color:#8a918d}
+.fl input::placeholder,.fl textarea::placeholder{color:#646b67}
 fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 .seg{display:flex;gap:10px;flex-wrap:wrap}
 .seg label{position:relative;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 18px;border-radius:14px;background:#ffffff;border:1.5px solid #dfe4e1;font-size:16px;font-weight:600;cursor:pointer;transition:border-color .2s,background-color .2s}
@@ -457,7 +456,7 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 .cmp-a{background:#f6f8f7}
 .cmp-b{background:#000000;color:#ffffff}
 .cmp-col h3{margin:0 0 28px;font-size:14px;font-weight:700;letter-spacing:3px;text-transform:uppercase}
-.cmp-a h3{color:#8a918d}.cmp-b h3{color:#00d782}
+.cmp-a h3{color:#646b67}.cmp-b h3{color:#00d782}
 .cmp-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:20px}
 .cmp-col li{display:flex;gap:14px;align-items:flex-start;font-size:19px;line-height:1.45;font-weight:500}
 .cmp-a li{color:#5f6661}
@@ -618,13 +617,15 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 <link rel="alternate" hreflang="it" href="https://soorder.ch/it/prix-fournisseurs/poulet">
 <link rel="alternate" hreflang="en" href="https://soorder.ch/en/prix-fournisseurs/poulet">
 <link rel="alternate" hreflang="x-default" href="https://soorder.ch/prix-fournisseurs/poulet">
+<script type="application/ld+json" data-gen="ld">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://soorder.ch/it/"}, {"@type": "ListItem", "position": 2, "name": "Prezzi all’ingrosso: Pollo", "item": "https://soorder.ch/it/prix-fournisseurs/poulet"}]}]}</script>
 </head>
 <body>
+<a class="skip" href="#contenu">Vai al contenuto</a>
 <div class="s">
 <section class="pg">
 <div class="wrap">
 <header class="nav light">
-<a href="/it/" class="nav-logo" aria-label="Soorder — home"><img src="/assets/logo-noir.svg" alt="Soorder"></a>
+<a href="/it/" class="nav-logo" aria-label="Soorder — home"><img width="1110" height="160" decoding="async" src="/assets/logo-noir.svg" alt="Soorder"></a>
 <nav class="nav-links" aria-label="Navigazione principale">
 <a href="/it/restaurateurs">Ristoratori</a>
 <a href="/it/fournisseurs">Fornitori</a>
@@ -632,13 +633,13 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 <a href="/it/">FAQ</a>
 </nav>
 <div class="nav-actions">
-<details class="lang"><summary aria-label="Lingua"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>IT</span></summary><div class="lang-menu"><a href="/prix-fournisseurs/poulet" lang="fr">Français</a><a href="/de/prix-fournisseurs/poulet" lang="de-CH">Deutsch</a><a href="/it/prix-fournisseurs/poulet" lang="it-CH" aria-current="true">Italiano</a><a href="/en/prix-fournisseurs/poulet" lang="en">English</a></div></details>
+<details class="lang"><summary aria-label="Lingua"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>IT</span></summary><div class="lang-menu"><a href="/prix-fournisseurs/poulet" lang="fr">Français</a><a href="/de/prix-fournisseurs/poulet" lang="de-CH">Deutsch</a><a href="/it/prix-fournisseurs/poulet" lang="it-CH" aria-current="true">Italiano</a><a href="/en/prix-fournisseurs/poulet" lang="en">English</a><a href="/pt/" lang="pt">Português</a><a href="/es/" lang="es">Español</a></div></details>
 <a href="/it/" class="btn-green">Inizia</a>
 </div>
 </header>
 <div class="crumbs"><a href="/it/">Home</a> / <a href="/it/prix-fournisseurs/">Prezzi all’ingrosso</a> / Pollo</div>
 <div class="pg-head">
-<h1>Prezzi all’ingrosso: Pollo</h1>
+<h1 id="contenu" tabindex="-1">Prezzi all’ingrosso: Pollo</h1>
 <p>Prezzi IVA esclusa dei fornitori che riforniscono i ristoranti con SoOrder a Ginevra e nella Svizzera romanda, aggiornati in diretta dai loro cataloghi.</p>
 </div>
 <div id="prices" data-terms="poulet" aria-live="polite"><p class="dir-empty">Caricamento dei prezzi…</p></div>
@@ -651,12 +652,12 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 <div class="wrap">
 <div class="foot-grid">
 <div>
-<img src="/assets/logo-blanc.svg" alt="Soorder">
+<img width="1110" height="160" decoding="async" src="/assets/logo-blanc.svg" alt="Soorder">
 <p>La piattaforma che collega i ristoratori ai loro fornitori.</p>
 </div>
-<div><h4>PIATTAFORMA</h4><ul><li><a href="/it/restaurateurs">Ristoratori</a></li><li><a href="/it/fournisseurs">Fornitori</a></li><li><a href="/it/">Prezzi</a></li></ul></div>
-<div><h4>AIUTO</h4><ul><li><a href="/it/">FAQ</a></li><li><a href="/it/">Contatto</a></li><li><a href="/it/parrainage">Programma di referral</a></li></ul></div>
-<div><h4>LEGALE</h4><ul><li><a href="/it/mentions-legales">Note legali</a></li><li><a href="/it/confidentialite">Informativa sulla privacy</a></li><li><a href="/it/cgu">Condizioni generali</a></li></ul></div>
+<div><h2 class="foot-h">PIATTAFORMA</h2><ul><li><a href="/it/restaurateurs">Ristoratori</a></li><li><a href="/it/fournisseurs">Fornitori</a></li><li><a href="/it/">Prezzi</a></li></ul></div>
+<div><h2 class="foot-h">AIUTO</h2><ul><li><a href="/it/">FAQ</a></li><li><a href="/it/">Contatto</a></li><li><a href="/it/parrainage">Programma di referral</a></li></ul></div>
+<div><h2 class="foot-h">LEGALE</h2><ul><li><a href="/it/mentions-legales">Note legali</a></li><li><a href="/it/confidentialite">Informativa sulla privacy</a></li><li><a href="/it/cgu">Condizioni generali</a></li></ul></div>
 </div>
 <div class="foot-legal"><span>© 2026 Soorder — Soclic Group Sàrl, Ginevra</span><span>soorder.ch</span></div>
 </div>
@@ -664,5 +665,8 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 </div>
 <script src="/assets/i18n.js" defer></script>
 <script src="/assets/prix.js" defer></script>
+<script src="/assets/ref.js" defer></script>
+<script src="/assets/banner.js" defer></script>
+<script src="/assets/stats.js" defer></script>
 </body>
 </html>

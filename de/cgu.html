@@ -2,7 +2,7 @@
 <html lang="de-CH">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' ; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' ; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://formspree.io https://roamxurdzxeokuglmiji.supabase.co; form-action https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Allgemeine Geschäftsbedingungen — Soorder</title>
@@ -34,8 +34,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="text/markdown" title="Soorder pour les IA" href="https://soorder.ch/llms.txt">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://soorder.ch/#organization", "name": "Soorder", "legalName": "Soclic Group Sàrl", "url": "https://soorder.ch/", "logo": "https://soorder.ch/Logo-soorder.png", "taxID": "CHE-430.016.769", "email": "contact@soorder.ch", "address": {"@type": "PostalAddress", "streetAddress": "Rue de la Navigation 1", "postalCode": "1201", "addressLocality": "Genève", "addressCountry": "CH"}, "areaServed": "CH", "sameAs": ["https://www.instagram.com/soorder.ch"]}, {"@type": "WebSite", "@id": "https://soorder.ch/#website", "url": "https://soorder.ch/", "name": "Soorder", "inLanguage": ["fr-CH", "de-CH", "it-CH", "en"], "publisher": {"@id": "https://soorder.ch/#organization"}}, {"@type": "WebPage", "url": "https://soorder.ch/de/cgu", "name": "Allgemeine Geschäftsbedingungen — Soorder", "description": "AGB der Plattform Soorder: Abonnements, Zahlung, Kündigung, Haftung und anwendbares Recht.", "inLanguage": "de-CH", "isPartOf": {"@id": "https://soorder.ch/#website"}}]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/montserrat-latin.woff" as="font" type="font/woff" crossorigin><style>@font-face{font-family:'Montserrat';font-style:normal;font-weight:300 800;font-display:swap;src:url(/assets/fonts/montserrat-latin.woff) format('woff')}:where(img[width][height]){height:auto}:where(a,button,summary,[tabindex]):focus-visible{outline:2.5px solid #00a866;outline-offset:2px;border-radius:4px}.skip{position:absolute;left:12px;top:-60px;z-index:100;background:#000;color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;text-decoration:none}.skip:focus{top:12px}.nav-logo{display:inline-flex;align-items:center;min-height:44px}.foot h2.foot-h{margin:0 0 20px;font-size:14px;font-weight:700;letter-spacing:2px;color:#00d782}.qa summary{min-height:28px}</style>
 <style>
 
 body{margin:0;background:#ffffff}
@@ -258,7 +257,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .how-t{display:block;margin:8px 0 0;font-size:24px;font-weight:700;letter-spacing:-.02em}
 .how-item:not(.on) .how-t{color:#5f6661}
 .how-subs{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
-.how-sub{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:500;color:#8a918d;transition:color .3s}
+.how-sub{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:500;color:#646b67;transition:color .3s}
 .how-sub i{width:22px;height:22px;border-radius:50%;border:1.5px solid #c9d0cc;display:grid;place-items:center;color:#000000;flex-shrink:0;transition:background-color .3s,border-color .3s}
 .how-sub i svg{opacity:0;transition:opacity .2s}
 .how-sub.ok{color:#000000}
@@ -280,7 +279,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .scr-avatar{width:28px;height:28px;border-radius:50%;background:#00d782;color:#000000;display:grid;place-items:center;font-size:11px;font-weight:800}
 .scr{flex:1;display:flex;flex-direction:column;gap:11px;padding:6px 16px 12px;position:relative;animation:scrIn .45s cubic-bezier(.2,.7,.2,1) both}
 @keyframes scrIn{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:none}}
-.scr-kicker{font-size:10px;font-weight:700;letter-spacing:2px;color:#00a866}
+.scr-kicker{color:#0a6b43!important;font-size:10px;font-weight:700;letter-spacing:2px;color:#00a866}
 .scr-title{font-size:21px;font-weight:800;letter-spacing:-.02em;line-height:1.15;margin-top:-5px}
 .tabbar{display:flex;justify-content:space-around;align-items:center;height:56px;border-top:1px solid #eef1ef;color:#9aa19d;flex-shrink:0}
 .tb{width:40px;height:34px;border-radius:12px;display:grid;place-items:center}
@@ -294,7 +293,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .fld{border:1.5px solid #e3e7e5;border-radius:14px;padding:8px 13px;transition:border-color .25s,box-shadow .25s,background-color .25s}
 .fld.focus{border-color:#00d782;box-shadow:0 0 0 4px rgba(0,215,130,.15)}
 .fld.done{background:#f6fbf8;border-color:#cfeedd}
-.fld small{display:block;font-size:10px;color:#6b726e;font-weight:500}
+.fld small{display:block;font-size:10px;color:#5f6661;font-weight:500}
 .fld .type{display:inline-block;max-width:0;overflow:hidden;white-space:nowrap;vertical-align:bottom;font-size:13px;font-weight:600;transition:max-width .6s steps(16)}
 .fld.done .type{max-width:230px}
 .pills{display:flex;gap:6px}
@@ -306,7 +305,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .scr-btn .b-done{display:none}.scr-btn.done .b-done{display:flex;align-items:center;gap:8px}.scr-btn.done .b-go{display:none}
 
 /* screen 2 */
-.srch{display:flex;align-items:center;gap:8px;border-radius:999px;background:#f1f4f2;padding:10px 14px;font-size:12px;color:#6b726e}
+.srch{display:flex;align-items:center;gap:8px;border-radius:999px;background:#f1f4f2;padding:10px 14px;font-size:12px;color:#5f6661}
 .chips{display:flex;gap:6px}
 .chip{font-size:11px;font-weight:700;padding:6px 10px;border-radius:999px;white-space:nowrap;transition:all .3s}
 .c-all{background:#000000;color:#ffffff}
@@ -321,7 +320,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .sup-img img{width:32px;height:32px;object-fit:contain}
 .bg-g{background:#dff7ea}.bg-o{background:#ffe9cc}.bg-r{background:#ffe0dc}.bg-y{background:#fff3c4}.bg-b{background:#dde8ff}
 .sup b{display:block;font-size:13px;font-weight:700}
-.sup span{display:block;font-size:11px;color:#6b726e}
+.sup span{display:block;font-size:11px;color:#5f6661}
 .sup-add{margin-left:auto;width:30px;height:30px;border-radius:50%;border:1.5px solid #000000;display:grid;place-items:center;font-size:16px;font-weight:600;flex-shrink:0;color:#000000;transition:all .3s}
 .sup-add .tick{display:none}
 .added .sup-add.go{background:#00d782;border-color:#00d782}
@@ -437,7 +436,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .fl input,.fl textarea,.fl select{font:inherit;font-size:17px;color:#000000;background:#ffffff;border:1.5px solid #dfe4e1;border-radius:14px;padding:15px 16px;outline:none;transition:border-color .2s,box-shadow .2s}
 .fl textarea{min-height:130px;resize:vertical}
 .fl input:focus,.fl textarea:focus,.fl select:focus{border-color:#00d782;box-shadow:0 0 0 4px rgba(0,215,130,.18)}
-.fl input::placeholder,.fl textarea::placeholder{color:#8a918d}
+.fl input::placeholder,.fl textarea::placeholder{color:#646b67}
 fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 .seg{display:flex;gap:10px;flex-wrap:wrap}
 .seg label{position:relative;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 18px;border-radius:14px;background:#ffffff;border:1.5px solid #dfe4e1;font-size:16px;font-weight:600;cursor:pointer;transition:border-color .2s,background-color .2s}
@@ -464,7 +463,7 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 .cmp-a{background:#f6f8f7}
 .cmp-b{background:#000000;color:#ffffff}
 .cmp-col h3{margin:0 0 28px;font-size:14px;font-weight:700;letter-spacing:3px;text-transform:uppercase}
-.cmp-a h3{color:#8a918d}.cmp-b h3{color:#00d782}
+.cmp-a h3{color:#646b67}.cmp-b h3{color:#00d782}
 .cmp-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:20px}
 .cmp-col li{display:flex;gap:14px;align-items:flex-start;font-size:19px;line-height:1.45;font-weight:500}
 .cmp-a li{color:#5f6661}
@@ -564,7 +563,7 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 .lg-head p{margin:20px 0 0;font-size:17px;color:#5f6661}
 .legal{display:grid;grid-template-columns:260px minmax(0,1fr);gap:72px;padding:64px 0 0}
 .lg-toc{position:sticky;top:24px;align-self:start;display:flex;flex-direction:column;gap:4px}
-.lg-toc b{font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#8a918d;margin-bottom:10px}
+.lg-toc b{font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#646b67;margin-bottom:10px}
 .lg-toc a{font-size:15px;font-weight:500;color:#4d5651;padding:8px 12px;border-radius:10px;border-left:2px solid transparent}
 .lg-toc a:hover{background:#f2f4f3;color:#000000;border-left-color:#00d782}
 .lg-body{max-width:760px}
@@ -588,10 +587,11 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 </style>
 </head>
 <body>
+<a class="skip" href="#contenu">Zum Inhalt</a>
 <div class="s">
 <section class="ph" style="padding-bottom: 0"><div class="wrap">
 <header class="nav light">
-<a href="/de/" class="nav-logo" aria-label="Soorder — Startseite"><img src="/assets/logo-noir.svg" alt="Soorder"></a>
+<a href="/de/" class="nav-logo" aria-label="Soorder — Startseite"><img width="1110" height="160" decoding="async" src="/assets/logo-noir.svg" alt="Soorder"></a>
 <nav class="nav-links" aria-label="Hauptnavigation">
 <a href="/de/restaurateurs">Restaurants</a>
 <a href="/de/fournisseurs">Lieferanten</a>
@@ -599,28 +599,32 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 <a href="/de/">FAQ</a>
 </nav>
 <div class="nav-actions">
-<details class="lang"><summary aria-label="Sprache"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>DE</span></summary><div class="lang-menu"><a href="/cgu" lang="fr">Français</a><a href="/de/cgu" lang="de-CH" aria-current="true">Deutsch</a><a href="/it/cgu" lang="it-CH">Italiano</a><a href="/en/cgu" lang="en">English</a></div></details>
+<details class="lang"><summary aria-label="Sprache"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>DE</span></summary><div class="lang-menu"><a href="/cgu" lang="fr">Français</a><a href="/de/cgu" lang="de-CH" aria-current="true">Deutsch</a><a href="/it/cgu" lang="it-CH">Italiano</a><a href="/en/cgu" lang="en">English</a><a href="/pt/" lang="pt">Português</a><a href="/es/" lang="es">Español</a></div></details>
 <a href="/de/" class="btn-green">Loslegen</a>
 </div>
 </header>
-<div class="lg-head"><div class="eyebrow" style="color: #243f2f">Rechtliche Informationen</div><h1 class="h1" style="margin-top: 20px">Allgemeine Geschäftsbedingungen</h1><p>Gültig ab 12. Oktober 2026 · Es gilt Schweizer Recht</p></div>
+<div class="lg-head"><div class="eyebrow" style="color: #243f2f">Rechtliche Informationen</div><h1 id="contenu" tabindex="-1" class="h1" style="margin-top: 20px">Allgemeine Geschäftsbedingungen</h1><p>Gültig ab 12. Oktober 2026 · Es gilt Schweizer Recht</p></div>
 <div class="legal"><nav class="lg-toc" aria-label="Inhalt"><b>Inhalt</b><a href="#objet">1. Gegenstand und Geltungsbereich</a><a href="#service">2. Beschreibung des Dienstes</a><a href="#role">3. Rolle von Soorder</a><a href="#compte">4. Registrierung und Konto</a><a href="#tarifs">5. Abonnements und Preise</a><a href="#paiement">6. Zahlung und Rechnungsstellung</a><a href="#resiliation">7. Laufzeit und Kündigung</a><a href="#obligations">8. Pflichten der Nutzer</a><a href="#propriete">9. Geistiges Eigentum</a><a href="#responsabilite">10. Haftungsbeschränkung</a><a href="#donnees">11. Personendaten</a><a href="#modifications">12. Änderungen der AGB</a><a href="#droit">13. Anwendbares Recht und Gerichtsstand</a><a href="#contact">14. Kontakt</a></nav><article class="lg-body"><section id="objet"><h2>1. Gegenstand und Geltungsbereich</h2><p>Diese Allgemeinen Geschäftsbedingungen (AGB) regeln den Zugang zur und die Nutzung der Plattform Soorder, die von der Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genf, Schweiz (UID CHE-430.016.769), bereitgestellt wird.</p><p>Sie legen die Rechte und Pflichten der Parteien fest und gelten für alle in der Schweiz registrierten Nutzer: Gastronomen, Lieferanten, Gruppen und Franchisebetriebe. Mit der Eröffnung eines Kontos akzeptiert der Nutzer diese AGB.</p></section><section id="service"><h2>2. Beschreibung des Dienstes</h2><p>Soorder ist eine SaaS-Plattform für iOS und Android, die es ermöglicht:</p><ul><li>Gastronomen, bei ihren Lieferanten zu bestellen, Lieferungen zu verfolgen und ihre Einkaufshistorie einzusehen;</li><li>Lieferanten, Bestellungen in Echtzeit zu erhalten und ihre Kunden, ihren Katalog, ihre Fahrer, Aktionen und Verkäufe zu verwalten.</li></ul></section><section id="role"><h2>3. Rolle von Soorder</h2><p>Soorder ist ein technischer Vermittler. Die Plattform übermittelt die Bestellungen und ermöglicht deren Verfolgung. Der Kaufvertrag über die Waren kommt direkt zwischen Gastronom und Lieferant zustande.</p><p>Die Lieferanten bereiten die Bestellungen selbst vor und liefern sie aus. Sie sind allein verantwortlich für ihre Produkte, Preise, Verfügbarkeit, Qualität, die Einhaltung der Hygienevorschriften und die Lieferfristen.</p></section><section id="compte"><h2>4. Registrierung und Konto</h2><ul><li>Die Registrierung ist Fachleuten der Gastronomie und ihren Lieferanten in der Schweiz vorbehalten.</li><li>Der Nutzer verpflichtet sich, korrekte Angaben zu machen und diese aktuell zu halten.</li><li>Der Nutzer ist für die Vertraulichkeit seiner Zugangsdaten und für alle Aktivitäten über sein Konto verantwortlich.</li><li>Jede unbefugte Nutzung ist umgehend an <a href="mailto:contact@soorder.ch">contact@soorder.ch</a> zu melden.</li></ul></section><section id="tarifs"><h2>5. Abonnements und Preise</h2><div class="lg-card"><p><b>Gastronom</b>: CHF 29 pro Monat und Betrieb<br><b>Lieferant</b>: CHF 59 pro Monat<br><b>Franchise oder Gruppe</b>: individueller Preis</p></div><p>Die Preise verstehen sich in Schweizer Franken (CHF). Da die Soclic Group Sàrl derzeit nicht mehrwertsteuerpflichtig ist, wird keine MWST in Rechnung gestellt.</p><p>Die Preise können sich ändern. Jede Änderung wird mindestens 30 Tage vor Inkrafttreten mitgeteilt.</p></section><section id="paiement"><h2>6. Zahlung und Rechnungsstellung</h2><ul><li>Abonnements werden monatlich im Voraus per automatischer Belastung abgerechnet.</li><li>Akzeptierte Zahlungsmittel: Visa, Mastercard, American Express.</li><li>Zahlungen werden über einen PCI-DSS-zertifizierten Anbieter abgewickelt. Soorder speichert keine vollständigen Kartendaten.</li><li>Bei Zahlungsverzug kann der Zugang zum Dienst bis zur Begleichung gesperrt werden.</li></ul></section><section id="resiliation"><h2>7. Laufzeit und Kündigung</h2><ul><li>Das Abonnement ist monatlich, ohne Mindestlaufzeit, und verlängert sich automatisch jeden Monat.</li><li>Der Nutzer kann jederzeit in seinem Kundenbereich oder per E-Mail an <a href="mailto:contact@soorder.ch">contact@soorder.ch</a> kündigen.</li><li>Damit der Folgemonat nicht verrechnet wird, muss die Kündigung vor Ende des laufenden Monats erfolgen.</li><li>Der angebrochene Monat bleibt geschuldet; eine anteilige Rückerstattung erfolgt nicht.</li><li>Soorder kann ein Konto bei Verstoss gegen diese AGB sperren oder kündigen.</li></ul></section><section id="obligations"><h2>8. Pflichten der Nutzer</h2><p>Der Nutzer verpflichtet sich, Soorder redlich und im Einklang mit dem Schweizer Recht zu nutzen. Insbesondere ist es untersagt:</p><ul><li>falsche oder irreführende Angaben zu veröffentlichen, insbesondere zu Produkten und Preisen;</li><li>fiktive Bestellungen aufzugeben oder den Betrieb der Plattform zu stören;</li><li>auf Daten anderer Nutzer zuzugreifen oder dies zu versuchen;</li><li>die Plattform zu rechtswidrigen Zwecken zu nutzen.</li></ul></section><section id="propriete"><h2>9. Geistiges Eigentum</h2><p>Die Plattform Soorder, ihr Quellcode, ihr Design, ihre Marken, Logos und Inhalte sind ausschliessliches Eigentum der Soclic Group Sàrl. Jede Vervielfältigung oder Nutzung ohne vorherige schriftliche Genehmigung ist untersagt.</p><p>Von Lieferanten veröffentlichte Inhalte (Fotos, Produktbeschreibungen) bleiben deren Eigentum; sie räumen Soorder das Recht ein, diese während der Dauer des Abonnements auf der Plattform anzuzeigen.</p></section><section id="responsabilite"><h2>10. Haftungsbeschränkung</h2><p>Soorder setzt alles daran, die Verfügbarkeit des Dienstes sicherzustellen, kann jedoch keinen unterbrechungsfreien Betrieb garantieren, insbesondere bei Wartungsarbeiten oder Störungen eines technischen Dienstleisters.</p><p>Soorder haftet weder für die Ausführung der Bestellungen noch für die von den Lieferanten gelieferten Produkte. Soweit gesetzlich zulässig, ist die Haftung von Soorder auf die Abonnementsgebühren der letzten 3 Monate vor dem Schadenfall beschränkt.</p></section><section id="donnees"><h2>11. Personendaten</h2><p>Soorder bearbeitet Personendaten gemäss dem Bundesgesetz über den Datenschutz (DSG) und gegebenenfalls der DSGVO. Einzelheiten finden Sie in der <a href="/de/confidentialite">Datenschutzerklärung</a>.</p></section><section id="modifications"><h2>12. Änderungen der AGB</h2><p>Soorder kann diese AGB ändern. Die Nutzer werden über wesentliche Änderungen mindestens 30 Tage vor deren Inkrafttreten informiert. Die weitere Nutzung des Dienstes nach diesem Datum gilt als Zustimmung zu den neuen AGB.</p></section><section id="droit"><h2>13. Anwendbares Recht und Gerichtsstand</h2><p>Diese AGB unterstehen dem Schweizer Recht. Für alle Streitigkeiten sind ausschliesslich die ordentlichen Gerichte des Kantons Genf zuständig, unter Vorbehalt der Beschwerde an das Bundesgericht.</p><p>Bei Abweichungen zwischen den Sprachfassungen ist die französische Fassung massgebend.</p></section><section id="contact"><h2>14. Kontakt</h2><div class="lg-card"><p><b>Soclic Group Sàrl</b><br>Rue de la Navigation 1, 1201 Genf, Schweiz<br><a href="mailto:contact@soorder.ch">contact@soorder.ch</a></p></div></section></article></div>
 </div></section>
 <footer class="foot">
 <div class="wrap">
 <div class="foot-grid">
 <div>
-<img src="/assets/logo-blanc.svg" alt="Soorder">
+<img width="1110" height="160" decoding="async" src="/assets/logo-blanc.svg" alt="Soorder">
 <p>Die Plattform, die Gastronomen mit ihren Lieferanten verbindet.</p>
 </div>
-<div><h4>PLATTFORM</h4><ul><li><a href="/de/restaurateurs">Restaurants</a></li><li><a href="/de/fournisseurs">Lieferanten</a></li><li><a href="/de/">Preise</a></li></ul></div>
-<div><h4>HILFE</h4><ul><li><a href="/de/">FAQ</a></li><li><a href="/de/">Kontakt</a></li><li><a href="/de/parrainage">Empfehlungsprogramm</a></li></ul></div>
-<div><h4>RECHTLICHES</h4><ul><li><a href="/de/mentions-legales">Impressum</a></li><li><a href="/de/confidentialite">Datenschutzerklärung</a></li><li><a href="/de/cgu">AGB</a></li></ul></div>
+<div><h2 class="foot-h">PLATTFORM</h2><ul><li><a href="/de/restaurateurs">Restaurants</a></li><li><a href="/de/fournisseurs">Lieferanten</a></li><li><a href="/de/">Preise</a></li></ul></div>
+<div><h2 class="foot-h">HILFE</h2><ul><li><a href="/de/">FAQ</a></li><li><a href="/de/">Kontakt</a></li><li><a href="/de/parrainage">Empfehlungsprogramm</a></li></ul></div>
+<div><h2 class="foot-h">RECHTLICHES</h2><ul><li><a href="/de/mentions-legales">Impressum</a></li><li><a href="/de/confidentialite">Datenschutzerklärung</a></li><li><a href="/de/cgu">AGB</a></li></ul></div>
 </div>
 <div class="foot-legal"><span>© 2026 Soorder — Soclic Group Sàrl, Genf</span><span>soorder.ch</span></div>
 </div>
 </footer>
 </div>
 
+<script src="/assets/aide.js" defer></script>
+<script src="/assets/ref.js" defer></script>
+<script src="/assets/banner.js" defer></script>
+<script src="/assets/stats.js" defer></script>
 </body>
 </html>

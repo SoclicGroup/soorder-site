@@ -2,7 +2,7 @@
 <html lang="it-CH">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' ; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://roamxurdzxeokuglmiji.supabase.co; connect-src 'self' https://formspree.io https://roamxurdzxeokuglmiji.supabase.co; form-action https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' ; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://roamxurdzxeokuglmiji.supabase.co; connect-src 'self' https://formspree.io https://roamxurdzxeokuglmiji.supabase.co; form-action https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Glossario degli acquisti nella ristorazione | Soorder</title>
@@ -27,8 +27,209 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="text/markdown" title="Soorder per le IA" href="https://soorder.ch/llms.txt">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/montserrat-latin.woff" as="font" type="font/woff" crossorigin><style>@font-face{font-family:'Montserrat';font-style:normal;font-weight:300 800;font-display:swap;src:url(/assets/fonts/montserrat-latin.woff) format('woff')}.vbadge{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:700;color:#0a6b43;background:#e6f9f0;border-radius:999px;padding:3px 10px 3px 6px;white-space:nowrap;vertical-align:middle}.v-ver{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 10px;font-size:14px;color:#3d4440}
+:where(img[width][height]){height:auto}:where(a,button,summary,[tabindex]):focus-visible{outline:2.5px solid #00a866;outline-offset:2px;border-radius:4px}.skip{position:absolute;left:12px;top:-60px;z-index:100;background:#000;color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;text-decoration:none}.skip:focus{top:12px}.nav-logo{display:inline-flex;align-items:center;min-height:44px}.foot h2.foot-h{margin:0 0 20px;font-size:14px;font-weight:700;letter-spacing:2px;color:#00d782}.qa summary{min-height:28px}
+.pg-wrap{max-width:980px}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;margin-top:10px}
+.calc label{display:block;font-size:15px;font-weight:600;margin:0 0 6px}
+.calc .hint{display:block;font-size:13px;color:#5f6661;font-weight:400;margin-top:2px}
+.calc input{box-sizing:border-box;width:100%;height:48px;border:1.5px solid #e7e9e8;border-radius:12px;padding:0 14px;font:inherit;font-size:17px;margin-bottom:18px}
+.calc input:focus{outline:none;border-color:#000}
+.calc-out{background:#0b0f0d;color:#fff;border-radius:20px;padding:30px;align-self:start;position:sticky;top:100px}
+.calc-out h2{margin:0 0 18px;font-size:20px;font-weight:800}
+.calc-big{font-size:48px;font-weight:800;letter-spacing:-.03em;line-height:1;color:#00d782}
+.calc-row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid rgba(255,255,255,.15);font-size:16px}
+.calc-row b{font-variant-numeric:tabular-nums}
+.calc-note{font-size:13px;line-height:1.6;color:#b9c2bd;margin:18px 0 0}
+.vs-table{width:100%;border-collapse:collapse;margin-top:10px;font-size:16px}
+.vs-table th,.vs-table td{text-align:left;vertical-align:top;padding:14px 12px;border-bottom:1px solid #e7e9e8;line-height:1.55}
+.vs-table thead th{font-size:14px;color:#5f6661;font-weight:700;border-bottom:2px solid #000}
+.vs-table td:first-child{font-weight:700;width:24%}
+.vs-table td:last-child{background:#f3fbf7}
+.vs-good{margin-top:40px;padding:26px 28px;border:1px solid #e7e9e8;border-radius:18px}
+.vs-good h2{margin:0 0 10px;font-size:22px;font-weight:800}
+.vs-good p{margin:0;font-size:16px;line-height:1.7;color:#3d4440}
+.pg-cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:44px;padding-top:30px;border-top:1px solid #e7e9e8}
+.pg-cta p{margin:0 12px 0 0;font-size:18px;font-weight:700}
+.ty-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:10px}
+.ty-card{display:block;padding:24px 24px 22px;border:1px solid #e7e9e8;border-radius:18px;color:inherit;text-decoration:none;transition:border-color .15s}
+.ty-card:hover,.ty-card:focus-visible{border-color:#000}
+.ty-card h2{margin:0 0 8px;font-size:21px;font-weight:800}
+.ty-card p{margin:0;font-size:15px;line-height:1.6;color:#5f6661}
+.ty-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:8px}
+.ty-cols h2{margin:0 0 12px;font-size:19px;font-weight:800}
+.ty-cols ul{margin:0;padding-left:18px;font-size:16px;line-height:1.7;color:#3d4440}
+.ty-cols .ty-us{background:#f3fbf7;border-radius:16px;padding:20px 22px}
+.ty-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ty-links a{padding:9px 14px;border:1px solid #e7e9e8;border-radius:999px;font-size:15px;color:inherit;text-decoration:none}
+.ty-links a:hover{border-color:#000}
+.ty-sub{margin:46px 0 0;font-size:22px;font-weight:800}
+.gl-list{margin:0;max-width:760px}
+.gl-item{padding:22px 0;border-top:1px solid #e7e9e8;scroll-margin-top:100px}
+.gl-item dt{font-size:21px;font-weight:800;margin:0 0 8px}
+.gl-item dd{margin:0;font-size:16px;line-height:1.7;color:#3d4440}
+.gl-item dd p{margin:0}
+.gl-item dd p+p{margin-top:8px;color:#5f6661}
+.gl-toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 30px;max-width:760px}
+.gl-toc a{font-size:14px;padding:6px 11px;border-radius:999px;background:#f3f5f4;color:inherit;text-decoration:none}
+.gl-toc a:hover{background:#e7e9e8}
+.sec-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 40px;max-width:900px}
+.sec-list h2{margin:0 0 8px;font-size:20px;font-weight:800}
+.sec-list p{margin:0;font-size:16px;line-height:1.7;color:#3d4440}
+.who{width:100%;border-collapse:collapse;margin-top:8px;font-size:15px}
+.who th,.who td{text-align:left;vertical-align:top;padding:13px 12px;border-bottom:1px solid #e7e9e8;line-height:1.55}
+.who thead th{font-size:14px;color:#5f6661;font-weight:700;border-bottom:2px solid #000}
+.who td:first-child{font-weight:700;width:18%}
+.sup-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:start}
+.sup-form{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:26px;border:1px solid #e7e9e8;border-radius:20px}
+.sup-form .full{grid-column:1/-1}
+.sup-form label{display:block;font-size:14px;font-weight:600;margin:0 0 6px}
+.sup-form input,.sup-form select,.sup-form textarea{box-sizing:border-box;width:100%;min-height:46px;border:1.5px solid #e7e9e8;border-radius:12px;padding:10px 12px;font:inherit;font-size:16px;background:#fff}
+.sup-form textarea{min-height:90px;resize:vertical}
+.sup-form input:focus,.sup-form select:focus,.sup-form textarea:focus{outline:none;border-color:#000}
+.sup-form button{justify-self:start}
+.sup-form .fine{font-size:13px;color:#5f6661;margin:0}
+.sup-form-in{display:grid;grid-template-columns:1fr 1fr;gap:14px}.fs-next{margin-top:14px}.fs-count{margin:0;font-size:14px;font-weight:700;color:#0a6b43}.fs-step[hidden]{display:none}
+@media (max-width:860px){.sup-form-in{grid-template-columns:1fr}}
+.sup-side h2{margin:0 0 12px;font-size:20px;font-weight:800}
+.sup-side ul{margin:0 0 28px;padding-left:18px;font-size:16px;line-height:1.7;color:#3d4440}
+.sup-side ol{margin:0;padding-left:20px;font-size:16px;line-height:1.7;color:#3d4440}
+.qa{max-width:760px}
+.qa details{border-top:1px solid #e7e9e8;padding:18px 0}
+.qa summary{cursor:pointer;font-size:18px;font-weight:700;list-style-position:outside}
+.qa details p{margin:10px 0 0;font-size:16px;line-height:1.7;color:#3d4440}
+.tpl{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.tpl-card{padding:26px;border:1px solid #e7e9e8;border-radius:18px;display:flex;flex-direction:column;gap:10px}
+.tpl-card h2{margin:0;font-size:21px;font-weight:800}
+.tpl-card p{margin:0;font-size:15px;line-height:1.65;color:#3d4440}
+.tpl-card .btn-black{align-self:flex-start;margin-top:6px}
+.hiw h2.hiw-h{margin:44px 0 18px;font-size:26px;font-weight:800}
+.hiw-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:36px;align-items:center;margin-bottom:28px}
+.hiw-steps{margin:0;padding:0;list-style:none;counter-reset:s}
+.hiw-steps li{counter-increment:s;position:relative;padding:0 0 20px 46px}
+.hiw-steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:#000;color:#fff;font-weight:800;font-size:15px;display:flex;align-items:center;justify-content:center}
+.hiw-steps h3{margin:2px 0 6px;font-size:18px;font-weight:800}
+.hiw-steps p{margin:0;font-size:15.5px;line-height:1.65;color:#3d4440}
+.hiw-shots{display:flex;gap:14px;justify-content:center}
+.hiw-shots figure{margin:0;flex:1;max-width:260px}
+.hiw-shots.wide figure{max-width:none}
+.hiw-shots img{width:100%;height:auto;border-radius:18px;border:1px solid #e7e9e8;display:block}
+.hiw-shots figcaption{font-size:12.5px;color:#5f6661;margin-top:6px;text-align:center}
+.chain{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:26px 34px;max-width:960px}
+.chain h2{margin:0 0 6px;font-size:19px;font-weight:800}
+.chain p{margin:0;font-size:15.5px;line-height:1.65;color:#3d4440}
+.adv-list{display:grid;gap:16px;max-width:760px}
+.adv-card{display:block;padding:24px;border:1px solid #e7e9e8;border-radius:18px;color:inherit;text-decoration:none}
+.adv-card:hover{border-color:#000}
+.adv-card h2{margin:0 0 8px;font-size:21px;font-weight:800}
+.adv-card p{margin:0;font-size:15.5px;line-height:1.65;color:#3d4440}
+.adv-card time,.art time{font-size:13px;color:#5f6661}
+.art{max-width:720px}
+.art h2{margin:34px 0 10px;font-size:22px;font-weight:800}
+.art p{margin:0 0 12px;font-size:17px;line-height:1.75;color:#2b302d}
+.tr-h{margin:0 0 14px;font-size:22px;font-weight:800}
+.tr-pains{margin:0 0 20px;padding-left:18px;font-size:17px;line-height:1.75;color:#3d4440}
+.tr-note{font-size:17px;line-height:1.7;color:#3d4440;margin:0}
+.amb-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.amb-card{padding:26px;border:1px solid #e7e9e8;border-radius:18px}
+.amb-card h2{margin:0 0 8px;font-size:21px;font-weight:800}
+.amb-card p{margin:0;font-size:16px;line-height:1.65;color:#3d4440}
+.news-m{margin:0 0 40px;max-width:820px}
+.news-m h2{margin:0 0 14px;font-size:24px;font-weight:800}
+.news-list{display:grid;gap:0}
+.news-list div{padding:16px 0;border-top:1px solid #e7e9e8}
+.news-list h3{margin:0 0 6px;font-size:18px;font-weight:800}
+.news-list p{margin:0;font-size:16px;line-height:1.65;color:#3d4440}
+.fine-check{display:flex;gap:10px;align-items:flex-start;font-size:14px;font-weight:400!important;line-height:1.5}
+.fine-check input{width:auto!important;min-height:0!important;margin-top:3px}
+.demo-steps{margin:0 0 26px;max-width:760px}
+.demo button{font-family:inherit}
+.demo{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start}
+.demo-col{border:1px solid #e7e9e8;border-radius:20px;padding:22px}
+.demo-col h2{margin:0 0 2px;font-size:20px;font-weight:800}
+.demo-who{margin:0 0 14px;font-size:14px;color:#5f6661}
+.demo-dark{background:#0b0f0d;color:#fff;border-color:#0b0f0d;min-height:100%}
+.demo-dark .demo-who{color:#b9c2bd}
+.demo-prods{list-style:none;margin:0;padding:0}
+.dp{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:10px 0;border-top:1px solid #eef0ef}
+.dp-n{font-weight:700;font-size:15px}
+.dp-p{grid-row:2;font-size:13px;color:#5f6661}
+.dp-q{grid-row:1/3;grid-column:2;display:flex;align-items:center;gap:10px}
+.dp-q button{width:34px;height:34px;border-radius:50%;border:1.5px solid #e7e9e8;background:#fff;font-size:18px;cursor:pointer;line-height:1}
+.dp-q button:hover{border-color:#000}
+.dp-q b{min-width:18px;text-align:center;font-variant-numeric:tabular-nums}
+.demo-cart{margin-top:16px;padding-top:14px;border-top:2px solid #000}
+.demo-cart h3{margin:0 0 8px;font-size:16px;font-weight:800}
+.dc-empty{margin:0 0 8px;font-size:14px;color:#5f6661}
+.dc-lines,.ds-lines{list-style:none;margin:0 0 8px;padding:0;font-size:14px}
+.dc-lines li,.ds-lines li{display:flex;justify-content:space-between;gap:10px;padding:4px 0}
+.dc-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;font-size:15px}
+.dc-dates{display:flex;gap:6px}
+.chip-d{border:1.5px solid #e7e9e8;background:#fff;border-radius:999px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer}
+.chip-d.on{background:#000;color:#fff;border-color:#000}
+.dc-send{width:100%;margin-top:8px}
+.dc-send:disabled{opacity:.4;cursor:default}
+.ds-wait{font-size:15px;color:#b9c2bd;margin:24px 0}
+.ds-order h3{margin:10px 0 2px;font-size:18px;font-weight:800;color:#00d782}
+.ds-order h4{margin:14px 0 6px;font-size:14px;font-weight:700;color:#b9c2bd}
+.ds-date{margin:0;font-size:15px}
+.ds-lines li{border-top:1px solid rgba(255,255,255,.15);padding:8px 0}
+.ds-lines label{display:flex;gap:10px;align-items:center;cursor:pointer}
+.ds-total{font-weight:800;margin:6px 0 14px}
+.demo-press{transform:scale(.88);transition:transform .15s}
+.btn-green{background:#00d782;color:#000;border:0;border-radius:999px;padding:12px 20px;font:inherit;font-weight:700;cursor:pointer}
+.ds-ok{color:#00d782;font-weight:700;margin:14px 0}
+.ds-restart{margin-top:6px;background:transparent!important;color:#fff!important;border:1.5px solid rgba(255,255,255,.45)!important}
+.demo-cap{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);z-index:3;pointer-events:none;max-width:calc(100% - 24px)}
+.demo-cap span[hidden],.demo [hidden]{display:none!important}
+.demo-auto .demo-cap{position:fixed;bottom:26px}
+.demo-cap span{display:block;background:#00d782;color:#000;font-weight:800;font-size:17px;padding:10px 18px;border-radius:999px;box-shadow:0 6px 24px rgba(0,0,0,.18);white-space:nowrap}
+.demo-video{display:block;width:100%;max-width:960px;height:auto;border-radius:18px;border:1px solid #e7e9e8;background:#0b0f0d;margin-top:14px}
+.demo-vh{margin-top:48px}
+.tools-badge{margin-top:44px}
+.sbd-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:14px}
+.sbd{display:inline-flex;flex-wrap:nowrap;white-space:nowrap;width:auto;height:auto;align-items:baseline;gap:8px;padding:12px 18px;border-radius:12px;font-size:15px;font-weight:500;border:1px solid}
+.sbd b{font-weight:700}
+.sbd-dark{background:#0f1a14;color:#fff;border-color:#0f1a14}.sbd-green{background:#00d884;color:#000;border-color:#00d884}.sbd-light{background:#fff;color:#0f1a14;border-color:#d7dbd8}
+.ap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;align-items:start}
+.ap-in label{display:block;font-weight:700;margin-bottom:8px}
+.ap-in textarea{width:100%;min-height:340px;border:1.5px solid #e7e9e8;border-radius:14px;padding:14px;font:inherit;font-size:15px;line-height:1.6;resize:vertical;box-sizing:border-box}
+.ap-in textarea:focus{outline:none;border-color:#000}
+.ap-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.ap-btns button{font:inherit;cursor:pointer}
+.ap-note{margin:10px 0 0;font-size:14px;color:#5f6661}
+.ap-cap{margin:0 0 8px;font-weight:700}
+.ap-phone{border:10px solid #0f1a14;border-radius:34px;background:#f6f7f6;overflow:hidden;max-width:360px}
+.ap-bar{height:22px;background:#0f1a14}
+.ap-list{height:520px;overflow:auto;padding:12px}
+.ap-empty{color:#5f6661;font-size:14px;padding:16px 6px}
+.ap-cat{font-weight:800;font-size:14px;margin:14px 4px 6px}
+.ap-item{display:flex;align-items:center;gap:10px;background:#fff;border-radius:12px;padding:10px 12px;margin-bottom:8px}
+.ap-item div{flex:1;min-width:0}.ap-item b{display:block;font-size:14px;overflow-wrap:anywhere}.ap-item span{font-size:13px;color:#5f6661}
+.ap-plus{width:30px;height:30px;border-radius:50%;background:#00d782;color:#000;display:flex;align-items:center;justify-content:center;font-weight:800;flex:none}
+@media (max-width:860px){.ap{grid-template-columns:minmax(0,1fr)}.ap-phone{max-width:none}.ap-list{height:440px}}
+.ba{margin:8px 0 48px}.ba-note{margin:4px 0 16px;color:#5f6661;font-size:14px}
+.ba-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.ba-cap{margin:0 0 8px;font-weight:700}
+.ba-chat{background:#efeae2;border-radius:20px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.ba-msg{align-self:flex-start;max-width:85%;background:#fff;border-radius:14px 14px 14px 4px;padding:8px 12px 6px;font-size:15px;line-height:1.45;box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.ba-msg time{display:block;text-align:right;font-size:11px;color:#7a807c;margin-top:2px}
+.ba-media span{font-style:italic;color:#5f6661}
+.ba-order{border:1px solid #e7e9e8;border-radius:20px;padding:18px;background:#fff}
+.ba-oh{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;flex-wrap:wrap}
+.ba-st{background:#e6f9f0;color:#0a6b43;font-weight:700;font-size:13px;border-radius:999px;padding:4px 10px}
+.ba-day{margin:6px 0 10px;color:#5f6661;font-size:14px}
+.ba-lines{list-style:none;margin:0;padding:0}.ba-lines li{display:grid;grid-template-columns:80px minmax(0,1fr) auto;gap:10px;padding:8px 0;border-top:1px solid #eef0ef;font-size:15px}
+.ba-lines li span:first-child{color:#5f6661}
+.ba-tot{display:flex;justify-content:space-between;border-top:2px solid #000;padding-top:10px;margin-top:4px}
+.ba-pts{margin:14px 0 0;padding-left:20px;line-height:1.7}
+@media (max-width:860px){.ba-grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:860px){.demo,.amb-grid{grid-template-columns:minmax(0,1fr)}.demo-dark{min-height:200px}.demo-cap span{white-space:normal;font-size:15px}}
+@media (max-width:860px){.hiw-row{grid-template-columns:minmax(0,1fr)}.hiw-shots{flex-wrap:wrap}}
+@media (max-width:860px){.sup-grid{grid-template-columns:minmax(0,1fr)}.sup-form{grid-template-columns:1fr;padding:18px}}
+@media (max-width:860px){.ty-cols,.sec-list{grid-template-columns:minmax(0,1fr)}.who thead{display:none}.who tr{display:block;border-bottom:1px solid #e7e9e8;padding:8px 0}.who td{display:block;border:0;padding:4px 0;width:auto}.who td:first-child{width:auto}}
+@media (max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}.calc-out{position:static}.vs-table td:first-child{width:auto}.vs-table thead{display:none}.vs-table tr{display:block;border-bottom:1px solid #e7e9e8;padding:8px 0}.vs-table td{display:block;border:0;padding:6px 0}.vs-table td:last-child{padding:8px 10px;border-radius:10px}}
+</style>
 <style>
 
 body{margin:0;background:#ffffff}
@@ -251,7 +452,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .how-t{display:block;margin:8px 0 0;font-size:24px;font-weight:700;letter-spacing:-.02em}
 .how-item:not(.on) .how-t{color:#5f6661}
 .how-subs{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
-.how-sub{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:500;color:#8a918d;transition:color .3s}
+.how-sub{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:500;color:#646b67;transition:color .3s}
 .how-sub i{width:22px;height:22px;border-radius:50%;border:1.5px solid #c9d0cc;display:grid;place-items:center;color:#000000;flex-shrink:0;transition:background-color .3s,border-color .3s}
 .how-sub i svg{opacity:0;transition:opacity .2s}
 .how-sub.ok{color:#000000}
@@ -273,7 +474,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .scr-avatar{width:28px;height:28px;border-radius:50%;background:#00d782;color:#000000;display:grid;place-items:center;font-size:11px;font-weight:800}
 .scr{flex:1;display:flex;flex-direction:column;gap:11px;padding:6px 16px 12px;position:relative;animation:scrIn .45s cubic-bezier(.2,.7,.2,1) both}
 @keyframes scrIn{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:none}}
-.scr-kicker{font-size:10px;font-weight:700;letter-spacing:2px;color:#00a866}
+.scr-kicker{color:#0a6b43!important;font-size:10px;font-weight:700;letter-spacing:2px;color:#00a866}
 .scr-title{font-size:21px;font-weight:800;letter-spacing:-.02em;line-height:1.15;margin-top:-5px}
 .tabbar{display:flex;justify-content:space-around;align-items:center;height:56px;border-top:1px solid #eef1ef;color:#9aa19d;flex-shrink:0}
 .tb{width:40px;height:34px;border-radius:12px;display:grid;place-items:center}
@@ -287,7 +488,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .fld{border:1.5px solid #e3e7e5;border-radius:14px;padding:8px 13px;transition:border-color .25s,box-shadow .25s,background-color .25s}
 .fld.focus{border-color:#00d782;box-shadow:0 0 0 4px rgba(0,215,130,.15)}
 .fld.done{background:#f6fbf8;border-color:#cfeedd}
-.fld small{display:block;font-size:10px;color:#6b726e;font-weight:500}
+.fld small{display:block;font-size:10px;color:#5f6661;font-weight:500}
 .fld .type{display:inline-block;max-width:0;overflow:hidden;white-space:nowrap;vertical-align:bottom;font-size:13px;font-weight:600;transition:max-width .6s steps(16)}
 .fld.done .type{max-width:230px}
 .pills{display:flex;gap:6px}
@@ -299,7 +500,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .scr-btn .b-done{display:none}.scr-btn.done .b-done{display:flex;align-items:center;gap:8px}.scr-btn.done .b-go{display:none}
 
 /* screen 2 */
-.srch{display:flex;align-items:center;gap:8px;border-radius:999px;background:#f1f4f2;padding:10px 14px;font-size:12px;color:#6b726e}
+.srch{display:flex;align-items:center;gap:8px;border-radius:999px;background:#f1f4f2;padding:10px 14px;font-size:12px;color:#5f6661}
 .chips{display:flex;gap:6px}
 .chip{font-size:11px;font-weight:700;padding:6px 10px;border-radius:999px;white-space:nowrap;transition:all .3s}
 .c-all{background:#000000;color:#ffffff}
@@ -314,7 +515,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .sup-img img{width:32px;height:32px;object-fit:contain}
 .bg-g{background:#dff7ea}.bg-o{background:#ffe9cc}.bg-r{background:#ffe0dc}.bg-y{background:#fff3c4}.bg-b{background:#dde8ff}
 .sup b{display:block;font-size:13px;font-weight:700}
-.sup span{display:block;font-size:11px;color:#6b726e}
+.sup span{display:block;font-size:11px;color:#5f6661}
 .sup-add{margin-left:auto;width:30px;height:30px;border-radius:50%;border:1.5px solid #000000;display:grid;place-items:center;font-size:16px;font-weight:600;flex-shrink:0;color:#000000;transition:all .3s}
 .sup-add .tick{display:none}
 .added .sup-add.go{background:#00d782;border-color:#00d782}
@@ -430,7 +631,7 @@ a{color:#000000;text-decoration:none}a:hover{color:#243f2f}
 .fl input,.fl textarea,.fl select{font:inherit;font-size:17px;color:#000000;background:#ffffff;border:1.5px solid #dfe4e1;border-radius:14px;padding:15px 16px;outline:none;transition:border-color .2s,box-shadow .2s}
 .fl textarea{min-height:130px;resize:vertical}
 .fl input:focus,.fl textarea:focus,.fl select:focus{border-color:#00d782;box-shadow:0 0 0 4px rgba(0,215,130,.18)}
-.fl input::placeholder,.fl textarea::placeholder{color:#8a918d}
+.fl input::placeholder,.fl textarea::placeholder{color:#646b67}
 fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 .seg{display:flex;gap:10px;flex-wrap:wrap}
 .seg label{position:relative;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 18px;border-radius:14px;background:#ffffff;border:1.5px solid #dfe4e1;font-size:16px;font-weight:600;cursor:pointer;transition:border-color .2s,background-color .2s}
@@ -457,7 +658,7 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 .cmp-a{background:#f6f8f7}
 .cmp-b{background:#000000;color:#ffffff}
 .cmp-col h3{margin:0 0 28px;font-size:14px;font-weight:700;letter-spacing:3px;text-transform:uppercase}
-.cmp-a h3{color:#8a918d}.cmp-b h3{color:#00d782}
+.cmp-a h3{color:#646b67}.cmp-b h3{color:#00d782}
 .cmp-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:20px}
 .cmp-col li{display:flex;gap:14px;align-items:flex-start;font-size:19px;line-height:1.45;font-weight:500}
 .cmp-a li{color:#5f6661}
@@ -601,107 +802,6 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 .dir-cta p{margin:0 auto 0 0;font-size:17px;font-weight:600}
 @media (max-width:640px){.wrap{padding:0 16px}}
 
-
-.pg-wrap{max-width:980px}
-.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;margin-top:10px}
-.calc label{display:block;font-size:15px;font-weight:600;margin:0 0 6px}
-.calc .hint{display:block;font-size:13px;color:#5f6661;font-weight:400;margin-top:2px}
-.calc input{box-sizing:border-box;width:100%;height:48px;border:1.5px solid #e7e9e8;border-radius:12px;padding:0 14px;font:inherit;font-size:17px;margin-bottom:18px}
-.calc input:focus{outline:none;border-color:#000}
-.calc-out{background:#0b0f0d;color:#fff;border-radius:20px;padding:30px;align-self:start;position:sticky;top:100px}
-.calc-out h2{margin:0 0 18px;font-size:20px;font-weight:800}
-.calc-big{font-size:48px;font-weight:800;letter-spacing:-.03em;line-height:1;color:#00d782}
-.calc-row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid rgba(255,255,255,.15);font-size:16px}
-.calc-row b{font-variant-numeric:tabular-nums}
-.calc-note{font-size:13px;line-height:1.6;color:#b9c2bd;margin:18px 0 0}
-.vs-table{width:100%;border-collapse:collapse;margin-top:10px;font-size:16px}
-.vs-table th,.vs-table td{text-align:left;vertical-align:top;padding:14px 12px;border-bottom:1px solid #e7e9e8;line-height:1.55}
-.vs-table thead th{font-size:14px;color:#5f6661;font-weight:700;border-bottom:2px solid #000}
-.vs-table td:first-child{font-weight:700;width:24%}
-.vs-table td:last-child{background:#f3fbf7}
-.vs-good{margin-top:40px;padding:26px 28px;border:1px solid #e7e9e8;border-radius:18px}
-.vs-good h2{margin:0 0 10px;font-size:22px;font-weight:800}
-.vs-good p{margin:0;font-size:16px;line-height:1.7;color:#3d4440}
-.pg-cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:44px;padding-top:30px;border-top:1px solid #e7e9e8}
-.pg-cta p{margin:0 12px 0 0;font-size:18px;font-weight:700}
-.ty-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:10px}
-.ty-card{display:block;padding:24px 24px 22px;border:1px solid #e7e9e8;border-radius:18px;color:inherit;text-decoration:none;transition:border-color .15s}
-.ty-card:hover,.ty-card:focus-visible{border-color:#000}
-.ty-card h2{margin:0 0 8px;font-size:21px;font-weight:800}
-.ty-card p{margin:0;font-size:15px;line-height:1.6;color:#5f6661}
-.ty-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:8px}
-.ty-cols h2{margin:0 0 12px;font-size:19px;font-weight:800}
-.ty-cols ul{margin:0;padding-left:18px;font-size:16px;line-height:1.7;color:#3d4440}
-.ty-cols .ty-us{background:#f3fbf7;border-radius:16px;padding:20px 22px}
-.ty-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-.ty-links a{padding:9px 14px;border:1px solid #e7e9e8;border-radius:999px;font-size:15px;color:inherit;text-decoration:none}
-.ty-links a:hover{border-color:#000}
-.ty-sub{margin:46px 0 0;font-size:22px;font-weight:800}
-.gl-list{margin:0;max-width:760px}
-.gl-item{padding:22px 0;border-top:1px solid #e7e9e8;scroll-margin-top:100px}
-.gl-item dt{font-size:21px;font-weight:800;margin:0 0 8px}
-.gl-item dd{margin:0;font-size:16px;line-height:1.7;color:#3d4440}
-.gl-item dd p{margin:0}
-.gl-item dd p+p{margin-top:8px;color:#5f6661}
-.gl-toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 30px;max-width:760px}
-.gl-toc a{font-size:14px;padding:6px 11px;border-radius:999px;background:#f3f5f4;color:inherit;text-decoration:none}
-.gl-toc a:hover{background:#e7e9e8}
-.sec-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 40px;max-width:900px}
-.sec-list h2{margin:0 0 8px;font-size:20px;font-weight:800}
-.sec-list p{margin:0;font-size:16px;line-height:1.7;color:#3d4440}
-.who{width:100%;border-collapse:collapse;margin-top:8px;font-size:15px}
-.who th,.who td{text-align:left;vertical-align:top;padding:13px 12px;border-bottom:1px solid #e7e9e8;line-height:1.55}
-.who thead th{font-size:14px;color:#5f6661;font-weight:700;border-bottom:2px solid #000}
-.who td:first-child{font-weight:700;width:18%}
-.sup-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:start}
-.sup-form{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:26px;border:1px solid #e7e9e8;border-radius:20px}
-.sup-form .full{grid-column:1/-1}
-.sup-form label{display:block;font-size:14px;font-weight:600;margin:0 0 6px}
-.sup-form input,.sup-form select,.sup-form textarea{box-sizing:border-box;width:100%;min-height:46px;border:1.5px solid #e7e9e8;border-radius:12px;padding:10px 12px;font:inherit;font-size:16px;background:#fff}
-.sup-form textarea{min-height:90px;resize:vertical}
-.sup-form input:focus,.sup-form select:focus,.sup-form textarea:focus{outline:none;border-color:#000}
-.sup-form button{justify-self:start}
-.sup-form .fine{font-size:13px;color:#5f6661;margin:0}
-.sup-side h2{margin:0 0 12px;font-size:20px;font-weight:800}
-.sup-side ul{margin:0 0 28px;padding-left:18px;font-size:16px;line-height:1.7;color:#3d4440}
-.sup-side ol{margin:0;padding-left:20px;font-size:16px;line-height:1.7;color:#3d4440}
-.qa{max-width:760px}
-.qa details{border-top:1px solid #e7e9e8;padding:18px 0}
-.qa summary{cursor:pointer;font-size:18px;font-weight:700;list-style-position:outside}
-.qa details p{margin:10px 0 0;font-size:16px;line-height:1.7;color:#3d4440}
-.tpl{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
-.tpl-card{padding:26px;border:1px solid #e7e9e8;border-radius:18px;display:flex;flex-direction:column;gap:10px}
-.tpl-card h2{margin:0;font-size:21px;font-weight:800}
-.tpl-card p{margin:0;font-size:15px;line-height:1.65;color:#3d4440}
-.tpl-card .btn-black{align-self:flex-start;margin-top:6px}
-.hiw h2.hiw-h{margin:44px 0 18px;font-size:26px;font-weight:800}
-.hiw-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:36px;align-items:center;margin-bottom:28px}
-.hiw-steps{margin:0;padding:0;list-style:none;counter-reset:s}
-.hiw-steps li{counter-increment:s;position:relative;padding:0 0 20px 46px}
-.hiw-steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:#000;color:#fff;font-weight:800;font-size:15px;display:flex;align-items:center;justify-content:center}
-.hiw-steps h3{margin:2px 0 6px;font-size:18px;font-weight:800}
-.hiw-steps p{margin:0;font-size:15.5px;line-height:1.65;color:#3d4440}
-.hiw-shots{display:flex;gap:14px;justify-content:center}
-.hiw-shots figure{margin:0;flex:1;max-width:260px}
-.hiw-shots.wide figure{max-width:none}
-.hiw-shots img{width:100%;height:auto;border-radius:18px;border:1px solid #e7e9e8;display:block}
-.hiw-shots figcaption{font-size:12.5px;color:#5f6661;margin-top:6px;text-align:center}
-.chain{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:26px 34px;max-width:960px}
-.chain h2{margin:0 0 6px;font-size:19px;font-weight:800}
-.chain p{margin:0;font-size:15.5px;line-height:1.65;color:#3d4440}
-.adv-list{display:grid;gap:16px;max-width:760px}
-.adv-card{display:block;padding:24px;border:1px solid #e7e9e8;border-radius:18px;color:inherit;text-decoration:none}
-.adv-card:hover{border-color:#000}
-.adv-card h2{margin:0 0 8px;font-size:21px;font-weight:800}
-.adv-card p{margin:0;font-size:15.5px;line-height:1.65;color:#3d4440}
-.adv-card time,.art time{font-size:13px;color:#5f6661}
-.art{max-width:720px}
-.art h2{margin:34px 0 10px;font-size:22px;font-weight:800}
-.art p{margin:0 0 12px;font-size:17px;line-height:1.75;color:#2b302d}
-@media (max-width:860px){.hiw-row{grid-template-columns:minmax(0,1fr)}.hiw-shots{flex-wrap:wrap}}
-@media (max-width:860px){.sup-grid{grid-template-columns:minmax(0,1fr)}.sup-form{grid-template-columns:1fr;padding:18px}}
-@media (max-width:860px){.ty-cols,.sec-list{grid-template-columns:minmax(0,1fr)}.who thead{display:none}.who tr{display:block;border-bottom:1px solid #e7e9e8;padding:8px 0}.who td{display:block;border:0;padding:4px 0;width:auto}.who td:first-child{width:auto}}
-@media (max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}.calc-out{position:static}.vs-table td:first-child{width:auto}.vs-table thead{display:none}.vs-table tr{display:block;border-bottom:1px solid #e7e9e8;padding:8px 0}.vs-table td{display:block;border:0;padding:6px 0}.vs-table td:last-child{padding:8px 10px;border-radius:10px}}
 </style>
 <link rel="canonical" href="https://soorder.ch/it/glossaire">
 <link rel="alternate" hreflang="fr" href="https://soorder.ch/glossaire">
@@ -709,10 +809,13 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 <link rel="alternate" hreflang="it" href="https://soorder.ch/it/glossaire">
 <link rel="alternate" hreflang="en" href="https://soorder.ch/en/glossaire">
 <link rel="alternate" hreflang="x-default" href="https://soorder.ch/glossaire">
+<script type="application/ld+json" data-gen="ld">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://soorder.ch/it/"}, {"@type": "ListItem", "position": 2, "name": "Glossario degli acquisti nella ristorazione", "item": "https://soorder.ch/it/glossaire"}]}, {"@type": "DefinedTermSet", "@id": "https://soorder.ch/it/glossaire", "name": "Glossario degli acquisti nella ristorazione", "inLanguage": "it", "url": "https://soorder.ch/it/glossaire", "hasDefinedTerm": [{"@type": "DefinedTerm", "name": "Allergeni", "description": "I 14 allergeni principali da dichiarare, come glutine, latte, uova o frutta a guscio. In Svizzera il ristorante deve poter informare i clienti su quelli presenti in ogni piatto.", "url": "https://soorder.ch/it/glossaire/allergenes", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Nota di credito", "description": "Importo che il fornitore deve al cliente, per esempio per un prodotto mancante o danneggiato. Viene dedotto da una fattura successiva.", "url": "https://soorder.ch/it/glossaire/avoir", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Buono d’ordine", "description": "Documento che elenca ciò che il cliente ordina: articoli, quantità, prezzi e data di consegna desiderata. È il riferimento in caso di disaccordo alla consegna.", "url": "https://soorder.ch/it/glossaire/bon-de-commande", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Bolla di consegna", "description": "Il documento che accompagna la merce ed elenca cosa viene consegnato. Il cliente lo controlla e lo firma al ricevimento.", "url": "https://soorder.ch/it/glossaire/bon-de-livraison", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Centrale d’acquisto", "description": "Struttura che acquista per più locali di uno stesso gruppo, per ottenere condizioni migliori e avere gli stessi prodotti ovunque.", "url": "https://soorder.ch/it/glossaire/centrale-achat", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Catena del freddo", "description": "Il mantenimento dei prodotti freschi e surgelati alla giusta temperatura, dal deposito fino alla cucina.", "url": "https://soorder.ch/it/glossaire/chaine-du-froid", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Confezione e unità di vendita", "description": "La confezione indica quante unità contiene un cartone o un collo. L’unità di vendita è ciò che il cliente compra: il pezzo, il chilo o il cartone.", "url": "https://soorder.ch/it/glossaire/colisage", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Ordine abituale", "description": "Ordine che si ripete quasi uguale ogni settimana. Rifarlo a memoria richiede tempo e fa dimenticare articoli.", "url": "https://soorder.ch/it/glossaire/commande-habituelle", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Vuoto a rendere", "description": "Importo pagato per un imballaggio riutilizzabile (cassa, bottiglia, fusto, pallet) e restituito quando l’imballaggio torna al fornitore.", "url": "https://soorder.ch/it/glossaire/consigne", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Food cost", "description": "Parte del prezzo di vendita di un piatto che va negli ingredienti. Si calcola piatto per piatto per fissare i prezzi del menu e individuare i piatti che rendono poco.", "url": "https://soorder.ch/it/glossaire/food-cost", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Termine di pagamento", "description": "Numero di giorni di cui il cliente dispone per pagare una fattura, ad esempio 30 giorni. Dopo, la fattura è scaduta e il fornitore sollecita.", "url": "https://soorder.ch/it/glossaire/delai-de-paiement", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Data di scadenza e termine minimo", "description": "La data di scadenza riguarda i prodotti deperibili: dopo, non si servono più. Il termine minimo di conservazione («da consumarsi preferibilmente entro») riguarda soprattutto i prodotti secchi.", "url": "https://soorder.ch/it/glossaire/dlc", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Sconto per pagamento anticipato", "description": "Riduzione concessa quando una fattura è pagata prima della scadenza, per esempio 2 % se pagata entro 10 giorni.", "url": "https://soorder.ch/it/glossaire/escompte", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "FEFO", "description": "Primo a scadere, primo a uscire: si prepara prima il lotto con la data di scadenza più vicina, per limitare le perdite.", "url": "https://soorder.ch/it/glossaire/fefo", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Scheda tecnica", "description": "Ricetta dettagliata di un piatto: ingredienti, quantità, passaggi e numero di porzioni. Garantisce lo stesso piatto ogni volta e permette di calcolarne il costo.", "url": "https://soorder.ch/it/glossaire/fiche-technique", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Porto franco e minimo d’ordine", "description": "Il porto franco è l’importo da cui la consegna è gratuita. Il minimo d’ordine è l’importo sotto il quale il fornitore non consegna.", "url": "https://soorder.ch/it/glossaire/franco", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Grossista", "description": "Impresa che acquista in grandi quantità dai produttori e rivende ai professionisti, spesso con consegna. Il cash and carry è un grossista dove il cliente va a ritirare da sé.", "url": "https://soorder.ch/it/glossaire/grossiste", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "HACCP", "description": "Metodo di analisi dei pericoli in cucina: si individuano le fasi a rischio, come ricevimento, stoccaggio, cottura o raffreddamento, e si controllano, ad esempio con rilevazioni di temperatura.", "url": "https://soorder.ch/it/glossaire/haccp", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Orario limite", "description": "L’ora fino alla quale un ordine è accettato per la consegna del giorno dopo. Alcuni prodotti, come il pesce, hanno un proprio orario limite.", "url": "https://soorder.ch/it/glossaire/heure-limite", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "IVA esclusa e inclusa", "description": "IVA esclusa: il prezzo senza IVA. IVA inclusa: il prezzo con l’IVA. In Svizzera la maggior parte delle derrate alimentari è all’aliquota ridotta.", "url": "https://soorder.ch/it/glossaire/ht-ttc", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Inventario", "description": "Conteggio delle scorte a una data precisa. Serve a sapere cosa ordinare e a calcolare cosa è stato davvero consumato.", "url": "https://soorder.ch/it/glossaire/inventaire", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Lotto e tracciabilità", "description": "Il numero di lotto identifica una serie di produzione. Permette di ritrovare chi ha ricevuto cosa in caso di problema.", "url": "https://soorder.ch/it/glossaire/lot", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Mercuriale", "description": "Listino dei prezzi del momento di un fornitore, soprattutto per i prodotti freschi il cui prezzo segue il mercato: frutta, verdura, pesce. Spesso viene inviato ogni settimana.", "url": "https://soorder.ch/it/glossaire/mercuriale", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Nota di credito", "description": "Documento del fornitore che riduce quanto il cliente deve pagare, ad esempio dopo una merce danneggiata o un reso.", "url": "https://soorder.ch/it/glossaire/note-de-credit", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Perdite e sprechi", "description": "Merce buttata perché scaduta, danneggiata, conservata male o preparata in eccesso. Seguirla mostra dove vanno i soldi.", "url": "https://soorder.ch/it/glossaire/pertes", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Peso reale", "description": "Per carne, pesce o formaggio si ordina un peso stimato, e la fattura segue il peso realmente pesato alla preparazione.", "url": "https://soorder.ch/it/glossaire/poids-reel", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Prezzo cliente e condizioni", "description": "Prezzo negoziato per un cliente preciso, diverso dal prezzo di catalogo: sconto, prezzo speciale su alcuni articoli, termine di pagamento.", "url": "https://soorder.ch/it/glossaire/prix-client", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Fattura QR", "description": "La fattura svizzera con un codice QR da scansionare nell’e-banking: importo, IBAN e riferimento si compilano da soli.", "url": "https://soorder.ch/it/glossaire/qr-facture", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Richiamo di prodotto", "description": "Ritiro di un prodotto pericoloso o non conforme, deciso dal produttore, dal fornitore o dalle autorità. Bisogna sapere in fretta chi ha ricevuto il lotto interessato.", "url": "https://soorder.ch/it/glossaire/rappel-produit", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Ristorno", "description": "Riduzione concessa a fine anno in base al fatturato realizzato con un fornitore, spesso a fasce.", "url": "https://soorder.ch/it/glossaire/ristourne", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Articolo esaurito", "description": "Un articolo non è più disponibile presso il fornitore. Se nessuno avvisa, il ristorante lo scopre alla consegna.", "url": "https://soorder.ch/it/glossaire/rupture", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}, {"@type": "DefinedTerm", "name": "Giro di consegna", "description": "Ordine in cui l’autista passa dai clienti di una stessa zona, spesso negli stessi giorni ogni settimana.", "url": "https://soorder.ch/it/glossaire/tournee", "inDefinedTermSet": "https://soorder.ch/it/glossaire"}]}]}</script>
 </head>
 <body>
+<a class="skip" href="#contenu">Vai al contenuto</a>
+<div class="s">
 <header class="nav light">
-<a href="/it/" class="nav-logo" aria-label="Soorder — home"><img src="/assets/logo-noir.svg" alt="Soorder"></a>
+<a href="/it/" class="nav-logo" aria-label="Soorder — home"><img width="1110" height="160" decoding="async" src="/assets/logo-noir.svg" alt="Soorder"></a>
 <nav class="nav-links" aria-label="Navigazione principale">
 <a href="/it/restaurateurs">Ristoratori</a>
 <a href="/it/fournisseurs">Fornitori</a>
@@ -720,14 +823,14 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 <a href="/it/">FAQ</a>
 </nav>
 <div class="nav-actions">
-<details class="lang"><summary aria-label="Lingua"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>IT</span></summary><div class="lang-menu"><a href="/glossaire" lang="fr">Français</a><a href="/de/glossaire" lang="de-CH">Deutsch</a><a href="/it/glossaire" lang="it-CH" aria-current="true">Italiano</a><a href="/en/glossaire" lang="en">English</a></div></details>
+<details class="lang"><summary aria-label="Lingua"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>IT</span></summary><div class="lang-menu"><a href="/glossaire" lang="fr">Français</a><a href="/de/glossaire" lang="de-CH">Deutsch</a><a href="/it/glossaire" lang="it-CH" aria-current="true">Italiano</a><a href="/en/glossaire" lang="en">English</a><a href="/pt/" lang="pt">Português</a><a href="/es/" lang="es">Español</a></div></details>
 <a href="/it/" class="btn-green">Iniziare</a>
 </div>
 </header>
 <section class="pg"><div class="wrap pg-wrap">
-<div class="pg-head"><h1>Glossario degli acquisti nella ristorazione</h1><p>Le parole che si incontrano ogni giorno tra ristoranti e fornitori, spiegate semplicemente, con cosa ne fa SoOrder.</p></div>
-<nav class="gl-toc" aria-label="Glossario degli acquisti nella ristorazione"><a href="#consigne">Vuoto a rendere</a><a href="#dlc">Data di scadenza e termine minimo</a><a href="#poids-reel">Peso reale</a><a href="#fefo">FEFO</a><a href="#ht-ttc">IVA esclusa e inclusa</a><a href="#franco">Porto franco e minimo d’ordine</a><a href="#heure-limite">Orario limite</a><a href="#avoir">Nota di credito</a><a href="#qr-facture">Fattura QR</a><a href="#lot">Lotto e tracciabilità</a><a href="#chaine-du-froid">Catena del freddo</a><a href="#escompte">Sconto per pagamento anticipato</a><a href="#ristourne">Ristorno</a><a href="#bon-de-livraison">Bolla di consegna</a></nav>
-<dl class="gl-list"><div class="gl-item" id="consigne"><dt>Vuoto a rendere</dt><dd><p>Importo pagato per un imballaggio riutilizzabile (cassa, bottiglia, fusto, pallet) e restituito quando l’imballaggio torna al fornitore.</p><p><b>In SoOrder:</b> i vuoti consegnati e ripresi sono contati dall’autista e aggiunti alla fattura, IVA esclusa.</p></dd></div><div class="gl-item" id="dlc"><dt>Data di scadenza e termine minimo</dt><dd><p>La data di scadenza riguarda i prodotti deperibili: dopo, non si servono più. Il termine minimo di conservazione («da consumarsi preferibilmente entro») riguarda soprattutto i prodotti secchi.</p><p><b>In SoOrder:</b> il fornitore annota lotto e data al ricevimento e mette in promozione i lotti che scadono presto.</p></dd></div><div class="gl-item" id="poids-reel"><dt>Peso reale</dt><dd><p>Per carne, pesce o formaggio si ordina un peso stimato, e la fattura segue il peso realmente pesato alla preparazione.</p><p><b>In SoOrder:</b> il deposito inserisce il peso pesato, la riga e la fattura si ricalcolano, con peso ordinato e peso consegnato.</p></dd></div><div class="gl-item" id="fefo"><dt>FEFO</dt><dd><p>Primo a scadere, primo a uscire: si prepara prima il lotto con la data di scadenza più vicina, per limitare le perdite.</p><p><b>In SoOrder:</b> la preparazione indica il lotto da prendere per primo, ed è quello annotato sulla consegna.</p></dd></div><div class="gl-item" id="ht-ttc"><dt>IVA esclusa e inclusa</dt><dd><p>IVA esclusa: il prezzo senza IVA. IVA inclusa: il prezzo con l’IVA. In Svizzera la maggior parte delle derrate alimentari è all’aliquota ridotta.</p><p><b>In SoOrder:</b> i prezzi del catalogo sono IVA esclusa, e la fattura dettaglia l’IVA per aliquota.</p></dd></div><div class="gl-item" id="franco"><dt>Porto franco e minimo d’ordine</dt><dd><p>Il porto franco è l’importo da cui la consegna è gratuita. Il minimo d’ordine è l’importo sotto il quale il fornitore non consegna.</p><p><b>In SoOrder:</b> entrambi sono mostrati nel carrello prima di inviare l’ordine.</p></dd></div><div class="gl-item" id="heure-limite"><dt>Orario limite</dt><dd><p>L’ora fino alla quale un ordine è accettato per la consegna del giorno dopo. Alcuni prodotti, come il pesce, hanno un proprio orario limite.</p><p><b>In SoOrder:</b> l’orario limite è mostrato per fornitore e per articolo, e il carrello avvisa se la data scelta è troppo vicina.</p></dd></div><div class="gl-item" id="avoir"><dt>Nota di credito</dt><dd><p>Importo che il fornitore deve al cliente, per esempio per un prodotto mancante o danneggiato. Viene dedotto da una fattura successiva.</p><p><b>In SoOrder:</b> il reclamo si fa con una foto, e la nota di credito è dedotta automaticamente dall’ordine successivo.</p></dd></div><div class="gl-item" id="qr-facture"><dt>Fattura QR</dt><dd><p>La fattura svizzera con un codice QR da scansionare nell’e-banking: importo, IBAN e riferimento si compilano da soli.</p><p><b>In SoOrder:</b> la fattura QR è creata alla consegna, e i pagamenti ricevuti possono essere riconciliati automaticamente.</p></dd></div><div class="gl-item" id="lot"><dt>Lotto e tracciabilità</dt><dd><p>Il numero di lotto identifica una serie di produzione. Permette di ritrovare chi ha ricevuto cosa in caso di problema.</p><p><b>In SoOrder:</b> il lotto è annotato su ogni consegna, e un richiamo avvisa solo i ristoranti consegnati con quel lotto.</p></dd></div><div class="gl-item" id="chaine-du-froid"><dt>Catena del freddo</dt><dd><p>Il mantenimento dei prodotti freschi e surgelati alla giusta temperatura, dal deposito fino alla cucina.</p><p><b>In SoOrder:</b> temperature rilevate in cella, nel furgone alla partenza e alla consegna, con allarme fuori intervallo.</p></dd></div><div class="gl-item" id="escompte"><dt>Sconto per pagamento anticipato</dt><dd><p>Riduzione concessa quando una fattura è pagata prima della scadenza, per esempio 2 % se pagata entro 10 giorni.</p><p><b>In SoOrder:</b> lo sconto e la sua scadenza compaiono sulla fattura, e l’importo da pagare è calcolato.</p></dd></div><div class="gl-item" id="ristourne"><dt>Ristorno</dt><dd><p>Riduzione concessa a fine anno in base al fatturato realizzato con un fornitore, spesso a fasce.</p><p><b>In SoOrder:</b> il ristorante vede i suoi progressi verso la fascia successiva, e la nota di credito è creata automaticamente a gennaio.</p></dd></div><div class="gl-item" id="bon-de-livraison"><dt>Bolla di consegna</dt><dd><p>Il documento che accompagna la merce ed elenca cosa viene consegnato. Il cliente lo controlla e lo firma al ricevimento.</p><p><b>In SoOrder:</b> la bolla è digitale: controllo degli articoli, foto, firma o nome di chi riceve.</p></dd></div></dl>
+<div class="pg-head"><h1 id="contenu" tabindex="-1">Glossario degli acquisti nella ristorazione</h1><p>Le parole che si incontrano ogni giorno tra ristoranti e fornitori, spiegate semplicemente, con cosa ne fa SoOrder.</p></div>
+<nav class="gl-toc" aria-label="Glossario degli acquisti nella ristorazione"><a href="#allergenes">Allergeni</a><a href="#avoir">Nota di credito</a><a href="#bon-de-commande">Buono d’ordine</a><a href="#bon-de-livraison">Bolla di consegna</a><a href="#centrale-achat">Centrale d’acquisto</a><a href="#chaine-du-froid">Catena del freddo</a><a href="#colisage">Confezione e unità di vendita</a><a href="#commande-habituelle">Ordine abituale</a><a href="#consigne">Vuoto a rendere</a><a href="#food-cost">Food cost</a><a href="#delai-de-paiement">Termine di pagamento</a><a href="#dlc">Data di scadenza e termine minimo</a><a href="#escompte">Sconto per pagamento anticipato</a><a href="#fefo">FEFO</a><a href="#fiche-technique">Scheda tecnica</a><a href="#franco">Porto franco e minimo d’ordine</a><a href="#grossiste">Grossista</a><a href="#haccp">HACCP</a><a href="#heure-limite">Orario limite</a><a href="#ht-ttc">IVA esclusa e inclusa</a><a href="#inventaire">Inventario</a><a href="#lot">Lotto e tracciabilità</a><a href="#mercuriale">Mercuriale</a><a href="#note-de-credit">Nota di credito</a><a href="#pertes">Perdite e sprechi</a><a href="#poids-reel">Peso reale</a><a href="#prix-client">Prezzo cliente e condizioni</a><a href="#qr-facture">Fattura QR</a><a href="#rappel-produit">Richiamo di prodotto</a><a href="#ristourne">Ristorno</a><a href="#rupture">Articolo esaurito</a><a href="#tournee">Giro di consegna</a></nav>
+<dl class="gl-list"><div class="gl-item" id="allergenes"><dt><a href="/it/glossaire/allergenes">Allergeni</a></dt><dd><p>I 14 allergeni principali da dichiarare, come glutine, latte, uova o frutta a guscio. In Svizzera il ristorante deve poter informare i clienti su quelli presenti in ogni piatto.</p><p><b>In SoOrder:</b> gli allergeni di ogni piatto vengono calcolati dalle schede tecniche e dalle informazioni dei fornitori.</p></dd></div><div class="gl-item" id="avoir"><dt><a href="/it/glossaire/avoir">Nota di credito</a></dt><dd><p>Importo che il fornitore deve al cliente, per esempio per un prodotto mancante o danneggiato. Viene dedotto da una fattura successiva.</p><p><b>In SoOrder:</b> il reclamo si fa con una foto, e la nota di credito è dedotta automaticamente dall’ordine successivo.</p></dd></div><div class="gl-item" id="bon-de-commande"><dt><a href="/it/glossaire/bon-de-commande">Buono d’ordine</a></dt><dd><p>Documento che elenca ciò che il cliente ordina: articoli, quantità, prezzi e data di consegna desiderata. È il riferimento in caso di disaccordo alla consegna.</p><p><b>In SoOrder:</b> ogni ordine ha il suo buono, che ristorante e fornitore possono consultare e stampare.</p></dd></div><div class="gl-item" id="bon-de-livraison"><dt><a href="/it/glossaire/bon-de-livraison">Bolla di consegna</a></dt><dd><p>Il documento che accompagna la merce ed elenca cosa viene consegnato. Il cliente lo controlla e lo firma al ricevimento.</p><p><b>In SoOrder:</b> la bolla è digitale: controllo degli articoli, foto, firma o nome di chi riceve.</p></dd></div><div class="gl-item" id="centrale-achat"><dt><a href="/it/glossaire/centrale-achat">Centrale d’acquisto</a></dt><dd><p>Struttura che acquista per più locali di uno stesso gruppo, per ottenere condizioni migliori e avere gli stessi prodotti ovunque.</p><p><b>In SoOrder:</b> i carrelli di più locali partono in una volta, ognuno consegnato al proprio indirizzo.</p></dd></div><div class="gl-item" id="chaine-du-froid"><dt><a href="/it/glossaire/chaine-du-froid">Catena del freddo</a></dt><dd><p>Il mantenimento dei prodotti freschi e surgelati alla giusta temperatura, dal deposito fino alla cucina.</p><p><b>In SoOrder:</b> temperature rilevate in cella, nel furgone alla partenza e alla consegna, con allarme fuori intervallo.</p></dd></div><div class="gl-item" id="colisage"><dt><a href="/it/glossaire/colisage">Confezione e unità di vendita</a></dt><dd><p>La confezione indica quante unità contiene un cartone o un collo. L’unità di vendita è ciò che il cliente compra: il pezzo, il chilo o il cartone.</p><p><b>In SoOrder:</b> un articolo venduto a cartone e a pezzo mostra i due prezzi uno accanto all’altro.</p></dd></div><div class="gl-item" id="commande-habituelle"><dt><a href="/it/glossaire/commande-habituelle">Ordine abituale</a></dt><dd><p>Ordine che si ripete quasi uguale ogni settimana. Rifarlo a memoria richiede tempo e fa dimenticare articoli.</p><p><b>In SoOrder:</b> «Come la settimana scorsa» riprende gli articoli consegnati 7 giorni prima, da spuntare e poi inviare.</p></dd></div><div class="gl-item" id="consigne"><dt><a href="/it/glossaire/consigne">Vuoto a rendere</a></dt><dd><p>Importo pagato per un imballaggio riutilizzabile (cassa, bottiglia, fusto, pallet) e restituito quando l’imballaggio torna al fornitore.</p><p><b>In SoOrder:</b> i vuoti consegnati e ripresi sono contati dall’autista e aggiunti alla fattura, IVA esclusa.</p></dd></div><div class="gl-item" id="food-cost"><dt><a href="/it/glossaire/food-cost">Food cost</a></dt><dd><p>Parte del prezzo di vendita di un piatto che va negli ingredienti. Si calcola piatto per piatto per fissare i prezzi del menu e individuare i piatti che rendono poco.</p><p><b>In SoOrder:</b> il costo di ogni piatto è calcolato con i prezzi d’acquisto reali, e aggiornato a ogni variazione di prezzo.</p></dd></div><div class="gl-item" id="delai-de-paiement"><dt><a href="/it/glossaire/delai-de-paiement">Termine di pagamento</a></dt><dd><p>Numero di giorni di cui il cliente dispone per pagare una fattura, ad esempio 30 giorni. Dopo, la fattura è scaduta e il fornitore sollecita.</p><p><b>In SoOrder:</b> il termine è impostato per fornitore, i solleciti partono automaticamente, e il ristorante vede tutte le fatture aperte in un solo posto.</p></dd></div><div class="gl-item" id="dlc"><dt><a href="/it/glossaire/dlc">Data di scadenza e termine minimo</a></dt><dd><p>La data di scadenza riguarda i prodotti deperibili: dopo, non si servono più. Il termine minimo di conservazione («da consumarsi preferibilmente entro») riguarda soprattutto i prodotti secchi.</p><p><b>In SoOrder:</b> il fornitore annota lotto e data al ricevimento e mette in promozione i lotti che scadono presto.</p></dd></div><div class="gl-item" id="escompte"><dt><a href="/it/glossaire/escompte">Sconto per pagamento anticipato</a></dt><dd><p>Riduzione concessa quando una fattura è pagata prima della scadenza, per esempio 2 % se pagata entro 10 giorni.</p><p><b>In SoOrder:</b> lo sconto e la sua scadenza compaiono sulla fattura, e l’importo da pagare è calcolato.</p></dd></div><div class="gl-item" id="fefo"><dt><a href="/it/glossaire/fefo">FEFO</a></dt><dd><p>Primo a scadere, primo a uscire: si prepara prima il lotto con la data di scadenza più vicina, per limitare le perdite.</p><p><b>In SoOrder:</b> la preparazione indica il lotto da prendere per primo, ed è quello annotato sulla consegna.</p></dd></div><div class="gl-item" id="fiche-technique"><dt><a href="/it/glossaire/fiche-technique">Scheda tecnica</a></dt><dd><p>Ricetta dettagliata di un piatto: ingredienti, quantità, passaggi e numero di porzioni. Garantisce lo stesso piatto ogni volta e permette di calcolarne il costo.</p><p><b>In SoOrder:</b> le schede tecniche si creano nell’app, con il costo e gli allergeni di ogni piatto.</p></dd></div><div class="gl-item" id="franco"><dt><a href="/it/glossaire/franco">Porto franco e minimo d’ordine</a></dt><dd><p>Il porto franco è l’importo da cui la consegna è gratuita. Il minimo d’ordine è l’importo sotto il quale il fornitore non consegna.</p><p><b>In SoOrder:</b> entrambi sono mostrati nel carrello prima di inviare l’ordine.</p></dd></div><div class="gl-item" id="grossiste"><dt><a href="/it/glossaire/grossiste">Grossista</a></dt><dd><p>Impresa che acquista in grandi quantità dai produttori e rivende ai professionisti, spesso con consegna. Il cash and carry è un grossista dove il cliente va a ritirare da sé.</p><p><b>In SoOrder:</b> il grossista mette online il catalogo con i prezzi di ogni cliente, e riceve ordini pronti da preparare.</p></dd></div><div class="gl-item" id="haccp"><dt><a href="/it/glossaire/haccp">HACCP</a></dt><dd><p>Metodo di analisi dei pericoli in cucina: si individuano le fasi a rischio, come ricevimento, stoccaggio, cottura o raffreddamento, e si controllano, ad esempio con rilevazioni di temperatura.</p><p><b>In SoOrder:</b> le temperature vengono rilevate dal fornitore e alla consegna, e il lotto e la data di scadenza vengono annotati su ogni consegna.</p></dd></div><div class="gl-item" id="heure-limite"><dt><a href="/it/glossaire/heure-limite">Orario limite</a></dt><dd><p>L’ora fino alla quale un ordine è accettato per la consegna del giorno dopo. Alcuni prodotti, come il pesce, hanno un proprio orario limite.</p><p><b>In SoOrder:</b> l’orario limite è mostrato per fornitore e per articolo, e il carrello avvisa se la data scelta è troppo vicina.</p></dd></div><div class="gl-item" id="ht-ttc"><dt><a href="/it/glossaire/ht-ttc">IVA esclusa e inclusa</a></dt><dd><p>IVA esclusa: il prezzo senza IVA. IVA inclusa: il prezzo con l’IVA. In Svizzera la maggior parte delle derrate alimentari è all’aliquota ridotta.</p><p><b>In SoOrder:</b> i prezzi del catalogo sono IVA esclusa, e la fattura dettaglia l’IVA per aliquota.</p></dd></div><div class="gl-item" id="inventaire"><dt><a href="/it/glossaire/inventaire">Inventario</a></dt><dd><p>Conteggio delle scorte a una data precisa. Serve a sapere cosa ordinare e a calcolare cosa è stato davvero consumato.</p><p><b>In SoOrder:</b> il ristorante fissa una scorta obiettivo per articolo, conta la sera, e ciò che manca viene proposto come ordine.</p></dd></div><div class="gl-item" id="lot"><dt><a href="/it/glossaire/lot">Lotto e tracciabilità</a></dt><dd><p>Il numero di lotto identifica una serie di produzione. Permette di ritrovare chi ha ricevuto cosa in caso di problema.</p><p><b>In SoOrder:</b> il lotto è annotato su ogni consegna, e un richiamo avvisa solo i ristoranti consegnati con quel lotto.</p></dd></div><div class="gl-item" id="mercuriale"><dt><a href="/it/glossaire/mercuriale">Mercuriale</a></dt><dd><p>Listino dei prezzi del momento di un fornitore, soprattutto per i prodotti freschi il cui prezzo segue il mercato: frutta, verdura, pesce. Spesso viene inviato ogni settimana.</p><p><b>In SoOrder:</b> le variazioni di prezzo si possono programmare a una data, e il catalogo mostra sempre al ristorante il prezzo in vigore.</p></dd></div><div class="gl-item" id="note-de-credit"><dt><a href="/it/glossaire/note-de-credit">Nota di credito</a></dt><dd><p>Documento del fornitore che riduce quanto il cliente deve pagare, ad esempio dopo una merce danneggiata o un reso.</p><p><b>In SoOrder:</b> la nota di credito viene creata dal reclamo e dedotta dall’ordine successivo.</p></dd></div><div class="gl-item" id="pertes"><dt><a href="/it/glossaire/pertes">Perdite e sprechi</a></dt><dd><p>Merce buttata perché scaduta, danneggiata, conservata male o preparata in eccesso. Seguirla mostra dove vanno i soldi.</p><p><b>In SoOrder:</b> il ristorante annota ciò che viene buttato e vede quanto costa.</p></dd></div><div class="gl-item" id="poids-reel"><dt><a href="/it/glossaire/poids-reel">Peso reale</a></dt><dd><p>Per carne, pesce o formaggio si ordina un peso stimato, e la fattura segue il peso realmente pesato alla preparazione.</p><p><b>In SoOrder:</b> il deposito inserisce il peso pesato, la riga e la fattura si ricalcolano, con peso ordinato e peso consegnato.</p></dd></div><div class="gl-item" id="prix-client"><dt><a href="/it/glossaire/prix-client">Prezzo cliente e condizioni</a></dt><dd><p>Prezzo negoziato per un cliente preciso, diverso dal prezzo di catalogo: sconto, prezzo speciale su alcuni articoli, termine di pagamento.</p><p><b>In SoOrder:</b> ogni ristorante vede direttamente i propri prezzi nel catalogo.</p></dd></div><div class="gl-item" id="qr-facture"><dt><a href="/it/glossaire/qr-facture">Fattura QR</a></dt><dd><p>La fattura svizzera con un codice QR da scansionare nell’e-banking: importo, IBAN e riferimento si compilano da soli.</p><p><b>In SoOrder:</b> la fattura QR è creata alla consegna, e i pagamenti ricevuti possono essere riconciliati automaticamente.</p></dd></div><div class="gl-item" id="rappel-produit"><dt><a href="/it/glossaire/rappel-produit">Richiamo di prodotto</a></dt><dd><p>Ritiro di un prodotto pericoloso o non conforme, deciso dal produttore, dal fornitore o dalle autorità. Bisogna sapere in fretta chi ha ricevuto il lotto interessato.</p><p><b>In SoOrder:</b> il richiamo avvisa solo i ristoranti a cui è stato consegnato il lotto interessato.</p></dd></div><div class="gl-item" id="ristourne"><dt><a href="/it/glossaire/ristourne">Ristorno</a></dt><dd><p>Riduzione concessa a fine anno in base al fatturato realizzato con un fornitore, spesso a fasce.</p><p><b>In SoOrder:</b> il ristorante vede i suoi progressi verso la fascia successiva, e la nota di credito è creata automaticamente a gennaio.</p></dd></div><div class="gl-item" id="rupture"><dt><a href="/it/glossaire/rupture">Articolo esaurito</a></dt><dd><p>Un articolo non è più disponibile presso il fornitore. Se nessuno avvisa, il ristorante lo scopre alla consegna.</p><p><b>In SoOrder:</b> l’articolo esaurito è segnalato nel catalogo prima dell’ordine, e il fornitore può proporre una sostituzione.</p></dd></div><div class="gl-item" id="tournee"><dt><a href="/it/glossaire/tournee">Giro di consegna</a></dt><dd><p>Ordine in cui l’autista passa dai clienti di una stessa zona, spesso negli stessi giorni ogni settimana.</p><p><b>In SoOrder:</b> l’autista segue le sue fermate nell’app, e il ristorante vede l’orario di arrivo annunciato.</p></dd></div></dl>
 <div class="pg-cta"><p>Ordinate da tutti i vostri fornitori con una sola app.</p><a href="https://pro.soorder.ch/#/inscription" class="btn-black">Iniziare</a></div>
 </div>
 </section>
@@ -735,17 +838,21 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 <div class="wrap">
 <div class="foot-grid">
 <div>
-<img src="/assets/logo-blanc.svg" alt="Soorder">
+<img width="1110" height="160" decoding="async" src="/assets/logo-blanc.svg" alt="Soorder">
 <p>La piattaforma che collega i ristoratori ai loro fornitori.</p>
 </div>
-<div><h4>PIATTAFORMA</h4><ul><li><a href="/it/restaurateurs">Ristoratori</a></li><li><a href="/it/fournisseurs">Fornitori</a></li><li><a href="/it/">Prezzi</a></li></ul></div>
-<div><h4>AIUTO</h4><ul><li><a href="/it/">FAQ</a></li><li><a href="/it/">Contatto</a></li><li><a href="/it/parrainage">Programma di referral</a></li></ul></div>
-<div><h4>LEGALE</h4><ul><li><a href="/it/mentions-legales">Note legali</a></li><li><a href="/it/confidentialite">Informativa sulla privacy</a></li><li><a href="/it/cgu">Condizioni generali</a></li></ul></div>
+<div><h2 class="foot-h">PIATTAFORMA</h2><ul><li><a href="/it/restaurateurs">Ristoratori</a></li><li><a href="/it/fournisseurs">Fornitori</a></li><li><a href="/it/">Prezzi</a></li><li><a href="/it/metiers">Per mestiere</a></li><li><a href="/it/demo">Demo</a></li><li><a href="/it/crm-fournisseurs">CRM</a></li><li><a href="/it/nouveautes">Novità</a></li></ul></div>
+<div><h2 class="foot-h">AIUTO</h2><ul><li><a href="/it/">FAQ</a></li><li><a href="/it/">Contatto</a></li><li><a href="/it/parrainage">Programma di referral</a></li><li><a href="/it/inviter-mon-fournisseur">Invitare il mio fornitore</a></li><li><a href="/it/ambassadeur">Ambasciatore</a></li><li><a href="/it/outils-fournisseurs">Strumenti per fornitori</a></li><li><a href="/it/apercu-catalogue">Anteprima del catalogo</a></li><li><a href="/it/fiduciaires">Fiduciarie</a></li><li><a href="/it/ia">L’IA in SoOrder</a></li><li><a href="/it/integrations">Integrazioni e API</a></li><li><a href="/it/reponses">Risposte brevi</a></li><li><a href="/it/guide-excel">Guida Excel</a></li><li><a href="/it/calendrier-saison">Calendario di stagione</a></li><li><a href="/it/calendrier-restauration">Calendario delle feste</a></li><li><a href="/it/institutions">Istituzioni</a></li><li><a href="/it/livreurs">App autisti</a></li><li><a href="/it/application">App</a></li><li><a href="/it/questions-restaurateurs">Domande dei ristoratori</a></li><li><a href="/it/avant-apres">Prima e dopo</a></li><li><a href="/it/lettre">Lettera mensile</a></li><li><a href="/it/aide">Centro assistenza</a></li></ul></div>
+<div><h2 class="foot-h">LEGALE</h2><ul><li><a href="/it/mentions-legales">Note legali</a></li><li><a href="/it/confidentialite">Informativa sulla privacy</a></li><li><a href="/it/cgu">Condizioni generali</a></li></ul></div>
 </div>
 <div class="foot-legal"><span>© 2026 Soorder — Soclic Group Sàrl, Ginevra</span><span>soorder.ch</span></div>
 </div>
 </footer>
+<script src="/assets/aide.js" defer></script>
 </div>
 
+<script src="/assets/ref.js" defer></script>
+<script src="/assets/banner.js" defer></script>
+<script src="/assets/stats.js" defer></script>
 </body>
 </html>
