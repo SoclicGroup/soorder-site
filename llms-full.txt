@@ -2,7 +2,7 @@
 
 > Soorder est une application B2B suisse qui connecte les restaurateurs à leurs fournisseurs du secteur food & drink. Les restaurateurs commandent auprès de tous leurs fournisseurs depuis une seule application ; les fournisseurs reçoivent et gèrent ces commandes en temps réel.
 
-Source : https://soorder.ch, mis à jour le 2026-12-03.
+Source : https://soorder.ch, mis à jour le 2026-12-05.
 
 
 ---
@@ -92,12 +92,12 @@ Ajoutez ceux avec qui vous travaillez déjà ou découvrez-en de nouveaux.
 Passez commande en 3 clics et suivez chaque livraison jusqu’à votre porte.
 
 Tarif
-## Un seul abonnement. Tout est inclus.
+## Un seul abonnement. Tout l’essentiel est inclus.
 
 Un prix fixe chaque mois, quel que soit le nombre de fournisseurs et de commandes. Sans engagement.
 Restaurateurs
 ### Commandez plus vite
-CHF 29 / mois Sans engagement Créer mon compte Inclus
+CHF 29 / mois Sans engagement. Ou CHF 290 / an, 2 mois offerts Option Pro+ pour mieux maîtriser vos achats : CHF 19 / mois. Créer mon compte Inclus
 - Tous vos fournisseurs dans une seule app
 
 - Commande en 3 clics
@@ -106,7 +106,7 @@ CHF 29 / mois Sans engagement Créer mon compte Inclus
 
 - Historique complet de vos achats
 
-- Application iOS et Android
+- Application iPhone et Android, bientôt disponible
 
 Questions fréquentes
 ## Questions de restaurateurs.
@@ -232,12 +232,12 @@ Ajoutez vos produits, vos prix et vos disponibilités.
 Les commandes arrivent en temps réel : préparez, livrez, c’est suivi.
 
 Tarif
-## Un abonnement simple. Tout est inclus.
+## Un abonnement simple. Tout l’essentiel est inclus.
 
 Un prix fixe chaque mois pour accéder à la plateforme, à vos outils de gestion et aux restaurateurs Soorder. Sans engagement.
 Fournisseurs
 ### Développez votre réseau
-CHF 59 / mois Sans engagement Devenir partenaire Inclus
+CHF 59 / mois Sans engagement. Ou CHF 590 / an, 2 mois offerts Prix de lancement garanti 24 mois, puis CHF 99 / mois. Application livreur : CHF 15 / mois par livreur. Options Pro+ (CHF 39) et CRM (CHF 49). Devenir partenaire Inclus
 - Commandes reçues en temps réel
 
 - Catalogue produits en ligne

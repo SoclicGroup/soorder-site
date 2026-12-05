@@ -2,7 +2,7 @@
 
 > Soorder est une application B2B suisse qui connecte les restaurateurs à leurs fournisseurs du secteur food & drink. Les restaurateurs commandent auprès de tous leurs fournisseurs depuis une seule application ; les fournisseurs reçoivent et gèrent ces commandes en temps réel.
 
-Soorder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genève, Suisse (IDE CHE-430.016.769). Le service est disponible en Suisse, sur iOS et Android. Contact : contact@soorder.ch
+Soorder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genève, Suisse (IDE CHE-430.016.769). Le service est disponible en Suisse. L'espace professionnel s'utilise dans un navigateur ; l'application mobile arrive bientôt sur iPhone et Android. Contact : contact@soorder.ch
 
 ## Pour qui
 
@@ -24,8 +24,9 @@ Soorder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genè
 
 ## Tarifs
 
-- Restaurateurs : CHF 29 par mois, sans engagement.
-- Fournisseurs : CHF 59 par mois, sans engagement.
+- Restaurateurs : CHF 29 par mois, sans engagement, ou CHF 290 par an. Option Pro+ : CHF 19 par mois.
+- Fournisseurs : CHF 59 par mois, sans engagement, ou CHF 590 par an. Prix de lancement garanti 24 mois, puis CHF 99 par mois.
+- Application livreur : CHF 15 par mois et par livreur. Options fournisseur : Pro+ (CHF 39 par mois) et CRM (CHF 49 par mois).
 - Abonnement mensuel : il suffit de le résilier avant la fin du mois en cours pour ne pas payer le mois suivant.
 
 ## Programme de parrainage

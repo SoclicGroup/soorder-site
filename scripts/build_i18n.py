@@ -3,7 +3,7 @@
 Le français reste la source : relancer après toute modification (depuis la racine du site) :
   python3 scripts/build_seo.py && python3 scripts/build_i18n.py
 Les textes d'en-tête et de pied de page sont repris des pages d'accueil déjà traduites (de/index.html, it/index.html)."""
-import os, re, glob
+import os, re, glob, html
 from html.parser import HTMLParser
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -87,8 +87,13 @@ def add_i18n_js(h):
   return re.sub(r'(<script src="/assets/(?:annuaire|paiement|statut|vitrine)\.js")', r'<script src="/assets/i18n.js" defer></script>\n\1', h, count=1)
 
 def translate(h, d, l):
+  # Le texte de la page peut contenir des entités (&#x27; pour l'apostrophe, &amp;) alors que le dictionnaire contient
+  # les vrais caractères : on cherche aussi la version décodée, et la traduction est alors ré-encodée pour le HTML.
   def text(seg):
     k = norm(seg)
+    if k and k not in d and html.unescape(k) in d:
+      lead = seg[:len(seg) - len(seg.lstrip())]; trail = seg[len(seg.rstrip()):]
+      return lead + html.escape(d[html.unescape(k)], quote=False) + trail
     if k and k not in d and ' | ' in k:  # titres « Page | Soorder » : chaque partie traduite séparément
       parts = k.split(' | ')
       if any(x in d for x in parts):
@@ -100,6 +105,7 @@ def translate(h, d, l):
   def attr(m):
     k = norm(m.group(2))
     v = d.get(k)
+    if v is None and html.unescape(k) in d: v = html.escape(d[html.unescape(k)], quote=False)
     if v is None and ' | ' in k and any(x in d for x in k.split(' | ')): v = ' | '.join(d.get(x, x) for x in k.split(' | '))
     return m.group(1) + ((v if v is not None else m.group(2)).replace('"', '&quot;')) + '"'
   out, skip = [], False

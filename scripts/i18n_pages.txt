@@ -126,3 +126,4 @@ bio|Bio|bio|organic
 halal|Halal|halal|halal
 locaux|lokal|locali|local
 sans gluten|glutenfrei|senza glutine|gluten-free
+Aller au contenu|Zum Inhalt|Vai al contenuto|Skip to content

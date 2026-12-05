@@ -6,7 +6,7 @@ Site vitrine Soorder (GitHub Pages). FR à la racine, /de/, /it/, /en/.
 
 Le français est la source. Les pages allemandes et italiennes de l’annuaire, de la vitrine, du statut, du paiement, de la page 404 et des pages par ville et catégorie sont générées :
 
-    python3 scripts/build_seo.py && python3 scripts/build_pages.py && python3 scripts/build_i18n.py && python3 scripts/build_native.py && python3 scripts/build_ptes.py && python3 scripts/selfhost_fonts.py && python3 scripts/build_ld.py && python3 scripts/build_geo.py && python3 scripts/build_a11y.py
+    python3 scripts/build_seo.py && python3 scripts/build_pages.py && python3 scripts/build_i18n.py && python3 scripts/build_native.py && python3 scripts/build_ptes.py && python3 scripts/selfhost_fonts.py && python3 scripts/build_ld.py && python3 scripts/build_geo.py && python3 scripts/build_a11y.py && python3 scripts/fix_meta.py && python3 scripts/fix_small_screens.py && python3 scripts/check_csp.py --fix
 
 Modèles PDF (/modeles/) : python3 scripts/build_templates.py
 
