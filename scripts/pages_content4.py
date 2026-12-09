@@ -392,7 +392,7 @@ CALC_R = {
         'min': ('Minutes per order', 'Call, message, waiting for a reply, checking'), 'inv': ('Hours on invoices per month', 'Finding, checking, sending to the accountant'),
         'rate': ('Hourly cost (CHF)', 'Yours or the chef’s'), 'out': 'Your monthly estimate', 'less': 'less spent ordering',
         'r1': 'Orders', 'r2': 'Invoices', 'r3': 'Value of time saved',
-        'note': 'Cautious assumptions: an order in SoOrder takes 70 % less time (usual items, no waiting for a reply), and filing invoices 50 % less. An estimate from your numbers, not a promise.'},
+        'note': 'Cautious assumptions: an order in SoOrder takes 70% less time (usual items, no waiting for a reply), and filing invoices 50% less. An estimate from your numbers, not a promise.'},
 }
 
 # --- Nouveautés de décembre 2026 (ajoutées en tête du mois) ---

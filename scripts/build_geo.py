@@ -356,7 +356,7 @@ def md(f):
   s = re.sub(r'<(summary|dt)[^>]*>(.*?)</\1>', lambda m: '\n### ' + text(m.group(2)) + '\n', s, flags=re.S)
   s = re.sub(r'<li[^>]*>(.*?)</li>', lambda m: '\n- ' + text(m.group(1)) + '\n', s, flags=re.S)
   s = re.sub(r'<(p|dd|td|th)[^>]*>(.*?)</\1>', lambda m: '\n' + text(m.group(2)) + '\n', s, flags=re.S)
-  s = html.unescape(re.sub(r'<[^>]+>', ' ', s))
+  s = html.unescape(re.sub(r'<[^>]+>', ' ', s)).replace('\u00a0', ' ')  # texte brut pour les IA : espaces ordinaires
   s = '\n'.join(re.sub(r'[ \t]+', ' ', x).strip() for x in s.split('\n'))
   return re.sub(r'\n{3,}', '\n\n', s).strip()
 FULL = ['/restaurateurs', '/fournisseurs', '/comment-ca-marche', '/questions-fournisseurs', '/integrations', '/ia', '/securite', '/crm-fournisseurs', '/chaines-et-cuisines-centrales', '/fiduciaires', '/glossaire', '/avant-apres'] + GROUPS[1][1][1:]

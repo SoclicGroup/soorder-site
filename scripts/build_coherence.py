@@ -7,6 +7,10 @@
   Il reprend les liens du menu de la page, « Connexion » et, sur téléphone, les langues. « Connexion » s'affiche dès 1201 px.
 - Pages destinées aux fournisseurs : le bouton d'inscription ouvre l'inscription « fournisseur » déjà choisie.
 - Pages en portugais et en espagnol : un lien du contenu vers une page restée en français porte hreflang="fr".
+- Typographie : espace insécable avant ? ! ; : et dans les guillemets en français, entre un nombre et % (français, allemand,
+  italien), entre CHF et le montant (toutes les langues). Un signe de ponctuation ou un montant ne commence plus une ligne.
+  L'espace est le caractère U+00A0 lui-même : les scripts de traduction l'assimilent à une espace ordinaire (norm, \\s+).
+  Les pages légales (CGU, confidentialité, mentions légales) ne sont pas concernées.
 Pour ajouter un lien au pied de page : une ligne dans COLS ci-dessous, puis relancer la chaîne (voir README).
 À lancer après build_a11y.py, avant fix_meta.py."""
 import datetime, glob, os, re
@@ -142,7 +146,31 @@ def burger(s, l):
 SUPPLIER = {'/devenir-fournisseur', '/crm-fournisseurs', '/outils-fournisseurs', '/questions-fournisseurs', '/guide-excel', '/apercu-catalogue', '/metiers', '/livreurs', '/integrations'}
 SIGNUP = 'href="https://pro.soorder.ch/#/inscription"'
 
-nf = ns = 0
+# Typographie : espaces insécables dans le texte (jamais dans les balises, les scripts, les styles, le code ni le titre de l'onglet)
+NB = '\u00a0'
+T_SPLIT = re.compile(r'(<script\b.*?</script>|<style\b.*?</style>|<pre\b.*?</pre>|<code\b.*?</code>|<textarea\b.*?</textarea>|<title\b.*?</title>|<!--.*?-->|<[^>]+>)', re.S | re.I)
+T_PUNCT = re.compile(r'(?<=\S) (?=[?!;:](?:[\s)»”"’]|$))')
+T_LEAD = re.compile(r'^ (?=[?!;:](?:\s|$))')
+T_INLINE = re.compile(r'</(?:b|a|span|strong|em|i|u|small)>$', re.I)
+T_PCT = re.compile(r'(?<=\d) (?=%)')
+T_CHF = re.compile(r'\bCHF (?=\d)')
+def typo(s, l):
+  parts = T_SPLIT.split(s)
+  for i in range(0, len(parts), 2):
+    t = parts[i]
+    if not t or t.isspace(): continue
+    if l == 'fr':
+      t = T_PUNCT.sub(NB, t)
+      if i and T_INLINE.search(parts[i - 1]): t = T_LEAD.sub(NB, t)
+      t = t.replace('« ', '«' + NB).replace(' »', NB + '»')
+    if l in ('fr', 'de', 'it'): t = T_PCT.sub(NB, t)
+    parts[i] = T_CHF.sub('CHF' + NB, t)
+  return ''.join(parts)
+
+# Les textes légaux ne sont pas retouchés, même pour une espace
+LEGAL = {'/cgu', '/confidentialite', '/mentions-legales'}
+
+nf = ns = nt = 0
 for f in sorted(glob.glob(os.path.join(ROOT, '**', '*.html'), recursive=True)):
   rel = os.path.relpath(f, ROOT).replace(os.sep, '/')
   if rel.startswith(('scripts/', 'node_modules/')): continue
@@ -170,5 +198,8 @@ for f in sorted(glob.glob(os.path.join(ROOT, '**', '*.html'), recursive=True)):
   if path in SUPPLIER or path.startswith('/metiers/'):
     t = s.replace(SIGNUP, SIGNUP[:-1] + '?type=fournisseur"')
     if t != s: s = t; ns += 1
+  if path not in LEGAL:
+    t = typo(s, l)
+    if t != s: s = t; nt += 1
   if s != o: open(f, 'w', encoding='utf-8').write(s)
-print('pied de page et menu :', nf, 'pages mises à jour ; inscription fournisseur :', ns, 'pages')
+print('pied de page et menu :', nf, 'pages mises à jour ; inscription fournisseur :', ns, 'pages ; typographie :', nt, 'pages')
