@@ -12,22 +12,22 @@ Montreux et Vevey|Montreux und Vevey|Montreux e Vevey|Montreux and Vevey
 Vous êtes fournisseur ?|Sie sind Lieferant?|Siete fornitori?|Are you a supplier?
 Rejoindre SoOrder|SoOrder beitreten|Unitevi a SoOrder|Join SoOrder
 Créer mon compte|Mein Konto erstellen|Crea il mio account|Create my account
-Annuaire des fournisseurs — Soorder|Lieferantenverzeichnis — Soorder|Elenco dei fornitori — Soorder|Supplier directory — Soorder
+Annuaire des fournisseurs — SoOrder|Lieferantenverzeichnis — SoOrder|Elenco dei fornitori — SoOrder|Supplier directory — SoOrder
 Les fournisseurs qui livrent les restaurants avec SoOrder à Genève et en Suisse romande : fruits et légumes, viande, poisson, boulangerie, boissons.|Die Lieferanten, die Restaurants in Genf und der Westschweiz mit SoOrder beliefern: Früchte und Gemüse, Fleisch, Fisch, Bäckerei, Getränke.|I fornitori che riforniscono i ristoranti con SoOrder a Ginevra e nella Svizzera romanda: frutta e verdura, carne, pesce, panetteria, bevande.|The suppliers delivering to restaurants with SoOrder in Geneva and French-speaking Switzerland: fruit and vegetables, meat, fish, bakery, drinks.
-Soorder pour les IA|Soorder für KI|Soorder per le IA|Soorder for AI
+SoOrder pour les IA|SoOrder für KI|SoOrder per le IA|SoOrder for AI
 Paiement|Zahlung|Pagamento|Payment
 Vous pouvez fermer cette page et revenir dans l’application SoOrder.|Sie können diese Seite schliessen und zur SoOrder-App zurückkehren.|Puoi chiudere questa pagina e tornare nell’app SoOrder.|You can close this page and return to the SoOrder app.
 Retour à l’application|Zurück zur App|Tornare all’app|Back to the app
-Paiement — Soorder|Zahlung — Soorder|Pagamento — Soorder|Payment — Soorder
+Paiement — SoOrder|Zahlung — SoOrder|Pagamento — SoOrder|Payment — SoOrder
 Paiement d’une commande SoOrder.|Zahlung einer SoOrder-Bestellung.|Pagamento di un ordine SoOrder.|Payment of a SoOrder order.
 État du service|Dienststatus|Stato del servizio|Service status
 Fonctionnement de SoOrder en ce moment. La page se met à jour toute seule chaque minute.|So funktioniert SoOrder gerade. Die Seite aktualisiert sich jede Minute automatisch.|Il funzionamento di SoOrder in questo momento. La pagina si aggiorna da sola ogni minuto.|How SoOrder is working right now. The page updates itself every minute.
 Vérification en cours…|Prüfung läuft…|Verifica in corso…|Checking…
 Un problème qui n’apparaît pas ici ? Écrivez à|Ein Problem, das hier nicht erscheint? Schreiben Sie an|Un problema che non appare qui? Scrivi a|A problem that does not appear here? Write to
-État du service — Soorder|Dienststatus — Soorder|Stato del servizio — Soorder|Service status — Soorder
+État du service — SoOrder|Dienststatus — SoOrder|Stato del servizio — SoOrder|Service status — SoOrder
 État en temps réel de SoOrder : application, site pro, sauvegardes et contrôles automatiques.|Echtzeitstatus von SoOrder: App, Pro-Website, Sicherungen und automatische Kontrollen.|Stato in tempo reale di SoOrder: app, sito pro, backup e controlli automatici.|Real-time status of SoOrder: app, pro site, backups and automatic checks.
 Chargement…|Wird geladen…|Caricamento…|Loading…
-Fournisseur — Soorder|Lieferant — Soorder|Fornitore — Soorder|Supplier — Soorder
+Fournisseur — SoOrder|Lieferant — SoOrder|Fornitore — SoOrder|Supplier — SoOrder
 Catalogue d’un fournisseur qui livre les restaurants avec SoOrder.|Katalog eines Lieferanten, der Restaurants mit SoOrder beliefert.|Catalogo di un fornitore che rifornisce i ristoranti con SoOrder.|Catalogue of a supplier delivering to restaurants with SoOrder.
 Erreur 404|Fehler 404|Errore 404|Error 404
 Cette page s’est perdue|Diese Seite hat sich verirrt|Questa pagina si è persa|This page got lost
@@ -35,7 +35,7 @@ en livraison.|bei der Lieferung.|durante la consegna.|on delivery.
 La page que vous cherchez n’existe pas ou a été déplacée. Pas de panique, on vous ramène en cuisine.|Die gesuchte Seite existiert nicht oder wurde verschoben. Keine Panik, wir bringen Sie zurück in die Küche.|La pagina che cercate non esiste o è stata spostata. Niente panico, vi riportiamo in cucina.|The page you are looking for does not exist or has moved. Don’t panic, we’ll take you back to the kitchen.
 Retour à l’accueil|Zurück zur Startseite|Tornare alla home|Back to home
 Nous contacter|Kontaktieren Sie uns|Contattateci|Contact us
-Page introuvable — Soorder|Seite nicht gefunden — Soorder|Pagina non trovata — Soorder|Page not found — Soorder
+Page introuvable — SoOrder|Seite nicht gefunden — SoOrder|Pagina non trovata — SoOrder|Page not found — SoOrder
 Cette page n'existe pas ou a été déplacée.|Diese Seite existiert nicht oder wurde verschoben.|Questa pagina non esiste o è stata spostata.|This page does not exist or has moved.
 Accueil|Startseite|Home|Home
 Annuaire|Verzeichnis|Elenco|Directory

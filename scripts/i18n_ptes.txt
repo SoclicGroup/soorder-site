@@ -1,8 +1,8 @@
 # Portugais et espagnol (pages principales) : français|portugais|espagnol
-Soorder — Commandez à tous vos fournisseurs en 3 clics|Soorder — Encomende a todos os seus fornecedores em 3 cliques|Soorder — Haga sus pedidos a todos sus proveedores en 3 clics
-Soorder est l'application B2B qui connecte restaurateurs et fournisseurs en Suisse. Fruits, légumes, boissons, viandes : commandez et suivez vos livraisons depuis une seule app.|A Soorder é a aplicação B2B que liga restaurantes e fornecedores na Suíça. Fruta, legumes, bebidas, carne: encomende e acompanhe as suas entregas numa só app.|Soorder es la aplicación B2B que conecta restaurantes y proveedores en Suiza. Fruta, verdura, bebidas, carne: haga sus pedidos y siga sus entregas desde una sola app.
+SoOrder — Commandez à tous vos fournisseurs en 3 clics|SoOrder — Encomende a todos os seus fornecedores em 3 cliques|SoOrder — Haga sus pedidos a todos sus proveedores en 3 clics
+SoOrder est l'application B2B qui connecte restaurateurs et fournisseurs en Suisse. Fruits, légumes, boissons, viandes : commandez et suivez vos livraisons depuis une seule app.|A SoOrder é a aplicação B2B que liga restaurantes e fornecedores na Suíça. Fruta, legumes, bebidas, carne: encomende e acompanhe as suas entregas numa só app.|SoOrder es la aplicación B2B que conecta restaurantes y proveedores en Suiza. Fruta, verdura, bebidas, carne: haga sus pedidos y siga sus entregas desde una sola app.
 Aller au contenu|Ir para o conteúdo|Ir al contenido
-Soorder — accueil|Soorder — início|Soorder — inicio
+SoOrder — accueil|SoOrder — início|SoOrder — inicio
 Navigation principale|Navegação principal|Navegación principal
 Restaurateurs|Restaurantes|Restaurantes
 Fournisseurs|Fornecedores|Proveedores
@@ -29,14 +29,14 @@ Emballages|Embalagens|Envases
 Boulangerie|Padaria|Panadería
 Fini les appels.|Acabaram-se os telefonemas.|Se acabaron las llamadas.
 Fini les e-mails perdus.|Acabaram-se os e-mails perdidos.|Se acabaron los e-mails perdidos.
-Soorder remplace le téléphone, les messages et les bons de commande papier par une seule application, pensée pour aller vite même en plein service.|A Soorder substitui o telefone, as mensagens e as notas de encomenda em papel por uma só aplicação, pensada para ser rápida mesmo em pleno serviço.|Soorder sustituye el teléfono, los mensajes y las notas de pedido en papel por una sola aplicación, pensada para ir rápido incluso en pleno servicio.
+SoOrder remplace le téléphone, les messages et les bons de commande papier par une seule application, pensée pour aller vite même en plein service.|A SoOrder substitui o telefone, as mensagens e as notas de encomenda em papel por uma só aplicação, pensada para ser rápida mesmo em pleno serviço.|SoOrder sustituye el teléfono, los mensajes y las notas de pedido en papel por una sola aplicación, pensada para ir rápido incluso en pleno servicio.
 Comment ça marche|Como funciona|Cómo funciona
 Lecture|Reproduzir|Reproducir
 Pause|Pausa|Pausa
-Aperçu de l'application Soorder|Pré-visualização da aplicação Soorder|Vista previa de la aplicación Soorder
+Aperçu de l'application SoOrder|Pré-visualização da aplicação SoOrder|Vista previa de la aplicación SoOrder
 ÉTAPE 1 SUR 3|PASSO 1 DE 3|PASO 1 DE 3
 Créez votre compte|Crie a sua conta|Cree su cuenta
-Bienvenue sur Soorder|Bem-vindo à Soorder|Bienvenido a Soorder
+Bienvenue sur SoOrder|Bem-vindo à SoOrder|Bienvenido a SoOrder
 Votre espace est prêt en quelques minutes|O seu espaço fica pronto em poucos minutos|Su espacio está listo en pocos minutos
 Nom de l'établissement|Nome do estabelecimento|Nombre del establecimiento
 Mon restaurant|O meu restaurante|Mi restaurante
@@ -99,12 +99,12 @@ Commandes reçues en temps réel|Encomendas recebidas em tempo real|Pedidos reci
 Catalogue produits en ligne|Catálogo de produtos online|Catálogo de productos en línea
 Gestion des clients, livreurs et ventes|Gestão de clientes, estafetas e vendas|Gestión de clientes, repartidores y ventas
 Nouveaux clients restaurateurs|Novos clientes da restauração|Nuevos clientes de hostelería
-Visibilité boostée avec le Top Rank Soorder|Mais visibilidade com o Top Rank Soorder|Más visibilidad con el Top Rank Soorder
+Factures avec QR-facture et bons de livraison|Faturas com QR-fatura suíça e guias de entrega|Facturas con QR-factura suiza y albaranes de entrega
 Inscription en quelques minutes|Inscrição em poucos minutos|Registro en pocos minutos
 Disponible sur iOS et Android|Disponível em iOS e Android|Disponible en iOS y Android
 Tout ce que|Tudo o que|Todo lo que
 votre cuisine commande.|a sua cozinha encomenda.|su cocina pide.
-Du primeur au grossiste en boissons, chaque fournisseur publie son catalogue sur Soorder. Vous choisissez, il livre.|Da frutaria ao grossista de bebidas, cada fornecedor publica o seu catálogo na Soorder. Você escolhe, ele entrega.|De la frutería al mayorista de bebidas, cada proveedor publica su catálogo en Soorder. Usted elige, él entrega.
+Du primeur au grossiste en boissons, chaque fournisseur publie son catalogue sur SoOrder. Vous choisissez, il livre.|Da frutaria ao grossista de bebidas, cada fornecedor publica o seu catálogo na SoOrder. Você escolhe, ele entrega.|De la frutería al mayorista de bebidas, cada proveedor publica su catálogo en SoOrder. Usted elige, él entrega.
 Primeurs locaux|Frutarias locais|Fruterías locales
 De saison et agrumes|Da época e citrinos|De temporada y cítricos
 Herbes et condiments|Ervas e condimentos|Hierbas y condimentos
@@ -115,7 +115,7 @@ produits laitiers|laticínios|lácteos
 emballages|embalagens|envases
 Commandez autrement.|Encomende de outra forma.|Pida de otra manera.
 Enfin.|Finalmente.|Por fin.
-Téléchargez l'application Soorder et passez votre première commande aujourd'hui.|Descarregue a aplicação Soorder e faça hoje a sua primeira encomenda.|Descargue la aplicación Soorder y haga hoy su primer pedido.
+Téléchargez l'application SoOrder et passez votre première commande aujourd'hui.|Descarregue a aplicação SoOrder e faça hoje a sua primeira encomenda.|Descargue la aplicación SoOrder y haga hoy su primer pedido.
 Télécharger dans|Descarregar na|Descargar en
 l'App Store|App Store|App Store
 Disponible sur|Disponível no|Disponible en
@@ -123,20 +123,20 @@ Questions fréquentes|Perguntas frequentes|Preguntas frecuentes
 Vous avez des|Tem|¿Tiene
 questions ?|perguntas?|preguntas?
 Les réponses aux questions qu’on nous pose le plus souvent. Vous ne trouvez pas la vôtre ? Écrivez-nous.|As respostas às perguntas que mais nos fazem. Não encontra a sua? Escreva-nos.|Las respuestas a las preguntas que más nos hacen. ¿No encuentra la suya? Escríbanos.
-Qu'est-ce que Soorder ?|O que é a Soorder?|¿Qué es Soorder?
-Soorder est une application B2B qui permet aux restaurateurs de commander auprès de tous leurs fournisseurs depuis une seule plateforme, et aux fournisseurs de recevoir et gérer ces commandes en temps réel.|A Soorder é uma aplicação B2B que permite aos restaurantes encomendar a todos os seus fornecedores numa só plataforma, e aos fornecedores receber e gerir essas encomendas em tempo real.|Soorder es una aplicación B2B que permite a los restaurantes hacer pedidos a todos sus proveedores desde una sola plataforma, y a los proveedores recibir y gestionar esos pedidos en tiempo real.
-Combien coûte Soorder ?|Quanto custa a Soorder?|¿Cuánto cuesta Soorder?
+Qu'est-ce que SoOrder ?|O que é a SoOrder?|¿Qué es SoOrder?
+SoOrder est une application B2B qui permet aux restaurateurs de commander auprès de tous leurs fournisseurs depuis une seule plateforme, et aux fournisseurs de recevoir et gérer ces commandes en temps réel.|A SoOrder é uma aplicação B2B que permite aos restaurantes encomendar a todos os seus fornecedores numa só plataforma, e aos fornecedores receber e gerir essas encomendas em tempo real.|SoOrder es una aplicación B2B que permite a los restaurantes hacer pedidos a todos sus proveedores desde una sola plataforma, y a los proveedores recibir y gestionar esos pedidos en tiempo real.
+Combien coûte SoOrder ?|Quanto custa a SoOrder?|¿Cuánto cuesta SoOrder?
 L'abonnement est de CHF 29 par mois pour les restaurateurs et de CHF 59 par mois pour les fournisseurs.|A assinatura custa CHF 29 por mês para os restaurantes e CHF 59 por mês para os fornecedores.|La suscripción cuesta CHF 29 al mes para los restaurantes y CHF 59 al mes para los proveedores.
 Y a-t-il un engagement ?|Há compromisso?|¿Hay permanencia?
 Non. L’abonnement est mensuel et sans engagement. Pour ne pas être facturé le mois suivant, il suffit de le résilier avant la fin du mois en cours.|Não. A assinatura é mensal e sem compromisso. Para não ser faturado no mês seguinte, basta cancelá-la antes do fim do mês em curso.|No. La suscripción es mensual y sin permanencia. Para no pagar el mes siguiente, basta con cancelarla antes de que termine el mes en curso.
 Qui livre les commandes ?|Quem entrega as encomendas?|¿Quién entrega los pedidos?
-Vos fournisseurs préparent et livrent les commandes, comme aujourd'hui. Soorder transmet la commande et vous permet d'en suivre l'avancement jusqu'à la livraison.|Os seus fornecedores preparam e entregam as encomendas, como hoje. A Soorder transmite a encomenda e permite acompanhá-la até à entrega.|Sus proveedores preparan y entregan los pedidos, como hoy. Soorder transmite el pedido y le permite seguirlo hasta la entrega.
-Mes fournisseurs actuels peuvent-ils rejoindre Soorder ?|Os meus fornecedores atuais podem juntar-se à Soorder?|¿Mis proveedores actuales pueden unirse a Soorder?
+Vos fournisseurs préparent et livrent les commandes, comme aujourd'hui. SoOrder transmet la commande et vous permet d'en suivre l'avancement jusqu'à la livraison.|Os seus fornecedores preparam e entregam as encomendas, como hoje. A SoOrder transmite a encomenda e permite acompanhá-la até à entrega.|Sus proveedores preparan y entregan los pedidos, como hoy. SoOrder transmite el pedido y le permite seguirlo hasta la entrega.
+Mes fournisseurs actuels peuvent-ils rejoindre SoOrder ?|Os meus fornecedores atuais podem juntar-se à SoOrder?|¿Mis proveedores actuales pueden unirse a SoOrder?
 Oui. Invitez-les à s'inscrire en tant que fournisseur.|Sim. Convide-os a inscrever-se como fornecedores.|Sí. Invítelos a registrarse como proveedores.
 Sur quels appareils fonctionne l'application ?|Em que aparelhos funciona a aplicação?|¿En qué dispositivos funciona la aplicación?
-Soorder est disponible sur iPhone (App Store) et sur Android (Google Play).|A Soorder está disponível para iPhone (App Store) e Android (Google Play).|Soorder está disponible en iPhone (App Store) y Android (Google Play).
-Où Soorder est-il disponible ?|Onde está disponível a Soorder?|¿Dónde está disponible Soorder?
-Soorder est disponible en Suisse.|A Soorder está disponível na Suíça.|Soorder está disponible en Suiza.
+SoOrder est disponible sur iPhone (App Store) et sur Android (Google Play).|A SoOrder está disponível para iPhone (App Store) e Android (Google Play).|SoOrder está disponible en iPhone (App Store) y Android (Google Play).
+Où SoOrder est-il disponible ?|Onde está disponível a SoOrder?|¿Dónde está disponible SoOrder?
+SoOrder est disponible en Suisse.|A SoOrder está disponível na Suíça.|SoOrder está disponible en Suiza.
 Comment mes données sont-elles protégées ?|Como são protegidos os meus dados?|¿Cómo se protegen mis datos?
 Vos données sont traitées conformément à la loi suisse sur la protection des données (nLPD). Tous les détails figurent dans notre|Os seus dados são tratados de acordo com a lei suíça de proteção de dados (nLPD). Todos os detalhes estão na nossa|Sus datos se tratan conforme a la ley suiza de protección de datos (nLPD). Todos los detalles figuran en nuestra
 politique de confidentialité|política de privacidade (em francês)|política de privacidad (en francés)
@@ -187,8 +187,8 @@ LÉGAL|LEGAL|LEGAL
 Mentions légales|Informação legal|Aviso legal
 Politique de confidentialité|Política de privacidade|Política de privacidad
 CGU|Condições gerais|Condiciones generales
-© 2026 Soorder — Soclic Group Sàrl, Genève|© 2026 Soorder — Soclic Group Sàrl, Genebra|© 2026 Soorder — Soclic Group Sàrl, Ginebra
-Soorder pour les restaurateurs — Tous vos fournisseurs, une app|Soorder para restaurantes — Todos os seus fornecedores, uma app|Soorder para restaurantes — Todos sus proveedores, una app
+© 2026 SoOrder — Soclic Group Sàrl, Genève|© 2026 SoOrder — Soclic Group Sàrl, Genebra|© 2026 SoOrder — Soclic Group Sàrl, Ginebra
+SoOrder pour les restaurateurs — Tous vos fournisseurs, une app|SoOrder para restaurantes — Todos os seus fornecedores, uma app|SoOrder para restaurantes — Todos sus proveedores, una app
 Restaurants, bars, hôtels, traiteurs : commandez à tous vos fournisseurs en 3 clics et suivez vos livraisons en temps réel. CHF 29/mois, sans engagement.|Restaurantes, bares, hotéis, catering: encomende a todos os seus fornecedores em 3 cliques e acompanhe as entregas em tempo real. CHF 29/mês, sem compromisso.|Restaurantes, bares, hoteles, catering: haga pedidos a todos sus proveedores en 3 clics y siga sus entregas en tiempo real. CHF 29/mes, sin permanencia.
 Pour les restaurateurs|Para os restaurantes|Para los restaurantes
 Tous vos fournisseurs.|Todos os seus fornecedores.|Todos sus proveedores.
@@ -199,13 +199,13 @@ Votre fournisseur est notifié|O seu fornecedor é notificado|Su proveedor recib
 Avant / après|Antes / depois|Antes / después
 Votre temps est en cuisine.|O seu tempo é na cozinha.|Su tiempo es para la cocina.
 Pas au téléphone.|Não ao telefone.|No para el teléfono.
-Chaque jour, des dizaines de minutes partent dans les appels, les relances et les erreurs de commande. Soorder les récupère pour vous.|Todos os dias, dezenas de minutos vão em telefonemas, insistências e erros de encomenda. A Soorder devolve-lhe esse tempo.|Cada día se van decenas de minutos en llamadas, recordatorios y errores de pedido. Soorder se los devuelve.
-Sans Soorder|Sem a Soorder|Sin Soorder
+Chaque jour, des dizaines de minutes partent dans les appels, les relances et les erreurs de commande. SoOrder les récupère pour vous.|Todos os dias, dezenas de minutos vão em telefonemas, insistências e erros de encomenda. A SoOrder devolve-lhe esse tempo.|Cada día se van decenas de minutos en llamadas, recordatorios y errores de pedido. SoOrder se los devuelve.
+Sans SoOrder|Sem a SoOrder|Sin SoOrder
 Des appels et messages à chaque commande|Telefonemas e mensagens a cada encomenda|Llamadas y mensajes en cada pedido
 Des fournisseurs injoignables aux heures de rush|Fornecedores incontactáveis nas horas de ponta|Proveedores ilocalizables en las horas punta
 Des erreurs et des oublis sur les bons|Erros e esquecimentos nas notas|Errores y olvidos en las notas
 Aucune visibilité sur la livraison|Nenhuma visibilidade sobre a entrega|Ninguna visibilidad sobre la entrega
-Avec Soorder|Com a Soorder|Con Soorder
+Avec SoOrder|Com a SoOrder|Con SoOrder
 Toutes vos commandes depuis une seule app|Todas as suas encomendas numa só app|Todos sus pedidos desde una sola app
 Commande envoyée en 3 clics, à toute heure|Encomenda enviada em 3 cliques, a qualquer hora|Pedido enviado en 3 clics, a cualquier hora
 Une commande claire, sans ambiguïté|Uma encomenda clara, sem ambiguidades|Un pedido claro, sin ambigüedades
@@ -240,11 +240,11 @@ Questions de|Perguntas de|Preguntas de
 restaurateurs.|restaurantes.|restaurantes.
 Tout ce qu’il faut savoir avant de commencer.|Tudo o que precisa de saber antes de começar.|Todo lo que hay que saber antes de empezar.
 Combien de fournisseurs puis-je ajouter ?|Quantos fornecedores posso adicionar?|¿Cuántos proveedores puedo añadir?
-Autant que vous voulez. L’abonnement couvre tous vos fournisseurs présents sur Soorder.|Os que quiser. A assinatura cobre todos os seus fornecedores presentes na Soorder.|Los que quiera. La suscripción cubre a todos sus proveedores presentes en Soorder.
-Mon fournisseur n’est pas encore sur Soorder, que faire ?|O meu fornecedor ainda não está na Soorder, o que faço?|Mi proveedor todavía no está en Soorder, ¿qué hago?
+Autant que vous voulez. L’abonnement couvre tous vos fournisseurs présents sur SoOrder.|Os que quiser. A assinatura cobre todos os seus fornecedores presentes na SoOrder.|Los que quiera. La suscripción cubre a todos sus proveedores presentes en SoOrder.
+Mon fournisseur n’est pas encore sur SoOrder, que faire ?|O meu fornecedor ainda não está na SoOrder, o que faço?|Mi proveedor todavía no está en SoOrder, ¿qué hago?
 Invitez-le à s’inscrire comme fournisseur.|Convide-o a inscrever-se como fornecedor.|Invítelo a registrarse como proveedor.
 Qui livre mes commandes ?|Quem entrega as minhas encomendas?|¿Quién entrega mis pedidos?
-Vos fournisseurs, comme aujourd’hui. Soorder transmet la commande et vous permet d’en suivre l’avancement.|Os seus fornecedores, como hoje. A Soorder transmite a encomenda e permite-lhe acompanhá-la.|Sus proveedores, como hoy. Soorder transmite el pedido y le permite seguirlo.
+Vos fournisseurs, comme aujourd’hui. SoOrder transmet la commande et vous permet d’en suivre l’avancement.|Os seus fornecedores, como hoje. A SoOrder transmite a encomenda e permite-lhe acompanhá-la.|Sus proveedores, como hoy. SoOrder transmite el pedido y le permite seguirlo.
 Plusieurs personnes de mon équipe peuvent-elles commander ?|Várias pessoas da minha equipa podem encomendar?|¿Varias personas de mi equipo pueden hacer pedidos?
 Oui, l’application peut être utilisée sur les téléphones et tablettes de votre équipe.|Sim, a aplicação pode ser usada nos telemóveis e tablets da sua equipa.|Sí, la aplicación se puede usar en los móviles y tabletas de su equipo.
 Puis-je arrêter mon abonnement ?|Posso cancelar a minha assinatura?|¿Puedo cancelar mi suscripción?
@@ -253,7 +253,7 @@ Prêt à commander|Pronto para encomendar|¿Listo para pedir
 autrement ?|de outra forma?|de otra manera?
 Créez votre compte en quelques minutes et passez votre première commande aujourd’hui.|Crie a sua conta em poucos minutos e faça hoje a sua primeira encomenda.|Cree su cuenta en pocos minutos y haga hoy su primer pedido.
 Nous contacter|Contacte-nos|Contáctenos
-Soorder pour les fournisseurs — Développez votre réseau clients|Soorder para fornecedores — Desenvolva a sua rede de clientes|Soorder para proveedores — Haga crecer su red de clientes
+SoOrder pour les fournisseurs — Développez votre réseau clients|SoOrder para fornecedores — Desenvolva a sua rede de clientes|SoOrder para proveedores — Haga crecer su red de clientes
 Recevez les commandes des restaurateurs en temps réel, gérez clients, livreurs et ventes, et gagnez en visibilité avec le Top Rank. CHF 59/mois.|Receba as encomendas dos restaurantes em tempo real, gira clientes, estafetas e vendas, e ganhe visibilidade com o Top Rank. CHF 59/mês.|Reciba los pedidos de los restaurantes en tiempo real, gestione clientes, repartidores y ventas, y gane visibilidad con el Top Rank. CHF 59/mes.
 Pour les fournisseurs|Para os fornecedores|Para los proveedores
 Développez votre|Desenvolva a sua|Haga crecer su
@@ -265,7 +265,7 @@ Nouvelle commande reçue|Nova encomenda recebida|Nuevo pedido recibido
 Un restaurateur vient de commander|Um restaurante acabou de encomendar|Un restaurante acaba de hacer un pedido
 Moins d’administratif.|Menos burocracia.|Menos papeleo.
 Plus de ventes.|Mais vendas.|Más ventas.
-Les commandes par téléphone, SMS et e-mail se perdent et coûtent du temps à vos équipes. Avec Soorder, tout arrive au même endroit.|As encomendas por telefone, SMS e e-mail perdem-se e custam tempo às suas equipas. Com a Soorder, tudo chega ao mesmo sítio.|Los pedidos por teléfono, SMS y e-mail se pierden y le cuestan tiempo a sus equipos. Con Soorder, todo llega al mismo sitio.
+Les commandes par téléphone, SMS et e-mail se perdent et coûtent du temps à vos équipes. Avec SoOrder, tout arrive au même endroit.|As encomendas por telefone, SMS e e-mail perdem-se e custam tempo às suas equipas. Com a SoOrder, tudo chega ao mesmo sítio.|Los pedidos por teléfono, SMS y e-mail se pierden y le cuestan tiempo a sus equipos. Con SoOrder, todo llega al mismo sitio.
 Des commandes dispersées entre appels, SMS et e-mails|Encomendas espalhadas entre chamadas, SMS e e-mails|Pedidos dispersos entre llamadas, SMS y e-mails
 Des erreurs de saisie et des oublis|Erros de introdução e esquecimentos|Errores al copiar y olvidos
 Des tournées difficiles à organiser|Rotas de entrega difíceis de organizar|Rutas de reparto difíciles de organizar
@@ -286,11 +286,11 @@ Clients et livreurs|Clientes e estafetas|Clientes y repartidores
 Gérez vos clients restaurateurs et organisez vos livraisons depuis un seul endroit.|Gira os seus clientes da restauração e organize as entregas num só sítio.|Gestione sus clientes de hostelería y organice sus entregas desde un solo lugar.
 Suivi des ventes|Acompanhamento das vendas|Seguimiento de las ventas
 Visualisez votre activité et vos meilleures ventes en un coup d’œil.|Veja a sua atividade e as suas melhores vendas num relance.|Vea su actividad y sus mejores ventas de un vistazo.
-Top Rank Soorder|Top Rank Soorder|Top Rank Soorder
+Top Rank SoOrder|Top Rank SoOrder|Top Rank SoOrder
 Boostez votre visibilité et apparaissez en avant auprès des restaurateurs.|Aumente a sua visibilidade e apareça em destaque junto dos restaurantes.|Aumente su visibilidad y aparezca destacado ante los restaurantes.
 Nouveaux clients|Novos clientes|Nuevos clientes
 Les restaurateurs de la plateforme peuvent vous découvrir et vous commander.|Os restaurantes da plataforma podem descobri-lo e encomendar-lhe.|Los restaurantes de la plataforma pueden descubrirle y hacerle pedidos.
-Vendez sur Soorder|Venda na Soorder|Venda en Soorder
+Vendez sur SoOrder|Venda na SoOrder|Venda en SoOrder
 Votre espace fournisseur est prêt rapidement, et vos clients actuels peuvent commander dès le premier jour.|O seu espaço de fornecedor fica pronto depressa, e os seus clientes atuais podem encomendar desde o primeiro dia.|Su espacio de proveedor está listo enseguida, y sus clientes actuales pueden pedir desde el primer día.
 Renseignez votre entreprise et vos coordonnées.|Indique a sua empresa e os seus contactos.|Indique su empresa y sus datos de contacto.
 Publiez votre catalogue|Publique o seu catálogo|Publique su catálogo
@@ -298,20 +298,20 @@ Ajoutez vos produits, vos prix et vos disponibilités.|Adicione os seus produtos
 Recevez et livrez|Receba e entregue|Reciba y entregue
 Les commandes arrivent en temps réel : préparez, livrez, c’est suivi.|As encomendas chegam em tempo real: prepare, entregue, tudo fica registado.|Los pedidos llegan en tiempo real: prepare, entregue, todo queda registrado.
 Un abonnement simple.|Uma assinatura simples.|Una suscripción sencilla.
-Un prix fixe chaque mois pour accéder à la plateforme, à vos outils de gestion et aux restaurateurs Soorder. Sans engagement.|Um preço fixo todos os meses para aceder à plataforma, às suas ferramentas de gestão e aos restaurantes Soorder. Sem compromisso.|Un precio fijo cada mes para acceder a la plataforma, a sus herramientas de gestión y a los restaurantes de Soorder. Sin permanencia.
+Un prix fixe chaque mois pour accéder à la plateforme, à vos outils de gestion et aux restaurateurs SoOrder. Sans engagement.|Um preço fixo todos os meses para aceder à plataforma, às suas ferramentas de gestão e aos restaurantes SoOrder. Sem compromisso.|Un precio fijo cada mes para acceder a la plataforma, a sus herramientas de gestión y a los restaurantes de SoOrder. Sin permanencia.
 fournisseurs.|fornecedores.|proveedores.
-Tout ce qu’il faut savoir avant de rejoindre Soorder.|Tudo o que precisa de saber antes de se juntar à Soorder.|Todo lo que hay que saber antes de unirse a Soorder.
-Quels types de fournisseurs peuvent rejoindre Soorder ?|Que tipos de fornecedores podem juntar-se à Soorder?|¿Qué tipos de proveedores pueden unirse a Soorder?
+Tout ce qu’il faut savoir avant de rejoindre SoOrder.|Tudo o que precisa de saber antes de se juntar à SoOrder.|Todo lo que hay que saber antes de unirse a SoOrder.
+Quels types de fournisseurs peuvent rejoindre SoOrder ?|Que tipos de fornecedores podem juntar-se à SoOrder?|¿Qué tipos de proveedores pueden unirse a SoOrder?
 Tous les fournisseurs du secteur food & drink : grossistes, primeurs, boucheries, boulangeries, distributeurs de boissons, emballages…|Todos os fornecedores do setor food & drink: grossistas, frutarias, talhos, padarias, distribuidores de bebidas, embalagens…|Todos los proveedores del sector food & drink: mayoristas, fruterías, carnicerías, panaderías, distribuidores de bebidas, envases…
-Mes clients actuels peuvent-ils commander via Soorder ?|Os meus clientes atuais podem encomendar pela Soorder?|¿Mis clientes actuales pueden pedir por Soorder?
+Mes clients actuels peuvent-ils commander via SoOrder ?|Os meus clientes atuais podem encomendar pela SoOrder?|¿Mis clientes actuales pueden pedir por SoOrder?
 Oui. Invitez-les à créer leur compte restaurateur : ils retrouveront votre catalogue et pourront commander directement.|Sim. Convide-os a criar a sua conta de restaurante: encontram o seu catálogo e podem encomendar diretamente.|Sí. Invítelos a crear su cuenta de restaurante: encontrarán su catálogo y podrán pedir directamente.
-Qu’est-ce que le Top Rank Soorder ?|O que é o Top Rank Soorder?|¿Qué es el Top Rank Soorder?
+Qu’est-ce que le Top Rank SoOrder ?|O que é o Top Rank SoOrder?|¿Qué es el Top Rank SoOrder?
 Une option de visibilité qui met votre entreprise en avant auprès des restaurateurs sur la plateforme.|Uma opção de visibilidade que coloca a sua empresa em destaque junto dos restaurantes da plataforma.|Una opción de visibilidad que destaca su empresa ante los restaurantes de la plataforma.
 Qui s’occupe de la livraison ?|Quem trata da entrega?|¿Quién se ocupa de la entrega?
-Vous livrez vos clients comme aujourd’hui. Soorder vous aide à organiser vos commandes et vos livreurs.|Entrega aos seus clientes como hoje. A Soorder ajuda-o a organizar as encomendas e os estafetas.|Usted entrega a sus clientes como hoy. Soorder le ayuda a organizar los pedidos y los repartidores.
+Vous livrez vos clients comme aujourd’hui. SoOrder vous aide à organiser vos commandes et vos livreurs.|Entrega aos seus clientes como hoje. A SoOrder ajuda-o a organizar as encomendas e os estafetas.|Usted entrega a sus clientes como hoy. SoOrder le ayuda a organizar los pedidos y los repartidores.
 Prêt à développer|Pronto para aumentar|¿Listo para aumentar
 vos ventes ?|as suas vendas?|sus ventas?
-Rejoignez Soorder et recevez vos premières commandes de restaurateurs.|Junte-se à Soorder e receba as suas primeiras encomendas de restaurantes.|Únase a Soorder y reciba sus primeros pedidos de restaurantes.
+Rejoignez SoOrder et recevez vos premières commandes de restaurateurs.|Junte-se à SoOrder e receba as suas primeiras encomendas de restaurantes.|Únase a SoOrder y reciba sus primeros pedidos de restaurantes.
 SoOrder en trois étapes, pour les restaurants et pour les fournisseurs : le catalogue, la commande, la livraison et la facture.|A SoOrder em três passos, para restaurantes e fornecedores: o catálogo, a encomenda, a entrega e a fatura.|SoOrder en tres pasos, para restaurantes y proveedores: el catálogo, el pedido, la entrega y la factura.
 Trois étapes, que vous soyez restaurant ou fournisseur. Les captures montrent des données d’exemple.|Três passos, seja restaurante ou fornecedor. As capturas mostram dados de exemplo.|Tres pasos, tanto si es restaurante como proveedor. Las capturas muestran datos de ejemplo.
 Pour les restaurants|Para os restaurantes|Para los restaurantes
@@ -392,19 +392,20 @@ Sans engagement. Ou CHF 290 / an, 2 mois offerts|Sem compromisso. Ou CHF 290 / a
 Sans engagement. Ou CHF 590 / an, 2 mois offerts|Sem compromisso. Ou CHF 590 / ano, 2 meses grátis|Sin permanencia. O CHF 590 / año, 2 meses gratis
 Avant et après|Antes e depois|Antes y después
 vous@exemple.ch|voce@exemplo.ch|usted@ejemplo.ch
-Soorder pour les IA|Soorder para as IA|Soorder para las IA
+SoOrder pour les IA|SoOrder para as IA|SoOrder para las IA
 Lettre mensuelle|Carta mensal|Carta mensual
 # Décembre 2026 : applications bientôt disponibles, tarifs complets
 Application iPhone et Android, bientôt disponible|Aplicação iPhone e Android, disponível em breve|Aplicación iPhone y Android, disponible pronto
 Bientôt sur iPhone et Android|Em breve para iPhone e Android|Próximamente en iPhone y Android
-L’application Soorder arrive sur l’App Store et Google Play. Créez votre compte dès maintenant pour être prêt le jour de sa sortie.|A aplicação Soorder está a chegar à App Store e ao Google Play. Crie já a sua conta para estar pronto no dia do lançamento.|La aplicación Soorder llega al App Store y a Google Play. Cree su cuenta ahora para estar listo el día del lanzamiento.
+L’application SoOrder arrive sur l’App Store et Google Play. Créez votre compte dès maintenant pour être prêt le jour de sa sortie.|A aplicação SoOrder está a chegar à App Store e ao Google Play. Crie já a sua conta para estar pronto no dia do lançamento.|La aplicación SoOrder llega al App Store y a Google Play. Cree su cuenta ahora para estar listo el día del lanzamiento.
 Bientôt dans|Em breve na|Próximamente en
 Bientôt sur|Em breve no|Próximamente en
 L’abonnement est de CHF 29 par mois pour les restaurateurs et de CHF 59 par mois pour les fournisseurs. Ce prix fournisseur est un prix de lancement garanti 24 mois ; il passe ensuite à CHF 99. L’application livreur coûte CHF 15 par mois et par livreur. À l’année, deux mois sont offerts.|A assinatura custa CHF 29 por mês para os restaurantes e CHF 59 por mês para os fornecedores. O preço para fornecedores é um preço de lançamento garantido durante 24 meses; depois passa a CHF 99. A app do estafeta custa CHF 15 por mês por estafeta. No pagamento anual, dois meses são grátis.|La suscripción cuesta CHF 29 al mes para los restaurantes y CHF 59 al mes para los proveedores. El precio para proveedores es un precio de lanzamiento garantizado durante 24 meses; después pasa a CHF 99. La app de reparto cuesta CHF 15 al mes por repartidor. Con el pago anual, dos meses son gratis.
-L’application Soorder arrive bientôt sur iPhone (App Store) et sur Android (Google Play). L’espace professionnel s’utilise déjà depuis un navigateur, sur ordinateur ou tablette.|A aplicação Soorder chega em breve ao iPhone (App Store) e ao Android (Google Play). O espaço profissional já se utiliza num navegador, no computador ou no tablet.|La aplicación Soorder llegará pronto a iPhone (App Store) y Android (Google Play). El espacio profesional ya se utiliza desde un navegador, en ordenador o tableta.
+L’application SoOrder arrive bientôt sur iPhone (App Store) et sur Android (Google Play). L’espace professionnel s’utilise déjà depuis un navigateur, sur ordinateur ou tablette.|A aplicação SoOrder chega em breve ao iPhone (App Store) e ao Android (Google Play). O espaço profissional já se utiliza num navegador, no computador ou no tablet.|La aplicación SoOrder llegará pronto a iPhone (App Store) y Android (Google Play). El espacio profesional ya se utiliza desde un navegador, en ordenador o tableta.
 Tout l’essentiel est inclus.|Tudo o essencial incluído.|Todo lo esencial incluido.
-Prix de lancement garanti 24 mois, puis CHF 99 / mois. Application livreur : CHF 15 / mois par livreur. Options Pro+ (CHF 39) et CRM (CHF 49).|Preço de lançamento garantido durante 24 meses, depois CHF 99 / mês. App do estafeta: CHF 15 / mês por estafeta. Opções Pro+ (CHF 39) e CRM (CHF 49).|Precio de lanzamiento garantizado 24 meses, después CHF 99 / mes. App de reparto: CHF 15 / mes por repartidor. Opciones Pro+ (CHF 39) y CRM (CHF 49).
+Prix de lancement garanti 24 mois, puis CHF 99 / mois. Application livreur : CHF 15 / mois par livreur. Options Pro+ (CHF 39) et CRM (CHF 49). Top Rank et outils marketing : à la carte, payés en crédits.|Preço de lançamento garantido durante 24 meses, depois CHF 99 / mês. App do estafeta: CHF 15 / mês por estafeta. Opções Pro+ (CHF 39) e CRM (CHF 49). Top Rank e ferramentas de marketing: conforme o uso, pagos com créditos.|Precio de lanzamiento garantizado 24 meses, después CHF 99 / mes. App de reparto: CHF 15 / mes por repartidor. Opciones Pro+ (CHF 39) y CRM (CHF 49). Top Rank y herramientas de marketing: según el uso, se pagan con créditos.
 Option Pro+ pour mieux maîtriser vos achats : CHF 19 / mois.|Opção Pro+ para controlar melhor as suas compras: CHF 19 / mês.|Opción Pro+ para controlar mejor sus compras: CHF 19 / mes.
+Deux options à CHF 9 / mois chacune, incluses dans Pro+ : tablette de cuisine, lecture illimitée des factures par l’IA.|Duas opções a CHF 9 / mês cada, incluídas no Pro+: tablet de cozinha, leitura ilimitada de faturas por IA.|Dos opciones a CHF 9 / mes cada una, incluidas en Pro+: tableta de cocina, lectura ilimitada de facturas con IA.
 # Essai gratuit de 14 jours, bouton Connexion (décembre 2026)
 Connexion|Entrar|Iniciar sesión
 Essai gratuit|Teste grátis|Prueba gratis

@@ -130,15 +130,15 @@ GEN_FAQ = [('Combien coûte SoOrder pour un restaurant ?', 'Les tarifs sont indi
 urls = []
 FR_T = {
   'home': 'Accueil', 'dir': 'Annuaire', 'gen_advice': GEN_ADVICE, 'gen_faq': GEN_FAQ,
-  'city_title': lambda c: f'Fournisseurs pour restaurants {c} | Soorder', 'city_h1': lambda c: f'Fournisseurs pour restaurants {c}',
+  'city_title': lambda c: f'Fournisseurs pour restaurants {c} | SoOrder', 'city_h1': lambda c: f'Fournisseurs pour restaurants {c}',
   'city_desc': lambda c: f'Grossistes et producteurs qui livrent les restaurants {c} : fruits et légumes, viande, poisson, boulangerie, boissons. Comparez et commandez chez tous en une seule application.',
   'by_cat_in': lambda c: 'Par catégorie ' + c, 'by_cat': 'Par catégorie', 'other_cities': 'Autres villes', 'by_city': 'Par ville', 'other_cats': 'Autres catégories',
   'other_cats_in': lambda c: f'Autres catégories {c}',
-  'cat_title': lambda k: f'Fournisseurs {k} pour restaurants | Soorder', 'cat_h1': lambda k: f'Fournisseurs {k} pour restaurants',
+  'cat_title': lambda k: f'Fournisseurs {k} pour restaurants | SoOrder', 'cat_h1': lambda k: f'Fournisseurs {k} pour restaurants',
   'cat_desc': lambda k: f'Les fournisseurs {k} qui livrent les restaurants en Suisse romande. Catalogue, prix, minimum de commande et livraison, réunis au même endroit.',
   'cat_intro': lambda k: f'Pour un restaurant, bien choisir ses fournisseurs {k} joue sur la qualité de la carte comme sur la marge. Voici ceux qui livrent avec SoOrder, et les points à vérifier avant de passer commande.',
   'cat_in_city': lambda name, c: f'{name} {c}',
-  'pair_title': lambda name, c: f'{name} pour restaurants {c} | Soorder', 'pair_h1': lambda k, c: f'Fournisseurs {k} {c}',
+  'pair_title': lambda name, c: f'{name} pour restaurants {c} | SoOrder', 'pair_h1': lambda k, c: f'Fournisseurs {k} {c}',
   'pair_desc': lambda k, c: f'Les fournisseurs {k} qui livrent les restaurants {c}, avec leurs conditions de livraison. Commandez en ligne, recevez vos factures au même endroit.',
   'pair_more': lambda name: f'Côté {name.lower()}, voici ce qui compte le plus.',
 }

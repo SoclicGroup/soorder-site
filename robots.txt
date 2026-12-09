@@ -4,7 +4,7 @@
 User-agent: *
 Allow: /
 
-# Assistants IA (autorisés pour que Soorder soit cité dans leurs réponses)
+# Assistants IA (autorisés pour que SoOrder soit cité dans leurs réponses)
 User-agent: GPTBot
 Allow: /
 

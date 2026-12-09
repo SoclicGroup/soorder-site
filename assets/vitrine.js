@@ -16,7 +16,7 @@
     .then(function (r) { return r.ok ? r.json() : (r.status === 404 ? null : undefined); })
     .then(function (s) {
       if (!s || !s.name) { if (s === undefined && stat) return; box.innerHTML = '<p class="dir-empty">' + T('Cette vitrine n’est pas publiée.') + ' <a href="' + P('/annuaire') + '">' + T('Voir l’annuaire') + '</a></p>'; return; }
-      if (!stat) document.title = s.name + ' — Soorder';
+      if (!stat) document.title = s.name + ' — SoOrder';
       var md = document.querySelector('meta[name="description"]'); if (md && !stat) md.setAttribute('content', s.name + T(' livre les restaurants') + (s.city ? T(' depuis ') + s.city : '') + T('. Catalogue et commande en ligne sur SoOrder.'));
       var join = 'https://pro.soorder.ch/#/inscription?f=' + encodeURIComponent(s.id);
       var meta = [s.category ? T(s.category) : null, s.city ? T('basé à ') + s.city : null, s.zones && s.zones.length ? T('livre ') + s.zones.join(', ') : null].filter(Boolean).join(', ');

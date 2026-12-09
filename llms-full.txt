@@ -1,6 +1,6 @@
 # SoOrder : texte complet des pages principales
 
-> Soorder est une application B2B suisse qui connecte les restaurateurs à leurs fournisseurs du secteur food & drink. Les restaurateurs commandent auprès de tous leurs fournisseurs depuis une seule application ; les fournisseurs reçoivent et gèrent ces commandes en temps réel.
+> SoOrder est une application B2B suisse qui connecte les restaurateurs à leurs fournisseurs du secteur food & drink. Les restaurateurs commandent auprès de tous leurs fournisseurs depuis une seule application ; les fournisseurs reçoivent et gèrent ces commandes en temps réel.
 
 Source : https://soorder.ch, mis à jour le 2026-12-09.
 
@@ -22,9 +22,9 @@ Commande envoyée Votre fournisseur est notifié
 Avant / après
 ## Votre temps est en cuisine. Pas au téléphone.
 
-Chaque jour, des dizaines de minutes partent dans les appels, les relances et les erreurs de commande. Soorder les récupère pour vous.
+Chaque jour, des dizaines de minutes partent dans les appels, les relances et les erreurs de commande. SoOrder les récupère pour vous.
 
-### Sans Soorder
+### Sans SoOrder
 
 - ✕ Des appels et messages à chaque commande
 
@@ -34,7 +34,7 @@ Chaque jour, des dizaines de minutes partent dans les appels, les relances et le
 
 - ✕ Aucune visibilité sur la livraison
 
-### Avec Soorder
+### Avec SoOrder
 
 - Toutes vos commandes depuis une seule app
 
@@ -107,7 +107,7 @@ CHF 29 / mois 14 jours gratuits, aucun débit avant la fin de l’essai Essayer 
 - Historique complet de vos achats
 
 - Application iPhone et Android, bientôt disponible
-Sans engagement. Ou CHF 290 / an, 2 mois offerts Option Pro+ pour mieux maîtriser vos achats : CHF 19 / mois.
+Sans engagement. Ou CHF 290 / an, 2 mois offerts Option Pro+ pour mieux maîtriser vos achats : CHF 19 / mois. Deux options à CHF 9 / mois chacune, incluses dans Pro+ : tablette de cuisine, lecture illimitée des factures par l’IA.
 
 Questions fréquentes
 ## Questions de restaurateurs.
@@ -115,13 +115,13 @@ Questions fréquentes
 Tout ce qu’il faut savoir avant de commencer.
 
 ### Combien de fournisseurs puis-je ajouter ?
-Autant que vous voulez. L’abonnement couvre tous vos fournisseurs présents sur Soorder.
+Autant que vous voulez. L’abonnement couvre tous vos fournisseurs présents sur SoOrder.
 
-### Mon fournisseur n’est pas encore sur Soorder, que faire ?
+### Mon fournisseur n’est pas encore sur SoOrder, que faire ?
 Invitez-le à s’inscrire comme fournisseur.
 
 ### Qui livre mes commandes ?
-Vos fournisseurs, comme aujourd’hui. Soorder transmet la commande et vous permet d’en suivre l’avancement.
+Vos fournisseurs, comme aujourd’hui. SoOrder transmet la commande et vous permet d’en suivre l’avancement.
 
 ### Plusieurs personnes de mon équipe peuvent-elles commander ?
 Oui, l’application peut être utilisée sur les téléphones et tablettes de votre équipe.
@@ -163,9 +163,9 @@ Nouvelle commande reçue Un restaurateur vient de commander
 Avant / après
 ## Moins d’administratif. Plus de ventes.
 
-Les commandes par téléphone, SMS et e-mail se perdent et coûtent du temps à vos équipes. Avec Soorder, tout arrive au même endroit.
+Les commandes par téléphone, SMS et e-mail se perdent et coûtent du temps à vos équipes. Avec SoOrder, tout arrive au même endroit.
 
-### Sans Soorder
+### Sans SoOrder
 
 - ✕ Des commandes dispersées entre appels, SMS et e-mails
 
@@ -175,7 +175,7 @@ Les commandes par téléphone, SMS et e-mail se perdent et coûtent du temps à 
 
 - ✕ Peu de visibilité auprès de nouveaux restaurants
 
-### Avec Soorder
+### Avec SoOrder
 
 - Toutes les commandes dans un seul tableau de bord
 
@@ -206,7 +206,7 @@ Gérez vos clients restaurateurs et organisez vos livraisons depuis un seul endr
 
 Visualisez votre activité et vos meilleures ventes en un coup d’œil.
 
-### Top Rank Soorder
+### Top Rank SoOrder
 
 Boostez votre visibilité et apparaissez en avant auprès des restaurateurs.
 
@@ -215,7 +215,7 @@ Boostez votre visibilité et apparaissez en avant auprès des restaurateurs.
 Les restaurateurs de la plateforme peuvent vous découvrir et vous commander.
 
 Comment ça marche
-## Vendez sur Soorder en 3 étapes.
+## Vendez sur SoOrder en 3 étapes.
 
 Votre espace fournisseur est prêt rapidement, et vos clients actuels peuvent commander dès le premier jour.
 
@@ -235,7 +235,7 @@ Les commandes arrivent en temps réel : préparez, livrez, c’est suivi.
 Tarif
 ## Un abonnement simple. Tout l’essentiel est inclus.
 
-Un prix fixe chaque mois pour accéder à la plateforme, à vos outils de gestion et aux restaurateurs Soorder. Sans engagement.
+Un prix fixe chaque mois pour accéder à la plateforme, à vos outils de gestion et aux restaurateurs SoOrder. Sans engagement.
 Fournisseurs
 ### Développez votre réseau
 CHF 59 / mois 14 jours gratuits, aucun débit avant la fin de l’essai Essayer 14 jours gratuits Inclus
@@ -247,32 +247,32 @@ CHF 59 / mois 14 jours gratuits, aucun débit avant la fin de l’essai Essayer 
 
 - Nouveaux clients restaurateurs
 
-- Visibilité boostée avec le Top Rank Soorder
-Sans engagement. Ou CHF 590 / an, 2 mois offerts Prix de lancement garanti 24 mois, puis CHF 99 / mois. Application livreur : CHF 15 / mois par livreur. Options Pro+ (CHF 39) et CRM (CHF 49).
+- Factures avec QR-facture et bons de livraison
+Sans engagement. Ou CHF 590 / an, 2 mois offerts Prix de lancement garanti 24 mois, puis CHF 99 / mois. Application livreur : CHF 15 / mois par livreur. Options Pro+ (CHF 39) et CRM (CHF 49). Top Rank et outils marketing : à la carte, payés en crédits.
 
 Questions fréquentes
 ## Questions de fournisseurs.
 
-Tout ce qu’il faut savoir avant de rejoindre Soorder.
+Tout ce qu’il faut savoir avant de rejoindre SoOrder.
 
-### Quels types de fournisseurs peuvent rejoindre Soorder ?
+### Quels types de fournisseurs peuvent rejoindre SoOrder ?
 Tous les fournisseurs du secteur food & drink : grossistes, primeurs, boucheries, boulangeries, distributeurs de boissons, emballages…
 
-### Mes clients actuels peuvent-ils commander via Soorder ?
+### Mes clients actuels peuvent-ils commander via SoOrder ?
 Oui. Invitez-les à créer leur compte restaurateur : ils retrouveront votre catalogue et pourront commander directement.
 
-### Qu’est-ce que le Top Rank Soorder ?
+### Qu’est-ce que le Top Rank SoOrder ?
 Une option de visibilité qui met votre entreprise en avant auprès des restaurateurs sur la plateforme.
 
 ### Qui s’occupe de la livraison ?
-Vous livrez vos clients comme aujourd’hui. Soorder vous aide à organiser vos commandes et vos livreurs.
+Vous livrez vos clients comme aujourd’hui. SoOrder vous aide à organiser vos commandes et vos livreurs.
 
 ### Puis-je arrêter mon abonnement ?
 Oui, à tout moment. Résiliez avant la fin du mois en cours et le mois suivant ne vous sera pas facturé.
 
 ## Prêt à développer vos ventes ?
 
-Rejoignez Soorder et recevez vos premières commandes de restaurateurs.
+Rejoignez SoOrder et recevez vos premières commandes de restaurateurs.
 Devenir partenaire Nous contacter
 
 ---

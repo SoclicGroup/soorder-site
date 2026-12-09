@@ -1,4 +1,4 @@
-/* Mini moteur pour les blocs interactifs du site Soorder (démo, simulateur, effet 3D). */
+/* Mini moteur pour les blocs interactifs du site SoOrder (démo, simulateur, effet 3D). */
 (function () {
   var comp = null, vals = {}, queued = false;
   function DCLogic(props) { this.props = props || {}; this.state = {}; }

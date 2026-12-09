@@ -117,9 +117,9 @@ def footer(l, is_home):
     more = ''.join(f'<li><a href="{p}">{t}</a></li>' for p, t in EXTRA.get(l, {}).get(c, []) if os.path.exists(os.path.join(ROOT, p.strip('/') + '.html')))
     cols += '<div>' + ''.join(f'<div class="foot-g"><h2 class="foot-h">{title[i]}</h2><ul>' + ''.join(link(p, t) for p, t in links) + (more if g == 0 else '') + '</ul></div>' for g, (title, links) in enumerate(groups)) + '</div>\n'
   return ('<footer class="foot">\n<div class="wrap">\n<div class="foot-grid">\n<div class="foot-brand">\n'
-          '<img width="1110" height="160" loading="lazy" decoding="async" src="/assets/logo-blanc.svg" alt="Soorder">\n'
+          '<img width="1110" height="160" loading="lazy" decoding="async" src="/assets/logo-blanc.svg" alt="SoOrder">\n'
           f'<p>{TAGLINE[i]}</p>\n</div>\n' + cols + '</div>\n'
-          f'<div class="foot-legal"><span>© {YEAR} Soorder — Soclic Group Sàrl, {CITY[i]}</span><a href="mailto:contact@soorder.ch">contact@soorder.ch</a></div>\n</div>\n</footer>')
+          f'<div class="foot-legal"><span>© {YEAR} SoOrder — Soclic Group Sàrl, {CITY[i]}</span><a href="mailto:contact@soorder.ch">contact@soorder.ch</a></div>\n</div>\n</footer>')
 
 MENU = ('Menu', 'Menü', 'Menu', 'Menu', 'Menu', 'Menú')
 BURGER = re.compile(r'\s*<details class="burger">.*?</details>', re.S)

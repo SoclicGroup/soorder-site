@@ -241,7 +241,7 @@ for f in PAGES:
 # --- 2 bis. Fiche entreprise pour Google et les assistants IA, sur l'accueil de chaque langue ---
 ORGCFG = json.loads(rd(os.path.join(DATA, 'org.json'))) if os.path.exists(os.path.join(DATA, 'org.json')) else {}
 ORG_FULL = {
-  '@type': 'Organization', '@id': SITE + '/#organization', 'name': 'SoOrder', 'alternateName': 'Soorder', 'legalName': 'Soclic Group Sàrl', 'url': SITE + '/',
+  '@type': 'Organization', '@id': SITE + '/#organization', 'name': 'SoOrder', 'alternateName': 'So Order', 'legalName': 'Soclic Group Sàrl', 'url': SITE + '/',
   'logo': {'@type': 'ImageObject', 'url': SITE + '/assets/logo-carre.png', 'width': 512, 'height': 512}, 'image': SITE + '/assets/og-soorder.jpg',
   'description': 'Application suisse de commande B2B : les restaurants commandent chez tous leurs fournisseurs dans une seule application, les fournisseurs reçoivent, préparent, livrent et facturent ces commandes.',
   'taxID': 'CHE-430.016.769', 'identifier': {'@type': 'PropertyValue', 'propertyID': 'CH-UID', 'value': 'CHE-430.016.769'},
@@ -314,7 +314,7 @@ print('plan du site :', len(urls), 'pages (', len([u for u in urls if u not in o
 def meta(f):
   s = rd(f)
   t = re.search(r'<title>(.*?)</title>', s, re.S); d = re.search(r'<meta name="description" content="([^"]*)"', s)
-  return html.unescape(t.group(1)).replace(' | Soorder', '').strip() if t else '', html.unescape(d.group(1)).strip() if d else ''
+  return html.unescape(t.group(1)).replace(' | SoOrder', '').strip() if t else '', html.unescape(d.group(1)).strip() if d else ''
 def fr(path): return os.path.join(ROOT, path.strip('/') + '.html') if path != '/' else os.path.join(ROOT, 'index.html')
 def line(path):
   f = fr(path)

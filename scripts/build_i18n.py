@@ -94,7 +94,7 @@ def translate(h, d, l):
     if k and k not in d and html.unescape(k) in d:
       lead = seg[:len(seg) - len(seg.lstrip())]; trail = seg[len(seg.rstrip()):]
       return lead + html.escape(d[html.unescape(k)], quote=False) + trail
-    if k and k not in d and ' | ' in k:  # titres « Page | Soorder » : chaque partie traduite séparément
+    if k and k not in d and ' | ' in k:  # titres « Page | SoOrder » : chaque partie traduite séparément
       parts = k.split(' | ')
       if any(x in d for x in parts):
         lead = seg[:len(seg) - len(seg.lstrip())]; trail = seg[len(seg.rstrip()):]

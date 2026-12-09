@@ -266,7 +266,7 @@ calc = f"""<div class="pg-head">
 </div>
 </div>
 {CTA}"""
-page('/calculateur', 'Calculateur de temps gagné pour fournisseurs | Soorder', 'Estimez les heures et l’argent que votre entreprise de distribution gagne chaque mois avec la commande en ligne de SoOrder, à partir de vos propres chiffres.', calc, '\n<script src="/assets/calculateur.js" defer></script>')
+page('/calculateur', 'Calculateur de temps gagné pour fournisseurs | SoOrder', 'Estimez les heures et l’argent que votre entreprise de distribution gagne chaque mois avec la commande en ligne de SoOrder, à partir de vos propres chiffres.', calc, '\n<script src="/assets/calculateur.js" defer></script>')
 
 ROWS = [
   ('Prise de commande', 'Messages, appels et photos de listes à relire et recopier, souvent le soir.', 'Le client commande lui-même dans votre catalogue, à ses prix. La commande arrive prête à préparer.'),
@@ -297,7 +297,7 @@ cmp = """<div class="pg-head">
 </div>
 <p style="margin:26px 0 0;font-size:16px"><a href="/calculateur" style="text-decoration:underline">Calculez le temps que vous gagneriez</a></p>
 """ + CTA
-page('/comparatif', 'SoOrder ou WhatsApp et papier : ce qui change | Soorder', 'Comparatif honnête entre la prise de commande par WhatsApp, téléphone et papier et la commande en ligne avec SoOrder, pour les fournisseurs et les restaurants.', cmp)
+page('/comparatif', 'SoOrder ou WhatsApp et papier : ce qui change | SoOrder', 'Comparatif honnête entre la prise de commande par WhatsApp, téléphone et papier et la commande en ligne avec SoOrder, pour les fournisseurs et les restaurants.', cmp)
 
 # --- Types de restaurant, glossaire, sécurité (contenu dans pages_content.py, quatre langues) ---
 import sys
@@ -327,9 +327,9 @@ for slug, cats, c in TYPES:
   others = ''.join(f'<a href="/type-restaurant/{s2}">{tr(lambda l, c2=c2: c2[l][0])}</a>' for s2, _, c2 in TYPES if s2 != slug)
   main = (f'<div class="pg-head"><h1>{name}</h1><p>{intro}</p></div>\n<div class="ty-cols">{col("buy")}{col("watch")}{col("help", " class=\"ty-us\"")}</div>\n'
           f'<h2 class="ty-sub">{u("see")}</h2><div class="ty-links">{links}</div>\n<h2 class="ty-sub">{u("others")}</h2><div class="ty-links">{others}<a href="/types-de-restaurant">{u("types_h1")}</a></div>\n' + CTA2())
-  page(f'/type-restaurant/{slug}', name + ' : ' + tr(lambda l: {'fr': 'fournisseurs et commandes', 'de': 'Lieferanten und Bestellungen', 'it': 'fornitori e ordini', 'en': 'suppliers and ordering'}[l]) + ' | Soorder', intro, main)
+  page(f'/type-restaurant/{slug}', name + ' : ' + tr(lambda l: {'fr': 'fournisseurs et commandes', 'de': 'Lieferanten und Bestellungen', 'it': 'fornitori e ordini', 'en': 'suppliers and ordering'}[l]) + ' | SoOrder', intro, main)
   gen.append(name + ' : fournisseurs et commandes|' + c['de'][0] + ': Lieferanten und Bestellungen|' + c['it'][0] + ': fornitori e ordini|' + c['en'][0] + ': suppliers and ordering')
-page('/types-de-restaurant', u('types_title') + ' | Soorder', u('types_desc'),
+page('/types-de-restaurant', u('types_title') + ' | SoOrder', u('types_desc'),
      f'<div class="pg-head"><h1>{u("types_h1")}</h1><p>{u("types_intro")}</p></div>\n<div class="ty-grid">' + ''.join(cards) + '</div>\n' + CTA2())
 
 # Glossaire : index (avec ancres, gardées pour les anciens liens) et une page par terme (/glossaire/terme)
@@ -341,7 +341,7 @@ GDICT = dict(GLOSS)
 gu = lambda k: tr(lambda l: GL_UI[l][k])
 toc = ''.join(f'<a href="#{gid}">{tr(lambda l, g=g: g[l][0])}</a>' for gid, g in GLOSS)
 items = ''.join(f'<div class="gl-item" id="{gid}"><dt><a href="/glossaire/{gid}">{tr(lambda l, g=g: g[l][0])}</a></dt><dd><p>{tr(lambda l, g=g: g[l][1])}</p><p><b>{u("in_soorder")}</b> {tr(lambda l, g=g: g[l][2])}</p></dd></div>' for gid, g in GLOSS)
-page('/glossaire', u('gl_title') + ' | Soorder', u('gl_desc'),
+page('/glossaire', u('gl_title') + ' | SoOrder', u('gl_desc'),
      f'<div class="pg-head"><h1>{u("gl_h1")}</h1><p>{u("gl_intro")}</p></div>\n<nav class="gl-toc" aria-label="{u("gl_h1")}">{toc}</nav>\n<dl class="gl-list">{items}</dl>\n' + CTA2())
 os.makedirs(os.path.join(ROOT, 'glossaire'), exist_ok=True)
 for gid, g in GLOSS:
@@ -349,7 +349,7 @@ for gid, g in GLOSS:
   rel, see = GL_REL[gid]
   rl = ''.join(f'<a href="/glossaire/{r}">{tr(lambda l, r=r: GDICT[r][l][0])}</a>' for r in rel)
   sl = tr(lambda l, see=see: GL_PAGES[see][{'fr': 0, 'de': 1, 'it': 2, 'en': 3}[l]])
-  page(f'/glossaire/{gid}', term + ' : ' + GL_UI['fr']['def'] + ' | Soorder', dfn,
+  page(f'/glossaire/{gid}', term + ' : ' + GL_UI['fr']['def'] + ' | SoOrder', dfn,
        f'<article class="gl-term"><div class="pg-head"><h1>{term}</h1><p class="gl-def">{dfn}</p></div>\n'
        f'<h2 class="ty-sub" style="margin-top:10px">{u("in_soorder").rstrip(" :").rstrip(":")}</h2><p style="max-width:760px;font-size:17px;line-height:1.7;margin:8px 0 0">{ins[:1].upper() + ins[1:]}</p></article>\n'
        f'<h2 class="ty-sub">{gu("rel")}</h2><div class="ty-links">{rl}<a href="/glossaire">{gu("all")}</a></div>\n'
@@ -360,7 +360,7 @@ gen.append('Dans SoOrder|In SoOrder|In SoOrder|In SoOrder')
 
 secs = ''.join(f'<div><h2>{tr(lambda l, i=i: SECURITY[l]["sections"][i][0])}</h2>' + ''.join(f'<p>{tr(lambda l, i=i, j=j: SECURITY[l]["sections"][i][1][j])}</p>' for j in range(len(SECURITY["fr"]["sections"][i][1]))) + '</div>' for i in range(len(SECURITY['fr']['sections'])))
 rows = ''.join('<tr>' + ''.join(f'<td>{tr(lambda l, i=i, j=j: SECURITY[l]["rows"][i][j])}</td>' for j in range(3)) + '</tr>' for i in range(len(SECURITY['fr']['rows'])))
-page('/securite', u('sec_title') + ' | Soorder', u('sec_desc'),
+page('/securite', u('sec_title') + ' | SoOrder', u('sec_desc'),
      f'<div class="pg-head"><h1>{u("sec_h1")}</h1><p>{u("sec_intro")}</p></div>\n<div class="sec-list">{secs}</div>\n'
      f'<h2 class="ty-sub">{u("who")}</h2><table class="who"><thead><tr><th>{u("col_who")}</th><th>{u("col_sees")}</th><th>{u("col_not")}</th></tr></thead><tbody>{rows}</tbody></table>\n'
      f'<p style="margin:26px 0 0;font-size:16px"><a href="/confidentialite" style="text-decoration:underline">{u("policy")}</a></p>\n' + CTA2())
@@ -388,19 +388,19 @@ form = (f'<form class="sup-form" action="https://formspree.io/f/mdavkvna" method
   + '</form>')
 why = ''.join(f'<li>{tr(lambda l, i=i: UI2[l]["why"][i])}</li>' for i in range(len(UI2['fr']['why'])))
 steps = ''.join(f'<li>{tr(lambda l, i=i: UI2[l]["steps"][i])}</li>' for i in range(len(UI2['fr']['steps'])))
-page('/devenir-fournisseur', u2('sup_title') + ' | Soorder', u2('sup_desc'),
+page('/devenir-fournisseur', u2('sup_title') + ' | SoOrder', u2('sup_desc'),
      f'<div class="pg-head"><h1>{u2("sup_h1")}</h1><p>{u2("sup_intro")}</p></div>\n<div class="sup-grid"><div class="sup-side"><h2>{u2("sup_why")}</h2><ul>{why}</ul><h2>{u2("sup_steps")}</h2><ol>{steps}</ol><p style="margin:22px 0 0"><a class="btn-line" href="/modeles/brochure-soorder-fr.pdf" download>{tr(lambda l: BROCH[l]["dl"])}</a></p></div>{form}</div>',
      '\n<script src="/assets/form-steps.js" defer></script>\n<script src="/assets/form.js" defer></script>')
 
 # --- Questions des fournisseurs ---
 qa = ''.join(f'<details><summary>{tr(lambda l, i=i: SUP_FAQ[l][i][0])}</summary><p>{tr(lambda l, i=i: SUP_FAQ[l][i][1])}</p></details>' for i in range(len(SUP_FAQ['fr'])))
-page('/questions-fournisseurs', u2('faq_title') + ' | Soorder', u2('faq_desc'),
+page('/questions-fournisseurs', u2('faq_title') + ' | SoOrder', u2('faq_desc'),
      f'<div class="pg-head"><h1>{u2("faq_h1")}</h1><p>{u2("faq_intro")}</p></div>\n<div class="qa">{qa}</div>\n'
      f'<div class="pg-cta"><a href="/devenir-fournisseur" class="btn-black">{u2("faq_cta")}</a><a href="/fournisseurs" class="btn-line">{tr(lambda l: {"fr": "Page Fournisseurs", "de": "Seite Lieferanten", "it": "Pagina Fornitori", "en": "Suppliers page"}[l])}</a></div>')
 
 # --- Modèles gratuits ---
 cards = ''.join(f'<div class="tpl-card"><h2>{tr(lambda l, c=c: c[l][0])}</h2><p>{tr(lambda l, c=c: c[l][1])}</p><p><b>{u2("tpl_soorder")}</b> {tr(lambda l, c=c: c[l][2])}</p><a class="btn-black" href="/modeles/{tid}-fr.{TPL_EXT.get(tid, 'pdf')}" download>{u2("tpl_dl") if TPL_EXT.get(tid, 'pdf') == 'pdf' else tr(lambda l: TPL_UI[l]['xlsx'])}</a></div>' for tid, c in TEMPLATES)
-page('/modeles-gratuits', u2('tpl_title') + ' | Soorder', u2('tpl_desc'),
+page('/modeles-gratuits', u2('tpl_title') + ' | SoOrder', u2('tpl_desc'),
      f'<div class="pg-head"><h1>{u2("tpl_h1")}</h1><p>{u2("tpl_intro")}</p></div>\n<div class="tpl">{cards}</div>\n' + CTA2())
 
 # --- Comment ça marche ---
@@ -409,7 +409,7 @@ def steps3(key):
   return '<ol class="hiw-steps">' + ''.join(f'<li><h3>{tr(lambda l, i=i: UI3[l][key][i][0])}</h3><p>{tr(lambda l, i=i: UI3[l][key][i][1])}</p></li>' for i in range(3)) + '</ol>'
 fig = lambda src, alt: f'<figure><img src="/assets/ecrans/{src}.webp" alt="{u3(alt)}" loading="lazy" width="780" height="1560"><figcaption>{u3("example")}</figcaption></figure>'
 figw = lambda src, alt: f'<figure><img src="/assets/ecrans/{src}.webp" alt="{u3(alt)}" loading="lazy" width="2560" height="1600"><figcaption>{u3("example")}</figcaption></figure>'
-page('/comment-ca-marche', u3('how_title') + ' | Soorder', u3('how_desc'),
+page('/comment-ca-marche', u3('how_title') + ' | SoOrder', u3('how_desc'),
      f'<div class="pg-head"><h1>{u3("how_h1")}</h1><p>{u3("how_intro")}</p></div>\n<div class="hiw">'
      f'<h2 class="hiw-h">{u3("resto")}</h2><div class="hiw-row">{steps3("r_steps")}<div class="hiw-shots">{fig("app-catalogue", "alt_cat")}{fig("app-panier", "alt_cart")}</div></div>'
      f'<h2 class="hiw-h">{u3("sup")}</h2><div class="hiw-row">{steps3("s_steps")}<div class="hiw-shots wide">{figw("pro-commandes", "alt_orders")}</div></div></div>\n' + CTA2())
@@ -418,14 +418,14 @@ page('/comment-ca-marche', u3('how_title') + ' | Soorder', u3('how_desc'),
 spec_links = lambda cur: ''.join(f'<a href="/{sl}">{tr(lambda l, c=c: c[l][0])}</a>' for sl, _, c in SPECIALTIES if sl != cur) + f'<a href="/annuaire">{u3("all_dir")}</a>'
 for sl, key, c in SPECIALTIES:
   name = tr(lambda l, c=c: c[l][0]); intro = tr(lambda l, c=c: c[l][1])
-  page('/' + sl, name + ' | Soorder', intro,
+  page('/' + sl, name + ' | SoOrder', intro,
        f'<div class="pg-head"><h1>{name}</h1><p>{intro}</p></div>\n<div id="dir" class="dir" aria-live="polite" data-spec="{key}"><p class="dir-empty">Chargement des fournisseurs…</p></div>\n'
        f'<h2 class="ty-sub">{u3("spec_see")}</h2><div class="ty-links">{spec_links(sl)}</div>\n' + CTA2(),
        '\n<script src="/assets/annuaire.js" defer></script>')
 
 # --- Chaînes et cuisines centrales ---
 items = ''.join(f'<div><h2>{tr(lambda l, i=i: UI3[l]["chain_items"][i][0])}</h2><p>{tr(lambda l, i=i: UI3[l]["chain_items"][i][1])}</p></div>' for i in range(len(UI3['fr']['chain_items'])))
-page('/chaines-et-cuisines-centrales', u3('chain_title') + ' | Soorder', u3('chain_desc'),
+page('/chaines-et-cuisines-centrales', u3('chain_title') + ' | SoOrder', u3('chain_desc'),
      f'<div class="pg-head"><h1>{u3("chain_h1")}</h1><p>{u3("chain_intro")}</p></div>\n<div class="chain">{items}</div>\n'
      f'<div class="pg-cta"><a href="mailto:contact@soorder.ch?subject=Groupe%20de%20restaurants" class="btn-black">{u3("chain_cta")}</a></div>')
 
@@ -437,11 +437,11 @@ cards = ''
 for slug, date, c in ARTICLES:
   title = tr(lambda l, c=c: c[l][0]); lead = tr(lambda l, c=c: c[l][1])
   secs = ''.join(f'<h2>{tr(lambda l, c=c, i=i: c[l][2][i][0])}</h2>' + ''.join(f'<p>{tr(lambda l, c=c, i=i, j=j: c[l][2][i][1][j])}</p>' for j in range(len(c['fr'][2][i][1]))) for i in range(len(c['fr'][2])))
-  page(f'/conseils/{slug}', title + ' | Soorder', lead,
+  page(f'/conseils/{slug}', title + ' | SoOrder', lead,
        f'<article class="art"><div class="pg-head"><time datetime="{date}">{fdate(date, "fr")}</time><h1>{title}</h1><p>{lead}</p></div>{secs}'
        f'<p style="margin-top:30px"><a href="/conseils-achats" style="text-decoration:underline">{u3("back")}</a></p></article>\n' + CTA2())
   cards += f'<a class="adv-card" href="/conseils/{slug}"><time datetime="{date}">{fdate(date, "fr")}</time><h2>{title}</h2><p>{lead}</p></a>'
-page('/conseils-achats', u3('adv_title') + ' | Soorder', u3('adv_desc'),
+page('/conseils-achats', u3('adv_title') + ' | SoOrder', u3('adv_desc'),
      f'<div class="pg-head"><h1>{u3("adv_h1")}</h1><p>{u3("adv_intro")}</p></div>\n<div class="adv-list">{cards}</div>\n' + CTA2())
 
 
@@ -468,13 +468,13 @@ for slug, img, c in TRADES:
   pains = ''.join(f'<li>{tr(lambda l, c=c, i=i: c[l][2][i])}</li>' for i in range(3))
   feats = ''.join(f'<div><h2>{tr(lambda l, c=c, i=i: c[l][3][i][0])}</h2><p>{tr(lambda l, c=c, i=i: c[l][3][i][1])}</p></div>' for i in range(len(c['fr'][3])))
   others = ''.join(f'<a href="/metiers/{s2}">{tr(lambda l, c2=c2: c2[l][0])}</a>' for s2, _, c2 in TRADES if s2 != slug)
-  page(f'/metiers/{slug}', title + ' | Soorder', intro,
+  page(f'/metiers/{slug}', title + ' | SoOrder', intro,
        f'<div class="pg-head"><h1>{title}</h1><p>{intro}</p></div>\n'
        f'<div class="hiw-row"><div><h2 class="tr-h">{v("pains")}</h2><ul class="tr-pains">{pains}</ul></div>{shot(img, title)}</div>\n'
        f'<h2 class="tr-h">{v("feats")}</h2><div class="sec-list">{feats}</div>\n'
        f'<h2 class="ty-sub">{v("other_trades")}</h2><div class="ty-links">{others}<a href="/metiers">{v("trades_h1")}</a></div>\n' + SUPCTA())
   tcards += f'<a class="ty-card" href="/metiers/{slug}"><h2>{title}</h2><p>{intro}</p></a>'
-page('/metiers', v('trades_title') + ' | Soorder', v('trades_desc'),
+page('/metiers', v('trades_title') + ' | SoOrder', v('trades_desc'),
      f'<div class="pg-head"><h1>{v("trades_h1")}</h1><p>{v("trades_intro")}</p></div>\n<div class="ty-grid">{tcards}</div>\n' + SUPCTA())
 
 # Démo interactive (données fictives, aucune requête)
@@ -498,11 +498,11 @@ demo = (f'<div class="pg-head"><h1>{v("demo_h1")}</h1><p>{v("demo_intro")}</p></
   f'<button type="button" class="btn-line ds-restart" hidden>{v("demo_restart")}</button></div></section></div>\n'
   f'<h2 class="ty-sub demo-vh">{v("demo_video")}</h2><video class="demo-video" controls muted playsinline preload="none" data-base="/assets/video/demo" width="1280" height="720" poster="/assets/video/demo-poster.webp"></video>\n'
   + SUPCTA())
-page('/demo', v('demo_title') + ' | Soorder', v('demo_desc'), demo, '\n<script src="/assets/demo.js" defer></script>')
+page('/demo', v('demo_title') + ' | SoOrder', v('demo_desc'), demo, '\n<script src="/assets/demo.js" defer></script>')
 
 # CRM pour fournisseurs
 cf = ''.join(f'<div><h2>{tr(lambda l, i=i: U[l]["crm_feats"][i][0])}</h2><p>{tr(lambda l, i=i: U[l]["crm_feats"][i][1])}</p></div>' for i in range(len(U['fr']['crm_feats'])))
-page('/crm-fournisseurs', v('crm_title') + ' | Soorder', v('crm_desc'),
+page('/crm-fournisseurs', v('crm_title') + ' | SoOrder', v('crm_desc'),
      f'<div class="pg-head"><h1>{v("crm_h1")}</h1><p>{v("crm_intro")}</p></div>\n{shot("pro-crm", v("crm_title"))}\n<div class="sec-list" style="margin-top:40px">{cf}</div>\n'
      f'<div class="hiw-row" style="margin-top:40px">{shot("pro-crm-equipe", v("crm_title"))}<p class="tr-note">{v("crm_note")}</p></div>\n' + SUPCTA())
 
@@ -523,14 +523,14 @@ iform = ('<form class="sup-form" action="https://formspree.io/f/mdavkvna" method
   + '</form>')
 iwhy = ''.join(f'<li>{tr(lambda l, i=i: U[l]["inv_why"][i])}</li>' for i in range(3))
 isteps = ''.join(f'<li>{tr(lambda l, i=i: U[l]["inv_steps"][i])}</li>' for i in range(3))
-page('/inviter-mon-fournisseur', v('inv_title') + ' | Soorder', v('inv_desc'),
+page('/inviter-mon-fournisseur', v('inv_title') + ' | SoOrder', v('inv_desc'),
      f'<div class="pg-head"><h1>{v("inv_h1")}</h1><p>{v("inv_intro")}</p></div>\n<div class="sup-grid"><div class="sup-side"><h2>{v("f_why")}</h2><ul>{iwhy}</ul><h2>{v("f_how")}</h2><ol>{isteps}</ol></div>{iform}</div>',
      '\n<script src="/assets/form.js" defer></script>')
 
 # Ambassadeur (fournisseurs)
 lv = ''.join(f'<div class="amb-card"><h2>{tr(lambda l, i=i: U[l]["amb_levels"][i][0])}</h2><p>{tr(lambda l, i=i: U[l]["amb_levels"][i][1])}</p></div>' for i in range(3))
 ast = ''.join(f'<li><p>{tr(lambda l, i=i: U[l]["amb_steps"][i])}</p></li>' for i in range(3))
-page('/ambassadeur', v('amb_title') + ' | Soorder', v('amb_desc'),
+page('/ambassadeur', v('amb_title') + ' | SoOrder', v('amb_desc'),
      f'<div class="pg-head"><h1>{v("amb_h1")}</h1><p>{v("amb_intro")}</p></div>\n<div class="amb-grid">{lv}</div>\n'
      f'<h2 class="ty-sub">{v("amb_steps_h")}</h2><ol class="hiw-steps" style="margin-top:16px">{ast}</ol>\n'
      f'<p style="margin:10px 0 0;font-size:16px"><a href="/parrainage" style="text-decoration:underline">{v("amb_resto")}</a></p>\n'
@@ -542,7 +542,7 @@ for mi in range(len(U['fr']['news'])):
   month = tr(lambda l, mi=mi: U[l]['news'][mi][0])
   items = ''.join(f'<div><h3>{tr(lambda l, mi=mi, i=i: U[l]["news"][mi][1][i][0])}</h3><p>{tr(lambda l, mi=mi, i=i: U[l]["news"][mi][1][i][1])}</p></div>' for i in range(len(U['fr']['news'][mi][1])))
   nw += f'<section class="news-m"><h2>{month}</h2><div class="news-list">{items}</div></section>'
-page('/nouveautes', v('news_title') + ' | Soorder', v('news_desc'),
+page('/nouveautes', v('news_title') + ' | SoOrder', v('news_desc'),
      f'<div class="pg-head"><h1>{v("news_h1")}</h1><p>{v("news_intro")}</p></div>\n{nw}\n' + CTA2())
 
 
@@ -553,13 +553,13 @@ tl = ''.join(f'<div><h2>{tr(lambda l, i=i: U3[l]["tools"][i][0])}</h2><p>{tr(lam
 badge = (f'<div class="tools-badge"><h2 class="ty-sub" style="margin-top:0">{w("tools_badge_h")}</h2><div class="sbd-row" translate="no">'
          f'<span class="sbd sbd-dark"><b>{w("tools_badge")}</b> {w("tools_badge2")}</span><span class="sbd sbd-green"><b>{w("tools_badge")}</b> {w("tools_badge2")}</span>'
          f'<span class="sbd sbd-light"><b>{w("tools_badge")}</b> {w("tools_badge2")}</span></div></div>')
-page('/outils-fournisseurs', w('tools_title') + ' | Soorder', w('tools_desc'),
+page('/outils-fournisseurs', w('tools_title') + ' | SoOrder', w('tools_desc'),
      f'<div class="pg-head"><h1>{w("tools_h1")}</h1><p>{w("tools_intro")}</p></div>\n<div class="sec-list">{tl}</div>\n{badge}\n'
      f'<div class="pg-cta"><a href="https://pro.soorder.ch/#/inviter" class="btn-black">{w("tools_btn")}</a><a href="/ambassadeur" class="btn-line">{v("foot_amb")}</a></div>')
 
 apt = ''.join(f'<span data-t="{k}" hidden>{w("ap_" + k)}</span>' for k in ('count', 'empty', 'other', 'unit', 'skipped'))
 apex = ''.join(f'<span data-ex hidden>{tr(lambda l, i=i: U3[l]["ap_ex"].split(chr(10))[i])}</span>' for i in range(len(U3['fr']['ap_ex'].split(chr(10)))))
-page('/apercu-catalogue', w('ap_title') + ' | Soorder', w('ap_desc'),
+page('/apercu-catalogue', w('ap_title') + ' | SoOrder', w('ap_desc'),
      f'<div class="pg-head"><h1>{w("ap_h1")}</h1><p>{w("ap_intro")}</p></div>\n'
      f'<div class="ap" id="ap">{apt}{apex}'
      f'<div class="ap-in"><label for="ap-text">{w("ap_label")}</label><textarea id="ap-text" spellcheck="false" maxlength="40000"></textarea>'
@@ -570,7 +570,7 @@ page('/apercu-catalogue', w('ap_title') + ' | Soorder', w('ap_desc'),
 
 ff = ''.join(f'<div><h2>{tr(lambda l, i=i: U3[l]["fidu_feats"][i][0])}</h2><p>{tr(lambda l, i=i: U3[l]["fidu_feats"][i][1])}</p></div>' for i in range(len(U3['fr']['fidu_feats'])))
 fs = ''.join(f'<li><p>{tr(lambda l, i=i: U3[l]["fidu_steps"][i])}</p></li>' for i in range(len(U3['fr']['fidu_steps'])))
-page('/fiduciaires', w('fidu_title') + ' | Soorder', w('fidu_desc'),
+page('/fiduciaires', w('fidu_title') + ' | SoOrder', w('fidu_desc'),
      f'<div class="pg-head"><h1>{w("fidu_h1")}</h1><p>{w("fidu_intro")}</p></div>\n<div class="sec-list">{ff}</div>\n'
      f'<h2 class="ty-sub">{w("fidu_steps_h")}</h2><ol class="hiw-steps" style="margin-top:16px">{fs}</ol>\n'
      f'<div class="pg-cta"><p>{w("fidu_cta")}</p><a href="mailto:contact@soorder.ch" class="btn-black">{w("fidu_mail")}</a><a href="/securite" class="btn-line">{u("sec_h1")}</a></div>')
@@ -580,7 +580,7 @@ page('/fiduciaires', w('fidu_title') + ' | Soorder', w('fidu_desc'),
 ms = ''.join(f'<li><p>{tr(lambda l, i=i: U3[l]["move_steps"][i])}</p></li>' for i in range(len(U3['fr']['move_steps'])))
 MOVE = f'<h2 class="ty-sub">{w("move_h")}</h2><ol class="hiw-steps" style="margin-top:16px">{ms}</ol>\n'
 assert cmp.endswith(CTA)
-page('/comparatif', 'SoOrder ou WhatsApp et papier : ce qui change | Soorder', 'Comparatif honnête entre la prise de commande par WhatsApp, téléphone et papier et la commande en ligne avec SoOrder, pour les fournisseurs et les restaurants.', cmp[:-len(CTA)] + MOVE + CTA)
+page('/comparatif', 'SoOrder ou WhatsApp et papier : ce qui change | SoOrder', 'Comparatif honnête entre la prise de commande par WhatsApp, téléphone et papier et la commande en ligne avec SoOrder, pour les fournisseurs et les restaurants.', cmp[:-len(CTA)] + MOVE + CTA)
 
 
 # Avant / après : la même commande par WhatsApp et dans SoOrder (exemple fictif), en tête du comparatif
@@ -593,18 +593,18 @@ BA = (f'<section class="ba" aria-label="{w("ba_h")}"><h2 class="ty-sub" style="m
       f'<p class="ba-day">{w("ba_day")}</p><ul class="ba-lines">{lines}</ul><div class="ba-tot"><span>{w("ba_total")}</span><b>CHF 75.00</b></div></div>'
       f'<ul class="ba-pts">{pts}</ul></div></div></section>\n')
 assert '<table class="vs-table">' in cmp
-page('/comparatif', 'SoOrder ou WhatsApp et papier : ce qui change | Soorder', 'Comparatif honnête entre la prise de commande par WhatsApp, téléphone et papier et la commande en ligne avec SoOrder, pour les fournisseurs et les restaurants.',
+page('/comparatif', 'SoOrder ou WhatsApp et papier : ce qui change | SoOrder', 'Comparatif honnête entre la prise de commande par WhatsApp, téléphone et papier et la commande en ligne avec SoOrder, pour les fournisseurs et les restaurants.',
      cmp[:-len(CTA)].replace('<table class="vs-table">', BA + '<table class="vs-table">', 1) + MOVE + CTA)
 
 # Page hors ligne (montrée par le service worker quand une page n'a jamais été ouverte)
-page('/hors-ligne', w('off_title') + ' | Soorder', w('off_p'),
+page('/hors-ligne', w('off_title') + ' | SoOrder', w('off_p'),
      f'<div class="pg-head"><h1>{w("off_h1")}</h1><p>{w("off_p")}</p></div>\n<div class="pg-cta"><a href="/annuaire" class="btn-black">{w("off_btn")}</a></div>')
 
 
 # Ce que fait l'IA dans SoOrder
 aw = ''.join(f'<div><h2>{tr(lambda l, i=i: U3[l]["ai_with"][i][0])}</h2><p>{tr(lambda l, i=i: U3[l]["ai_with"][i][1])}</p></div>' for i in range(len(U3['fr']['ai_with'])))
 ac = ''.join(f'<div><h2>{tr(lambda l, i=i: U3[l]["ai_calc"][i][0])}</h2><p>{tr(lambda l, i=i: U3[l]["ai_calc"][i][1])}</p></div>' for i in range(len(U3['fr']['ai_calc'])))
-page('/ia', w('ai_title') + ' | Soorder', w('ai_desc'),
+page('/ia', w('ai_title') + ' | SoOrder', w('ai_desc'),
      f'<div class="pg-head"><h1>{w("ai_h1")}</h1><p>{w("ai_intro")}</p></div>\n<h2 class="ty-sub" style="margin-top:0">{w("ai_with_h")}</h2><div class="sec-list" style="margin-top:16px">{aw}</div>\n'
      f'<h2 class="ty-sub">{w("ai_calc_h")}</h2><div class="sec-list" style="margin-top:16px">{ac}</div>\n'
      f'<h2 class="ty-sub">{w("ai_data_h")}</h2><p style="max-width:760px;font-size:16px;line-height:1.7">{w("ai_data")}</p>\n' + SUPCTA())
@@ -649,12 +649,12 @@ for slug, c in ANSWERS:
   secs = ''.join(f'<h2>{tr(lambda l, c=c, i=i: c[l][2][i][0])}</h2><p>{tr(lambda l, c=c, i=i: c[l][2][i][1])}</p>' for i in range(len(c['fr'][2])))
   more = ''.join(f'<a href="{c["fr"][3][i][1]}">{tr(lambda l, c=c, i=i: c[l][3][i][0])}</a>' for i in range(len(c['fr'][3])))
   others = ''.join(f'<a href="/reponses/{s2}">{tr(lambda l, c2=c2: c2[l][0])}</a>' for s2, c2 in ANSWERS if s2 != slug)
-  page(f'/reponses/{slug}', q + ' | Soorder', short,
+  page(f'/reponses/{slug}', q + ' | SoOrder', short,
        f'<div class="pg-head"><h1>{q}</h1></div>\n<div class="ans-short"><p class="ans-k">{a4("short")}</p><p>{short}</p></div>\n'
        f'<div class="art">{secs}</div>\n<h2 class="ty-sub">{a4("more")}</h2><div class="ty-links">{more}</div>\n'
        f'<h2 class="ty-sub">{a4("others")}</h2><div class="ty-links">{others}<a href="/reponses">{a4("all")}</a></div>\n' + CTA2())
   acards += f'<a class="adv-card" href="/reponses/{slug}"><h2>{q}</h2><p>{short}</p></a>'
-page('/reponses', a4('title') + ' | Soorder', a4('desc'),
+page('/reponses', a4('title') + ' | SoOrder', a4('desc'),
      f'<div class="pg-head"><h1>{a4("h1")}</h1><p>{a4("intro")}</p></div>\n<div class="adv-list">{acards}</div>\n' + CTA2())
 gen.append('|'.join(ANS_UI[l]['foot'] for l in ('fr', 'de', 'it', 'en')))
 
@@ -665,7 +665,7 @@ api = (f'<div class="api-box"><p>{ig("api_p")}</p><p><code translate="no">{EP}</
        f'<h3>{ig("api_prod")}</h3><pre translate="no">{{ "action": "products", "items": [\n  {{ "ref": "MOZ-1", "price_ht": 10.50, "stock": 40, "active": true }},\n  {{ "ean": "7610000000000", "stock": 0 }},\n  {{ "ref": "BUR-2", "name": "Burrata 125 g", "unit": "pce", "price_ht": 2.90, "vat_rate": 2.6 }} ] }}</pre>'
        f'<h3>{ig("api_ord")}</h3><pre translate="no">{{ "action": "orders", "since": "2026-12-01T00:00:00Z" }}</pre>'
        f'<p style="margin:14px 0 0">{ig("api_hook")}</p></div>')
-page('/integrations', ig('title') + ' | Soorder', ig('desc'),
+page('/integrations', ig('title') + ' | SoOrder', ig('desc'),
      f'<div class="pg-head"><h1>{ig("h1")}</h1><p>{ig("intro")}</p></div>\n<div class="sec-list">{items}</div>\n'
      f'<h2 class="ty-sub">{ig("api_h")}</h2>{api}\n'
      f'<h2 class="ty-sub">{ig("missing_h")}</h2><p style="max-width:760px;font-size:16px;line-height:1.7">{ig("missing_p")}</p>\n'
@@ -681,7 +681,7 @@ RESTO = (f'<section class="calc-r"><h2 class="ty-sub">{cr("h")}</h2><p style="ma
   f'<div class="calc-row"><span>{cr("r1")}</span><b><span id="rr-orders">0</span> h</b></div><div class="calc-row"><span>{cr("r2")}</span><b><span id="rr-inv">0</span> h</b></div>'
   f'<div class="calc-row"><span>{cr("r3")}</span><b>CHF <span id="rr-value">0</span></b></div><p class="calc-note">{cr("note")}</p></div></div></section>\n')
 assert calc.endswith(CTA)
-page('/calculateur', 'Calculateur de temps gagné pour fournisseurs | Soorder', 'Estimez les heures et l’argent que votre entreprise de distribution gagne chaque mois avec la commande en ligne de SoOrder, à partir de vos propres chiffres.', calc[:-len(CTA)] + RESTO + CTA, '\n<script src="/assets/calculateur.js" defer></script>')
+page('/calculateur', 'Calculateur de temps gagné pour fournisseurs | SoOrder', 'Estimez les heures et l’argent que votre entreprise de distribution gagne chaque mois avec la commande en ligne de SoOrder, à partir de vos propres chiffres.', calc[:-len(CTA)] + RESTO + CTA, '\n<script src="/assets/calculateur.js" defer></script>')
 
 
 # --- Calendrier de saison, calendrier des fêtes, guide Excel (pages_content5.py) ---
@@ -731,7 +731,7 @@ for m in range(1, 13):
   st_ = lambda l, m=m: ', '.join(n[LI[l]] for n, f, s in VEG + FRUIT if m in s)
   months += (f'<div class="sz-m" id="mois-{m}" data-m="{m}"><h3>{tr(lambda l, m=m: SEASON[l]["in"] + " " + MONTHS[l][m - 1])}</h3>'
              f'<p><b>{tr(lambda l: SEASON[l]["fresh_l"] + (" :" if l == "fr" else ":"))}</b> {tr(fr_)}</p>' + (f'<p><b>{tr(lambda l: SEASON[l]["stock_l"] + (" :" if l == "fr" else ":"))}</b> {tr(st_)}</p>' if any(m in s for _, _, s in VEG + FRUIT) else '') + '</div>')
-page('/calendrier-saison', sz('title') + ' | Soorder', sz('desc'),
+page('/calendrier-saison', sz('title') + ' | SoOrder', sz('desc'),
      f'<div class="pg-head"><h1>{sz("h1")}</h1><p>{sz("intro")}</p></div>\n{key}\n{sz_table(VEG, "veg")}\n{sz_table(FRUIT, "fruit")}\n'
      f'<p style="max-width:760px;font-size:14px;line-height:1.6;color:#5f6661;margin:10px 0 0">{sz("note")}</p>\n'
      f'<h2 class="ty-sub">{sz("by_month")}</h2><div class="sz-months">{months}</div>\n'
@@ -768,7 +768,7 @@ for k, c in EVENTS:
   nxt = f'<br>{tr(lambda l: EVENTS_UI[l]["next"] + (" :" if l == "fr" else ":"))} <b>{tr(lambda l, nd=nd, k=k: _fmt(nd, l) + (CARN[l] if k == "carnaval" else ""))}</b>' if nd else ''
   evs += (f'<div><section><h2>{tr(lambda l, c=c: c[l][0])}</h2><p class="when">{tr(lambda l, c=c: c[l][1])}{nxt}</p></section>'
           f'<p class="what">{tr(lambda l, c=c: c[l][2])}</p></div>')
-page('/calendrier-restauration', ev('title') + ' | Soorder', ev('desc'),
+page('/calendrier-restauration', ev('title') + ' | SoOrder', ev('desc'),
      f'<div class="pg-head"><h1>{ev("h1")}</h1><p>{ev("intro")}</p></div>\n<div class="ev">{evs}</div>\n'
      f'<p style="max-width:760px;font-size:14px;line-height:1.6;color:#5f6661;margin:16px 0 0">{ev("note")}</p>\n'
      f'<p style="max-width:760px;font-size:16px;line-height:1.7;margin:24px 0 0">{ev("sup")}</p>\n<div class="ty-links" style="margin-top:20px"><a href="/calendrier-saison">{sz("foot")}</a></div>\n' + CTA2())
@@ -778,7 +778,7 @@ gen.append('|'.join(EVENTS_UI[l]['foot'] for l in ('fr', 'de', 'it', 'en')))
 gd = lambda k: tr(lambda l: GUIDE[l][k])
 steps = ''.join(f'<li><h3>{tr(lambda l, i=i: GUIDE[l]["steps"][i][0])}<span class="gd-min">{GUIDE["fr"]["steps"][i][1]} {gd("min")}</span></h3><p>{tr(lambda l, i=i: GUIDE[l]["steps"][i][2])}</p></li>' for i in range(len(GUIDE['fr']['steps'])))
 tips = ''.join(f'<details><summary>{tr(lambda l, i=i: GUIDE[l]["tips"][i][0])}</summary><p>{tr(lambda l, i=i: GUIDE[l]["tips"][i][1])}</p></details>' for i in range(len(GUIDE['fr']['tips'])))
-page('/guide-excel', gd('title') + ' | Soorder', gd('desc'),
+page('/guide-excel', gd('title') + ' | SoOrder', gd('desc'),
      f'<div class="pg-head"><h1>{gd("h1")}</h1><p>{gd("intro")}</p></div>\n'
      f'<div class="pg-cta" style="margin-top:0;padding-top:0;border-top:0"><a class="btn-black" href="/modeles/liste-de-prix-fr.xlsx" download>{gd("dl")}</a><a class="btn-line" href="/apercu-catalogue">{gd("preview")}</a></div>\n'
      f'<h2 class="ty-sub">{gd("steps_h")}</h2><ol class="hiw-steps" style="margin-top:16px;max-width:760px">{steps}</ol>\n'
@@ -804,19 +804,19 @@ for slug, c in INSTIT:
   needs = ''.join(f'<li>{tr(lambda l, c=c, i=i: c[l][2][i])}</li>' for i in range(len(c['fr'][2])))
   feats = ''.join(f'<div><h3 style="margin:0 0 8px;font-size:20px;font-weight:800">{tr(lambda l, c=c, i=i: c[l][3][i][0])}</h3><p>{tr(lambda l, c=c, i=i: c[l][3][i][1])}</p></div>' for i in range(len(c['fr'][3])))
   others = ''.join(f'<a href="/institutions/{s2}">{tr(lambda l, c2=c2: c2[l][0])}</a>' for s2, c2 in INSTIT if s2 != slug)
-  page(f'/institutions/{slug}', title + ' | Soorder', intro,
+  page(f'/institutions/{slug}', title + ' | SoOrder', intro,
        f'<div class="pg-head"><h1>{title}</h1><p>{intro}</p></div>\n<h2 class="tr-h">{iu("needs")}</h2><ul class="tr-pains">{needs}</ul>\n'
        f'<h2 class="tr-h">{iu("feats")}</h2><div class="sec-list">{feats}</div>\n'
        f'<h2 class="ty-sub">{iu("others")}</h2><div class="ty-links">{others}<a href="/institutions">{iu("h1")}</a><a href="/chaines-et-cuisines-centrales">{iu("chains")}</a></div>\n' + CTA2())
   icards += f'<a class="ty-card" href="/institutions/{slug}"><h2>{title}</h2><p>{intro}</p></a>'
-page('/institutions', iu('title') + ' | Soorder', iu('desc'),
+page('/institutions', iu('title') + ' | SoOrder', iu('desc'),
      f'<div class="pg-head"><h1>{iu("h1")}</h1><p>{iu("intro")}</p></div>\n<div class="ty-grid">{icards}</div>\n'
      f'<div class="ty-links" style="margin-top:26px"><a href="/chaines-et-cuisines-centrales">{iu("chains")}</a><a href="/types-de-restaurant">{u("types_h1") if "types_h1" in UI["fr"] else "Types de restaurant"}</a></div>\n' + CTA2())
 gen.append('|'.join(INST_UI[l]['foot'] for l in ('fr', 'de', 'it', 'en')))
 
 dv = lambda k: tr(lambda l: DRIVERS[l][k])
 ditems = ''.join(f'<div><h2>{tr(lambda l, i=i: DRIVERS[l]["items"][i][0])}</h2><p>{tr(lambda l, i=i: DRIVERS[l]["items"][i][1])}</p></div>' for i in range(len(DRIVERS['fr']['items'])))
-page('/livreurs', dv('title') + ' | Soorder', dv('desc'),
+page('/livreurs', dv('title') + ' | SoOrder', dv('desc'),
      f'<div class="pg-head"><h1>{dv("h1")}</h1><p>{dv("intro")}</p></div>\n<div class="sec-list">{ditems}</div>\n'
      f'<h2 class="ty-sub">{dv("privacy_h")}</h2><p style="max-width:760px;font-size:16px;line-height:1.7">{dv("privacy")} <a href="/securite" style="text-decoration:underline">{u("sec_h1")}</a></p>\n'
      f'<h2 class="ty-sub">{dv("start")}</h2><p style="max-width:760px;font-size:16px;line-height:1.7">{dv("start_p")}</p>\n' + SUPCTA())
@@ -831,7 +831,7 @@ for k in ('contact', 'fournisseur', 'invitation', 'parrainage'):
   links = ''.join(f'<a href="{p}">{tr(lambda l, k=k, i=i: THANKS[l]["links"][k][i][0])}</a>' for i, (_, p) in enumerate(THANKS['fr']['links'][k]))
   kinds += (f'<section class="mc-kind" data-kind="{k}"{"" if k == "contact" else " hidden"}><p style="max-width:760px;font-size:19px;line-height:1.6;margin:0 0 10px">{tr(lambda l, k=k: THANKS[l]["kinds"][k][0])}</p>{ol}'
             f'<h2 class="ty-sub">{th("wait")}</h2><div class="ty-links">{links}</div></section>')
-page('/merci', th('title') + ' | Soorder', th('desc'),
+page('/merci', th('title') + ' | SoOrder', th('desc'),
      f'<div class="pg-head"><h1>{th("h1")}</h1></div>\n{kinds}\n<div class="pg-cta"><a href="/" class="btn-line">{th("home")}</a></div>', '\n<script src="/assets/merci.js" defer></script>')
 _mf = os.path.join(ROOT, 'merci.html'); _ms = open(_mf, encoding='utf-8').read()
 open(_mf, 'w', encoding='utf-8').write(re.sub(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="noindex">', _ms, count=1))
@@ -848,7 +848,7 @@ col = lambda h, k: f'<div><h2>{ap(h)}</h2><ul>' + ''.join(f'<li>{tr(lambda l, i=
 appld = {'@context': 'https://schema.org', '@type': 'MobileApplication', 'name': 'SoOrder', 'operatingSystem': 'iOS, Android', 'applicationCategory': 'BusinessApplication',
          'publisher': {'@type': 'Organization', 'name': 'Soclic Group Sàrl', 'url': 'https://soorder.ch/'}}
 if LINKS.get('ios') or LINKS.get('android'): appld['downloadUrl'] = [x for x in (LINKS.get('ios'), LINKS.get('android')) if x]
-page('/application', ap('title') + ' | Soorder', ap('desc'),
+page('/application', ap('title') + ' | SoOrder', ap('desc'),
      f'<div class="pg-head"><h1>{ap("h1")}</h1><p>{ap("intro")}</p></div>\n'
      f'<div class="app-cols">{col("resto_h", "resto")}{col("drv_h", "drv")}<div><h2>{ap("sup_h")}</h2><p style="margin:0;font-size:16px;line-height:1.7;color:#3d4440">{ap("sup")}</p></div></div>\n'
      f'<div class="hiw-shots" style="margin-top:30px"><figure><img src="/assets/ecrans/app-catalogue.webp" alt="" loading="lazy" width="780" height="1560"></figure><figure><img src="/assets/ecrans/app-panier.webp" alt="" loading="lazy" width="780" height="1560"></figure></div>\n'
@@ -862,7 +862,7 @@ from pages_content6 import RESTO_QA_MORE, RQ_UI
 rq = lambda k: tr(lambda l: RQ_UI[l][k])
 _qa = lambda l: list(U[l]['resto_faq']) + list(RESTO_QA_MORE[l])
 items = ''.join(f'<details><summary>{tr(lambda l, i=i: _qa(l)[i][0])}</summary><p>{tr(lambda l, i=i: _qa(l)[i][1])}</p></details>' for i in range(len(_qa('fr'))))
-page('/questions-restaurateurs', rq('title') + ' | Soorder', rq('desc'),
+page('/questions-restaurateurs', rq('title') + ' | SoOrder', rq('desc'),
      f'<div class="pg-head"><h1>{rq("h1")}</h1><p>{rq("intro")}</p></div>\n<div class="qa">{items}</div>\n'
      f'<div class="ty-links" style="margin-top:26px"><a href="/questions-fournisseurs">{rq("sup")}</a><a href="/reponses">{tr(lambda l: ANS_UI[l]["title"])}</a></div>\n' + CTA2())
 gen.append('|'.join(RQ_UI[l]['foot'] for l in ('fr', 'de', 'it', 'en')))
@@ -892,7 +892,7 @@ for i in range(len(AA['fr']['steps'])):
   steps += (f'<li class="aa-step"><h2>{st(0)}</h2><div class="aa-grid">'
             f'<div class="aa-old"><p class="aa-cap">{aa("old")}</p><dl><dt>{ch[0]}</dt><dd>{st(1)}</dd><dt>{ch[1]}</dt><dd>{st(2)}</dd><dt>{ch[2]}</dt><dd>{st(3)}</dd></dl></div>'
             f'<div class="aa-new"><p class="aa-cap">{aa("new")}</p><p class="aa-txt">{st(4)}</p></div></div></li>')
-page('/avant-apres', aa('title') + ' | Soorder', aa('desc'),
+page('/avant-apres', aa('title') + ' | SoOrder', aa('desc'),
      f'<div class="pg-head"><h1>{aa("h1")}</h1><p>{aa("intro")}</p></div>\n<ol class="aa-steps">{steps}</ol>\n'
      f'<div class="vs-good"><h2>{aa("good_h")}</h2><p>{aa("good")}</p></div>\n'
      f'<h2 class="ty-sub">{aa("more")}</h2><div class="ty-links"><a href="/comparatif">{aa("l_cmp")}</a><a href="/calculateur">{aa("l_calc")}</a><a href="/restaurateurs">{aa("l_resto")}</a><a href="/fournisseurs">{aa("l_sup")}</a><a href="/glossaire">{u("gl_h1")}</a></div>\n' + CTA2())
@@ -905,7 +905,7 @@ for k in ('h', 'p', 'email', 'lang', 'btn', 'ok', 'invalide', 'erreur', 'small',
 box = nl_box('fr', 'lettre', '/confidentialite', 'nlp')
 ins = ''.join(f'<li>{tr(lambda l, i=i: NL_PAGE[l]["in"][i])}</li>' for i in range(len(NL_PAGE['fr']['in'])))
 status = ''.join(f'<p data-k="{k}" hidden>{np_(k2)}</p>' for k, k2 in (('attente', 'wait'), ('confirme', 'confirme'), ('desinscrit', 'desinscrit'), ('inconnu', 'inconnu'), ('erreur', 'err')))
-page('/lettre', np_('title') + ' | Soorder', np_('desc'),
+page('/lettre', np_('title') + ' | SoOrder', np_('desc'),
      f'<div class="pg-head"><h1>{np_("h1")}</h1><p>{np_("intro")}</p></div>\n<div class="nl-status" role="status" hidden>{status}</div>\n'
      f'<h2 class="ty-sub" style="margin-top:0">{np_("in_h")}</h2><ul class="tr-pains" style="margin-bottom:34px">{ins}</ul>\n{box}\n',
      '\n<script src="/assets/lettre.js" defer></script>')
@@ -931,14 +931,14 @@ for slug, side, shots, c in AIDE:
   steps = ''.join(f'<li><p>{tr(lambda l, c=c, i=i: c[l][2][i])}</p></li>' for i in range(len(c['fr'][2])))
   figs = ''.join(f'<figure><img src="/assets/aide/{sh}_fr.webp" alt="{tr(lambda l, c=c, i=i: c[l][3][i])}" loading="lazy"><figcaption>{tr(lambda l, c=c, i=i: c[l][3][i])}</figcaption></figure>' for i, sh in enumerate(shots))
   others = ''.join(f'<a href="/aide/{s2}">{tr(lambda l, c2=c2: c2[l][0])}</a>' for s2, sd2, _, c2 in AIDE if s2 != slug and sd2 == side)
-  page(f'/aide/{slug}', title + ' | ' + au('h1') + ' | Soorder', intro,
+  page(f'/aide/{slug}', title + ' | ' + au('h1') + ' | SoOrder', intro,
        f'<div class="pg-head"><h1>{title}</h1><p>{intro}</p></div>\n<p class="aide-where">{au("where_" + side)}</p>\n'
        f'<h2 class="ty-sub" style="margin-top:22px">{au("steps")}</h2><ol class="hiw-steps aide-steps" style="margin-top:16px;max-width:760px">{steps}</ol>\n'
        f'<div class="aide-figs {"aide-pro" if side == "sup" else "aide-app"}">{figs}</div><p class="aide-note">{au("note")}</p>\n'
        f'<h2 class="ty-sub">{au("others")}</h2><div class="ty-links">{others}<a href="/aide">{au("all")}</a></div>\n' + (SUPCTA() if side == 'sup' else CTA2()))
   kw = ''.join(f'<span>{tr(lambda l, c=c, i=i: c[l][2][i])}</span>' for i in range(len(c['fr'][2])))
   cards[side] += f'<a class="ty-card aide-card" href="/aide/{slug}"><h3 style="margin:0 0 8px;font-size:21px;font-weight:800">{title}</h3><p>{intro}</p><span hidden>{kw}</span></a>'
-page('/aide', au('title') + ' | Soorder', au('desc'),
+page('/aide', au('title') + ' | SoOrder', au('desc'),
      f'<div class="pg-head"><h1>{au("h1")}</h1><p>{au("intro")}</p></div>\n'
      f'<div class="aide-search" role="search"><label for="aide-q">{au("search")}</label><input id="aide-q" type="search" placeholder="{au("ph")}" autocomplete="off"></div>\n'
      f'<section class="aide-group"><h2 class="ty-sub">{au("sup")}</h2><div class="ty-grid">{cards["sup"]}</div></section>\n'

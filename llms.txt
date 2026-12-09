@@ -1,19 +1,19 @@
-# Soorder
+# SoOrder
 
-> Soorder est une application B2B suisse qui connecte les restaurateurs à leurs fournisseurs du secteur food & drink. Les restaurateurs commandent auprès de tous leurs fournisseurs depuis une seule application ; les fournisseurs reçoivent et gèrent ces commandes en temps réel.
+> SoOrder est une application B2B suisse qui connecte les restaurateurs à leurs fournisseurs du secteur food & drink. Les restaurateurs commandent auprès de tous leurs fournisseurs depuis une seule application ; les fournisseurs reçoivent et gèrent ces commandes en temps réel.
 
-Soorder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genève, Suisse (IDE CHE-430.016.769). Le service est disponible en Suisse. L'espace professionnel s'utilise dans un navigateur ; l'application mobile arrive bientôt sur iPhone et Android. Contact : contact@soorder.ch
+SoOrder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genève, Suisse (IDE CHE-430.016.769). Le service est disponible en Suisse. L'espace professionnel s'utilise dans un navigateur ; l'application mobile arrive bientôt sur iPhone et Android. Contact : contact@soorder.ch
 
 ## Pour qui
 
 - Restaurateurs : restaurants, bars, hôtels, traiteurs.
 - Fournisseurs : grossistes, primeurs, boucheries, boulangeries, distributeurs de boissons, fournisseurs d'emballages.
 
-## Ce que fait Soorder
+## Ce que fait SoOrder
 
 - Restaurateurs : tous leurs fournisseurs dans une seule app, commande en 3 clics, suivi des livraisons en temps réel, historique des achats.
-- Fournisseurs : commandes reçues en temps réel, catalogue produits en ligne, gestion des clients, des livreurs et des ventes, visibilité avec le Top Rank Soorder.
-- Les fournisseurs préparent et livrent eux-mêmes les commandes ; Soorder transmet la commande et en assure le suivi.
+- Fournisseurs : commandes reçues en temps réel, catalogue produits en ligne, gestion des clients, des livreurs et des ventes, visibilité avec le Top Rank SoOrder.
+- Les fournisseurs préparent et livrent eux-mêmes les commandes ; SoOrder transmet la commande et en assure le suivi.
 - Préparation au dépôt : bon de préparation, scanner de codes-barres, poids réel, preuve de livraison signée ou photographiée.
 - Factures, rappels automatiques des impayés et paiement par carte en ligne.
 - En option pour les fournisseurs : CRM pour les commerciaux (plan d'appels, offres de prix par lien, visites, ouverture d'un client sur place).
@@ -24,7 +24,7 @@ Soorder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genè
 
 ## Tarifs
 
-- Restaurateurs : CHF 29 par mois, sans engagement, ou CHF 290 par an. Option Pro+ : CHF 19 par mois.
+- Restaurateurs : CHF 29 par mois, sans engagement, ou CHF 290 par an. Option Pro+ : CHF 19 par mois. Options tablette de cuisine et lecture illimitée des factures par l'IA : CHF 9 par mois chacune, incluses dans Pro+.
 - Fournisseurs : CHF 59 par mois, sans engagement, ou CHF 590 par an. Prix de lancement garanti 24 mois, puis CHF 99 par mois.
 - Application livreur : CHF 15 par mois et par livreur. Options fournisseur : Pro+ (CHF 39 par mois) et CRM (CHF 49 par mois).
 - Abonnement mensuel : il suffit de le résilier avant la fin du mois en cours pour ne pas payer le mois suivant.
@@ -38,9 +38,9 @@ Soorder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genè
 
 ### Pages principales
 
-- [Soorder — Commandez à tous vos fournisseurs en 3 clics](https://soorder.ch/): Soorder est l'application B2B qui connecte restaurateurs et fournisseurs en Suisse. Fruits, légumes, boissons, viandes : commandez et suivez vos livraisons depuis une seule app.
-- [Soorder pour les restaurateurs — Tous vos fournisseurs, une app](https://soorder.ch/restaurateurs): Restaurants, bars, hôtels, traiteurs : commandez à tous vos fournisseurs en 3 clics et suivez vos livraisons en temps réel. CHF 29/mois, sans engagement.
-- [Soorder pour les fournisseurs — Développez votre réseau clients](https://soorder.ch/fournisseurs): Recevez les commandes des restaurateurs en temps réel, gérez clients, livreurs et ventes, et gagnez en visibilité avec le Top Rank. CHF 59/mois.
+- [SoOrder — Commandez à tous vos fournisseurs en 3 clics](https://soorder.ch/): SoOrder est l'application B2B qui connecte restaurateurs et fournisseurs en Suisse. Fruits, légumes, boissons, viandes : commandez et suivez vos livraisons depuis une seule app.
+- [SoOrder pour les restaurateurs — Tous vos fournisseurs, une app](https://soorder.ch/restaurateurs): Restaurants, bars, hôtels, traiteurs : commandez à tous vos fournisseurs en 3 clics et suivez vos livraisons en temps réel. CHF 29/mois, sans engagement.
+- [SoOrder pour les fournisseurs — Développez votre réseau clients](https://soorder.ch/fournisseurs): Recevez les commandes des restaurateurs en temps réel, gérez clients, livreurs et ventes, et gagnez en visibilité avec le Top Rank. CHF 59/mois.
 - [Questions des restaurateurs](https://soorder.ch/questions-restaurateurs): Prix, fournisseurs, minimum de commande, livraison, factures, plusieurs établissements, abonnement : les réponses aux questions des restaurants sur SoOrder.
 - [Comment ça marche](https://soorder.ch/comment-ca-marche): SoOrder en trois étapes, pour les restaurants et pour les fournisseurs : le catalogue, la commande, la livraison et la facture.
 - [Démo de SoOrder](https://soorder.ch/demo): Démo interactive de SoOrder sans inscription : passez une commande comme un restaurant, puis voyez ce que reçoit le fournisseur.
@@ -95,14 +95,14 @@ Soorder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genè
 
 ### Pages en allemand et en italien
 
-- [Bestellsystem für Gastro-Lieferanten und Grosshändler | SoOrder](https://soorder.ch/de/bestellsystem-gastro-lieferanten): Online-Bestellsystem für Gastro-Grosshändler, Getränkehändler, Metzgereien und Gemüsehändler in der Schweiz: Restaurants bestellen selbst im Katalog, mit Kundenpreisen, Bestellschluss, Rüstschein und Bexio-Anbindung.
-- [Bestell-App für die Gastronomie: bei allen Lieferanten bestellen | SoOrder](https://soorder.ch/de/bestell-app-gastronomie): Bestell-App für Restaurants, Hotels, Bars und Kantinen in der Schweiz: bei allen Gastro-Lieferanten in einer App bestellen, Lieferungen verfolgen und Rechnungen an einem Ort.
-- [Sistema di ordini online per fornitori della ristorazione | SoOrder](https://soorder.ch/it/sistema-ordini-fornitori-ristorazione): Sistema di ordinazione online per grossisti della ristorazione, distributori di bevande, macellerie e fruttivendoli in Ticino e in Svizzera: i ristoranti ordinano da soli nel catalogo, con prezzi per cliente, orario limite e collegamento a Bexio.
-- [App per ordinare dai fornitori: per ristoranti, grotti e mense | SoOrder](https://soorder.ch/it/app-ordini-ristorante): App per ristoranti, alberghi, grotti, bar e mense in Ticino e in Svizzera: ordinare da tutti i fornitori della ristorazione in un’unica app, seguire le consegne e ritrovare le fatture.
+- [Bestellsystem für Gastro-Lieferanten und Grosshändler](https://soorder.ch/de/bestellsystem-gastro-lieferanten): Online-Bestellsystem für Gastro-Grosshändler, Getränkehändler, Metzgereien und Gemüsehändler in der Schweiz: Restaurants bestellen selbst im Katalog, mit Kundenpreisen, Bestellschluss, Rüstschein und Bexio-Anbindung.
+- [Bestell-App für die Gastronomie: bei allen Lieferanten bestellen](https://soorder.ch/de/bestell-app-gastronomie): Bestell-App für Restaurants, Hotels, Bars und Kantinen in der Schweiz: bei allen Gastro-Lieferanten in einer App bestellen, Lieferungen verfolgen und Rechnungen an einem Ort.
+- [Sistema di ordini online per fornitori della ristorazione](https://soorder.ch/it/sistema-ordini-fornitori-ristorazione): Sistema di ordinazione online per grossisti della ristorazione, distributori di bevande, macellerie e fruttivendoli in Ticino e in Svizzera: i ristoranti ordinano da soli nel catalogo, con prezzi per cliente, orario limite e collegamento a Bexio.
+- [App per ordinare dai fornitori: per ristoranti, grotti e mense](https://soorder.ch/it/app-ordini-ristorante): App per ristoranti, alberghi, grotti, bar e mense in Ticino e in Svizzera: ordinare da tutti i fornitori della ristorazione in un’unica app, seguire le consegne e ritrovare le fatture.
 
 ### Trouver des fournisseurs
 
-- [Annuaire des fournisseurs — Soorder](https://soorder.ch/annuaire): Les fournisseurs qui livrent les restaurants avec SoOrder à Genève et en Suisse romande : fruits et légumes, viande, poisson, boulangerie, boissons.
+- [Annuaire des fournisseurs — SoOrder](https://soorder.ch/annuaire): Les fournisseurs qui livrent les restaurants avec SoOrder à Genève et en Suisse romande : fruits et légumes, viande, poisson, boulangerie, boissons.
 - [Fournisseurs par type de restaurant](https://soorder.ch/types-de-restaurant): Ce dont une pizzeria, un snack, un café, un traiteur ou une brasserie a besoin côté fournisseurs, et comment SoOrder simplifie les commandes.
 - [Fournisseurs bio pour restaurants](https://soorder.ch/fournisseurs-bio): Fournisseurs qui proposent des articles bio ou Bourgeon Bio Suisse, signalés par un label dans leur catalogue SoOrder.
 - [Fournisseurs halal pour restaurants](https://soorder.ch/fournisseurs-halal): Fournisseurs qui proposent des articles halal, signalés par un label dans leur catalogue SoOrder.
@@ -170,14 +170,14 @@ Soorder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genè
 
 ### Programmes
 
-- [Parrainage Soorder — Gagnez jusqu'à CHF 100 par recommandation](https://soorder.ch/parrainage): Recommandez Soorder à un restaurateur (CHF 50) ou à un fournisseur (CHF 100) et touchez une commission à chaque inscription.
+- [Parrainage SoOrder — Gagnez jusqu'à CHF 100 par recommandation](https://soorder.ch/parrainage): Recommandez SoOrder à un restaurateur (CHF 50) ou à un fournisseur (CHF 100) et touchez une commission à chaque inscription.
 - [Programme ambassadeur pour fournisseurs](https://soorder.ch/ambassadeur): Le programme ambassadeur de SoOrder : un fournisseur qui fait venir ses restaurants clients gagne des mois d’abonnement offerts.
 
 ### Informations légales
 
-- [Mentions légales — Soorder](https://soorder.ch/mentions-legales): Informations légales sur l'éditeur du site soorder.ch, Soclic Group Sàrl, Genève.
-- [Politique de confidentialité — Soorder](https://soorder.ch/confidentialite): Comment Soorder collecte et protège vos données personnelles, conformément à la nLPD suisse et au RGPD.
-- [Conditions générales d’utilisation — Soorder](https://soorder.ch/cgu): CGU de la plateforme Soorder : abonnements, paiement, résiliation, responsabilités et droit applicable.
+- [Mentions légales — SoOrder](https://soorder.ch/mentions-legales): Informations légales sur l'éditeur du site soorder.ch, Soclic Group Sàrl, Genève.
+- [Politique de confidentialité — SoOrder](https://soorder.ch/confidentialite): Comment SoOrder collecte et protège vos données personnelles, conformément à la nLPD suisse et au RGPD.
+- [Conditions générales d’utilisation — SoOrder](https://soorder.ch/cgu): CGU de la plateforme SoOrder : abonnements, paiement, résiliation, responsabilités et droit applicable.
 
 ## Langues
 
