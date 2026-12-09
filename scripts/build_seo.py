@@ -60,7 +60,12 @@ CATS = [
 PAIRS = [(c, k) for c in ('geneve', 'lausanne') for k in [x[0] for x in CATS]]
 
 head_src = open(os.path.join(ROOT, 'annuaire.html'), encoding='utf-8').read()
-HEAD_END = head_src.index('</style>')
+def _style_end(h):
+  """Où ajouter les styles propres à la page : après les styles communs (ils doivent pouvoir les préciser),
+  avant le bloc des petits écrans qui garde le dernier mot. Le premier <style> de la page ne contient que la police."""
+  i = h.find('/* petits ecrans */')
+  return i if i >= 0 else h.rindex('</style>', 0, h.index('</head>'))
+HEAD_END = _style_end(head_src)
 STYLE_ADD = """
 .seo-intro{max-width:760px;font-size:17px;line-height:1.75;color:#3d4440;margin:0 0 30px}
 .seo-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;margin-top:56px;padding-top:40px;border-top:1px solid #e7e9e8}
@@ -108,7 +113,7 @@ def page(slug, title, h1, desc, intro, cat, city, advice, faq, crumbs, links, L=
   out += f'<div class="crumbs">{crumb_html}</div>\n<div class="pg-head">\n<h1>{e(h1)}</h1>\n<p>{e(desc)}</p>\n</div>\n'
   out += f'<p class="seo-intro">{e(intro)}</p>\n'
   out += f'<div id="dir" class="dir" aria-live="polite"{data}><p class="dir-empty">{t["loading"]}</p></div>\n'
-  out += f'<div class="dir-cta"><p>{t["are_sup"]}</p><a href="{pre}/fournisseurs" class="btn-line">{t["join"]}</a><a href="https://pro.soorder.ch/#/inscription" class="btn-black">{t["create"]}</a></div>\n'
+  out += f'<div class="dir-cta"><p>{t["are_sup"]}</p><a href="{pre}/fournisseurs" class="btn-line">{t["join"]}</a><a href="https://pro.soorder.ch/#/inscription?type=fournisseur" class="btn-black">{t["create"]}</a></div>\n'
   out += f'<div class="seo-grid">\n<div>\n<h2>{t["look"]}</h2>\n<ul class="seo-list">' + ''.join(f'<li>{e(a)}</li>' for a in advice) + '</ul>\n</div>\n'
   out += f'<div class="seo-faq">\n<h2>{t["faq"]}</h2>\n' + ''.join(f'<h3>{e(q)}</h3>\n<p>{e(a)}</p>\n' for q, a in faq) + '</div>\n</div>\n'
   for tt, ls in links:
@@ -169,7 +174,8 @@ for L in ('fr', 'de', 'it', 'en'): build(L)
 
 # Page d'entrée de l'annuaire par ville et catégorie, et plan du site
 sm_path = os.path.join(ROOT, 'sitemap.xml'); sm = open(sm_path, encoding='utf-8').read()
+old = dict(re.findall(r'<url><loc>([^<]+)</loc><lastmod>([^<]+)</lastmod></url>', sm))  # la date d'une page déjà listée ne change pas à chaque génération
 sm = re.sub(r'\s*<url><loc>https://soorder\.ch(/(de|it|en))?/fournisseurs-restaurants/[^<]+</loc><lastmod>[^<]+</lastmod></url>', '', sm)
-sm = sm.replace('</urlset>', ''.join(f'  <url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod></url>\n' for u in urls) + '</urlset>')
+sm = sm.replace('</urlset>', ''.join(f'  <url><loc>{SITE}{u}</loc><lastmod>{old.get(SITE + u, TODAY)}</lastmod></url>\n' for u in urls) + '</urlset>')
 open(sm_path, 'w', encoding='utf-8').write(sm)
 print(len(urls), 'pages (fr, de, it, en)')

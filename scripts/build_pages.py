@@ -5,7 +5,12 @@ import os, re, html
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 src = open(os.path.join(ROOT, 'annuaire.html'), encoding='utf-8').read()
-HEAD_END = src.index('</style>')
+def _style_end(h):
+  """Où ajouter les styles propres à la page : après les styles communs (ils doivent pouvoir les préciser),
+  avant le bloc des petits écrans qui garde le dernier mot. Le premier <style> de la page ne contient que la police."""
+  i = h.find('/* petits ecrans */')
+  return i if i >= 0 else h.rindex('</style>', 0, h.index('</head>'))
+HEAD_END = _style_end(src)
 body = src[src.index('<body>'):]
 NAV = body[body.index('<header class="nav light">'):body.index('</header>') + len('</header>')]
 FOOT = body[body.index('<footer class="foot">'):body.index('</footer>') + len('</footer>')]
@@ -13,7 +18,6 @@ TAIL = body[body.index('</footer>') + len('</footer>'):]
 TAIL = re.sub(r'<script src="/assets/(?:annuaire|i18n)\.js"[^>]*></script>\n?', '', TAIL)
 
 STYLE = """
-.pg-wrap{max-width:980px}
 .calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;margin-top:10px}
 .calc label{display:block;font-size:15px;font-weight:600;margin:0 0 6px}
 .calc .hint{display:block;font-size:13px;color:#5f6661;font-weight:400;margin-top:2px}
@@ -32,7 +36,7 @@ STYLE = """
 .vs-table td:last-child{background:#f3fbf7}
 .vs-good{margin-top:40px;padding:26px 28px;border:1px solid #e7e9e8;border-radius:18px}
 .vs-good h2{margin:0 0 10px;font-size:22px;font-weight:800}
-.vs-good p{margin:0;font-size:16px;line-height:1.7;color:#3d4440}
+.vs-good p{margin:0;max-width:760px;font-size:16px;line-height:1.7;color:#3d4440}
 .pg-cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:44px;padding-top:30px;border-top:1px solid #e7e9e8}
 .pg-cta p{margin:0 12px 0 0;font-size:18px;font-weight:700}
 .ty-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:10px}
@@ -110,7 +114,7 @@ STYLE = """
 .adv-card time,.art time{font-size:13px;color:#5f6661}
 .art{max-width:720px}
 .art h2{margin:34px 0 10px;font-size:22px;font-weight:800}
-.art p{margin:0 0 12px;font-size:17px;line-height:1.75;color:#2b302d}
+.art>p{margin:0 0 12px;font-size:17px;line-height:1.75;color:#2b302d}
 .tr-h{margin:0 0 14px;font-size:22px;font-weight:800}
 .tr-pains{margin:0 0 20px;padding-left:18px;font-size:17px;line-height:1.75;color:#3d4440}
 .tr-note{font-size:17px;line-height:1.7;color:#3d4440;margin:0}
@@ -161,7 +165,7 @@ STYLE = """
 .ds-lines label{display:flex;gap:10px;align-items:center;cursor:pointer}
 .ds-total{font-weight:800;margin:6px 0 14px}
 .demo-press{transform:scale(.88);transition:transform .15s}
-.btn-green{background:#00d782;color:#000;border:0;border-radius:999px;padding:12px 20px;font:inherit;font-weight:700;cursor:pointer}
+.ds-confirm{border:0;font-family:inherit;cursor:pointer}
 .ds-ok{color:#00d782;font-weight:700;margin:14px 0}
 .ds-restart{margin-top:6px;background:transparent!important;color:#fff!important;border:1.5px solid rgba(255,255,255,.45)!important}
 .demo-cap{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);z-index:3;pointer-events:none;max-width:calc(100% - 24px)}
@@ -227,7 +231,7 @@ def head(title, desc, path):
   return h
 
 def page(path, title, desc, main, scripts=''):
-  out = head(title, desc, path) + '<body>\n<div class="s">\n' + NAV + '\n<section class="pg"><div class="wrap pg-wrap">\n' + main + '\n</div>\n</section>\n' + FOOT + scripts + '\n<script src="/assets/aide.js" defer></script>' + TAIL
+  out = head(title, desc, path) + '<body>\n<div class="s">\n<div class="wrap">\n' + NAV + '\n</div>\n<section class="pg"><div class="wrap pg-wrap">\n' + main + '\n</div>\n</section>\n' + FOOT + scripts + '\n<script src="/assets/aide.js" defer></script>' + TAIL
   open(os.path.join(ROOT, path.strip('/') + '.html'), 'w', encoding='utf-8').write(out)
 
 CTA = '<div class="pg-cta"><p>Prêt à essayer ?</p><a href="/fournisseurs" class="btn-line">Découvrir SoOrder</a><a href="https://pro.soorder.ch/#/inscription" class="btn-black">Créer mon compte</a></div>'
@@ -364,7 +368,7 @@ page('/securite', u('sec_title') + ' | Soorder', u('sec_desc'),
 u2 = lambda k: tr(lambda l: UI2[l][k])
 opts = ''.join(f'<option>{tr(lambda l, i=i: (CLIENT_RANGES if l == "fr" else CLIENT_RANGES_TR[l])[i])}</option>' for i in range(len(CLIENT_RANGES)))
 inp = lambda i, k, typ='text', req=True, extra='': f'<div><label for="{i}">{u2(k)}</label><input id="{i}" name="{i}" type="{typ}"{" required" if req else ""}{extra}></div>'
-form = (f'<form class="sup-form" action="https://formspree.io/f/mdavkvna" method="POST">'
+form = (f'<form class="sup-form" action="https://formspree.io/f/mdavkvna" method="POST" data-merci="fournisseur">'
   '<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">'
   '<input type="hidden" name="_subject" value="Demande fournisseur depuis soorder.ch">'
   # Formulaire en deux temps : l'entreprise et le téléphone d'abord, le reste facultatif ensuite (assets/form-steps.js ; sans JavaScript tout est visible)
@@ -504,7 +508,7 @@ page('/crm-fournisseurs', v('crm_title') + ' | Soorder', v('crm_desc'),
 
 # Inviter mon fournisseur (restaurants)
 iw = lambda i, k, typ='text', req=True, extra='': f'<div><label for="{i}">{v(k)}</label><input id="{i}" name="{i}" type="{typ}"{" required" if req else ""}{extra}></div>'
-iform = ('<form class="sup-form" action="https://formspree.io/f/mdavkvna" method="POST">'
+iform = ('<form class="sup-form" action="https://formspree.io/f/mdavkvna" method="POST" data-merci="invitation">'
   '<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">'
   '<input type="hidden" name="_subject" value="Invitation d’un fournisseur depuis soorder.ch">'
   + iw('nom', 'f_you', extra=' autocomplete="name"') + iw('restaurant', 'f_resto', extra=' autocomplete="organization"')
@@ -692,6 +696,7 @@ STYLE += """
 .sz thead th.now{color:#000;text-decoration:underline}
 .sz td.f span,.sz td.s span{display:block;height:14px;border-radius:7px}
 .sz td.f span{background:#00d782}.sz td.s span{background:#bfeedb}
+@media (min-width:700px) and (max-width:900px){.sz{min-width:0}.sz th,.sz td{padding:8px 2px}.sz th:first-child,.sz td:first-child{padding-left:12px;padding-right:8px}.sz th:last-child,.sz td:last-child{padding-right:10px}}
 .sz-key{display:flex;flex-wrap:wrap;gap:18px;font-size:14px;color:#3d4440;margin:8px 0 0}
 .sz-key i{display:inline-block;width:26px;height:12px;border-radius:6px;vertical-align:middle;margin-right:6px}
 .sz-months{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin-top:14px}
@@ -915,7 +920,7 @@ STYLE += """
 .aide-figs figcaption{font-size:14px;color:#5f6661;margin-top:8px;line-height:1.5}.aide-note{font-size:13px;color:#5f6661;margin:12px 0 0}
 .aide-search{max-width:560px;margin:0 0 10px}.aide-search label{display:block;font-size:15px;font-weight:600;margin:0 0 6px}
 .aide-search input{box-sizing:border-box;width:100%;height:50px;border:1.5px solid #b9c2bd;border-radius:12px;padding:0 14px;font:inherit;font-size:17px}
-.aide-group[hidden],.ty-card[hidden],.aide-none[hidden]{display:none}.aide-none{font-size:16px;margin:18px 0 0}
+.aide-group[hidden],.ty-card[hidden],.ca-none[hidden]{display:none}.ca-none{font-size:16px;margin:18px 0 0}
 """
 au = lambda k: tr(lambda l: AIDE_UI[l][k])
 os.makedirs(os.path.join(ROOT, 'aide'), exist_ok=True)
@@ -938,7 +943,7 @@ page('/aide', au('title') + ' | Soorder', au('desc'),
      f'<div class="aide-search" role="search"><label for="aide-q">{au("search")}</label><input id="aide-q" type="search" placeholder="{au("ph")}" autocomplete="off"></div>\n'
      f'<section class="aide-group"><h2 class="ty-sub">{au("sup")}</h2><div class="ty-grid">{cards["sup"]}</div></section>\n'
      f'<section class="aide-group"><h2 class="ty-sub">{au("resto")}</h2><div class="ty-grid">{cards["resto"]}</div></section>\n'
-     f'<p class="aide-none" aria-live="polite" hidden>{au("none")}</p>\n'
+     f'<p class="ca-none" aria-live="polite" hidden>{au("none")}</p>\n'
      f'<div class="ty-links" style="margin-top:30px"><a href="/questions-restaurateurs">{tr(lambda l: RQ_UI[l]["h1"])}</a><a href="/questions-fournisseurs">{au("q")}</a><a href="/glossaire">{u("gl_h1")}</a></div>\n' + CTA2(),
      '\n<script src="/assets/centre-aide.js" defer></script>')
 gen.append('|'.join(AIDE_UI[l]['foot'] for l in ('fr', 'de', 'it', 'en')))

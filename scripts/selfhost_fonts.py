@@ -34,10 +34,10 @@ for f in glob.glob(os.path.join(ROOT, '**', '*.html'), recursive=True):
   s = open(f, encoding='utf-8').read()
   if '</body>' not in s: continue
   o = s
-  for js in ('ref', 'banner', 'stats'):
+  for js in ('ref', 'banner', 'stats', 'menu'):
     if f'/assets/{js}.js' not in s: s = s.replace('</body>', f'<script src="/assets/{js}.js" defer></script>\n</body>', 1)
   if s != o: open(f, 'w', encoding='utf-8').write(s); n += 1
-print(n, 'pages (parrainage, bannière)')
+print(n, 'pages (parrainage, bannière, menus)')
 
 # Assistant du site (bouton « Une question ? ») : la page doit pouvoir appeler la fonction Supabase.
 n = 0

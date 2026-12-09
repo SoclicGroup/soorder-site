@@ -1,7 +1,7 @@
 /* Service worker du site soorder.ch : le site s'installe sur l'écran d'accueil et reste consultable hors ligne.
    Pages : le réseau d'abord, la dernière version gardée sinon. Fichiers du site : le cache d'abord.
    Annuaire et vitrines : la dernière réponse est gardée pour être affichée hors ligne. Rien d'autre n'est mis en cache. */
-var V = 'soorder-v1';
+var V = 'soorder-v2';
 var CORE = ['/', '/annuaire', '/vitrine', '/hors-ligne', '/de/hors-ligne', '/it/hors-ligne', '/en/hors-ligne', '/assets/fonts/montserrat-latin.woff', '/assets/annuaire.js', '/assets/vitrine.js', '/assets/i18n.js', '/assets/logo-noir.svg', '/icon-192.png'];
 var API = /^https:\/\/roamxurdzxeokuglmiji\.supabase\.co\/functions\/v1\/(public-directory|public-supplier)/;
 

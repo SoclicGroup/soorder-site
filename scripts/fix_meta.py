@@ -2,7 +2,7 @@
 """Dernière passe sur toutes les pages : aperçus de partage cohérents.
 - twitter:title et twitter:description reprennent og:title et og:description (les pages générées gardaient ceux du modèle) ;
 - og:locale suit la langue du dossier (fr_CH, de_CH, it_CH, en_GB, pt_PT, es_ES).
-À lancer en fin de chaîne, avant check_csp.py :  ... && python3 scripts/build_a11y.py && python3 scripts/fix_meta.py && python3 scripts/check_csp.py --fix"""
+À lancer en fin de chaîne, avant check_csp.py :  ... && python3 scripts/build_a11y.py && python3 scripts/build_coherence.py && python3 scripts/fix_meta.py && python3 scripts/fix_small_screens.py && python3 scripts/check_csp.py --fix"""
 import glob, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LOCALE = {'fr': 'fr_CH', 'de': 'de_CH', 'it': 'it_CH', 'en': 'en_GB', 'pt': 'pt_PT', 'es': 'es_ES'}

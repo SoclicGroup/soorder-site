@@ -1,5 +1,5 @@
 Annuaire des fournisseurs|Lieferantenverzeichnis|Elenco dei fornitori|Supplier directory
-Les grossistes et producteurs de Genève et de Suisse romande qui livrent les restaurants avec SoOrder. Commandez chez tous depuis une seule application.|Die Grossisten und Produzenten aus Genf und der Westschweiz, die Restaurants mit SoOrder beliefern. Bestellen Sie bei allen in einer einzigen App.|I grossisti e i produttori di Ginevra e della Svizzera romanda che riforniscono i ristoranti con SoOrder. Ordina da tutti da un’unica app.|The wholesalers and producers in Geneva and French-speaking Switzerland who deliver to restaurants with SoOrder. Order from all of them in a single app.
+Les grossistes et producteurs de Genève et de Suisse romande qui livrent les restaurants avec SoOrder. Commandez chez tous depuis une seule application.|Die Grossisten und Produzenten aus Genf und der Westschweiz, die Restaurants mit SoOrder beliefern. Bestellen Sie bei allen in einer einzigen App.|I grossisti e i produttori di Ginevra e della Svizzera romanda che riforniscono i ristoranti con SoOrder. Ordinate da tutti da un’unica app.|The wholesalers and producers in Geneva and French-speaking Switzerland who deliver to restaurants with SoOrder. Order from all of them in a single app.
 Rechercher|Suchen|Cerca|Search
 Rechercher un fournisseur ou une zone|Lieferant oder Gebiet suchen|Cerca un fornitore o una zona|Search for a supplier or an area
 Catégorie|Kategorie|Categoria|Category
@@ -9,15 +9,15 @@ Par ville|Nach Stadt|Per città|By city
 Par ville :|Nach Stadt:|Per città:|By city:
 Genève|Genf|Ginevra|Geneva
 Montreux et Vevey|Montreux und Vevey|Montreux e Vevey|Montreux and Vevey
-Vous êtes fournisseur ?|Sie sind Lieferant?|Sei un fornitore?|Are you a supplier?
-Rejoindre SoOrder|SoOrder beitreten|Unisciti a SoOrder|Join SoOrder
+Vous êtes fournisseur ?|Sie sind Lieferant?|Siete fornitori?|Are you a supplier?
+Rejoindre SoOrder|SoOrder beitreten|Unitevi a SoOrder|Join SoOrder
 Créer mon compte|Mein Konto erstellen|Crea il mio account|Create my account
 Annuaire des fournisseurs — Soorder|Lieferantenverzeichnis — Soorder|Elenco dei fornitori — Soorder|Supplier directory — Soorder
 Les fournisseurs qui livrent les restaurants avec SoOrder à Genève et en Suisse romande : fruits et légumes, viande, poisson, boulangerie, boissons.|Die Lieferanten, die Restaurants in Genf und der Westschweiz mit SoOrder beliefern: Früchte und Gemüse, Fleisch, Fisch, Bäckerei, Getränke.|I fornitori che riforniscono i ristoranti con SoOrder a Ginevra e nella Svizzera romanda: frutta e verdura, carne, pesce, panetteria, bevande.|The suppliers delivering to restaurants with SoOrder in Geneva and French-speaking Switzerland: fruit and vegetables, meat, fish, bakery, drinks.
 Soorder pour les IA|Soorder für KI|Soorder per le IA|Soorder for AI
 Paiement|Zahlung|Pagamento|Payment
 Vous pouvez fermer cette page et revenir dans l’application SoOrder.|Sie können diese Seite schliessen und zur SoOrder-App zurückkehren.|Puoi chiudere questa pagina e tornare nell’app SoOrder.|You can close this page and return to the SoOrder app.
-Retour à l’application|Zurück zur App|Torna all’app|Back to the app
+Retour à l’application|Zurück zur App|Tornare all’app|Back to the app
 Paiement — Soorder|Zahlung — Soorder|Pagamento — Soorder|Payment — Soorder
 Paiement d’une commande SoOrder.|Zahlung einer SoOrder-Bestellung.|Pagamento di un ordine SoOrder.|Payment of a SoOrder order.
 État du service|Dienststatus|Stato del servizio|Service status
@@ -32,9 +32,9 @@ Catalogue d’un fournisseur qui livre les restaurants avec SoOrder.|Katalog ein
 Erreur 404|Fehler 404|Errore 404|Error 404
 Cette page s’est perdue|Diese Seite hat sich verirrt|Questa pagina si è persa|This page got lost
 en livraison.|bei der Lieferung.|durante la consegna.|on delivery.
-La page que vous cherchez n’existe pas ou a été déplacée. Pas de panique, on vous ramène en cuisine.|Die gesuchte Seite existiert nicht oder wurde verschoben. Keine Panik, wir bringen Sie zurück in die Küche.|La pagina che cerchi non esiste o è stata spostata. Niente panico, ti riportiamo in cucina.|The page you are looking for does not exist or has moved. Don’t panic, we’ll take you back to the kitchen.
-Retour à l’accueil|Zurück zur Startseite|Torna alla home|Back to home
-Nous contacter|Kontaktieren Sie uns|Contattaci|Contact us
+La page que vous cherchez n’existe pas ou a été déplacée. Pas de panique, on vous ramène en cuisine.|Die gesuchte Seite existiert nicht oder wurde verschoben. Keine Panik, wir bringen Sie zurück in die Küche.|La pagina che cercate non esiste o è stata spostata. Niente panico, vi riportiamo in cucina.|The page you are looking for does not exist or has moved. Don’t panic, we’ll take you back to the kitchen.
+Retour à l’accueil|Zurück zur Startseite|Tornare alla home|Back to home
+Nous contacter|Kontaktieren Sie uns|Contattateci|Contact us
 Page introuvable — Soorder|Seite nicht gefunden — Soorder|Pagina non trovata — Soorder|Page not found — Soorder
 Cette page n'existe pas ou a été déplacée.|Diese Seite existiert nicht oder wurde verschoben.|Questa pagina non esiste o è stata spostata.|This page does not exist or has moved.
 Accueil|Startseite|Home|Home

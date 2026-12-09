@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Pages publiques « prix de gros » par produit (référencement) : les prix viennent en direct des vitrines publiques
-des fournisseurs (assets/prix.js). Relancer après modification, puis build_i18n.py :
-  python3 scripts/build_prices.py && python3 scripts/build_i18n.py"""
+des fournisseurs (assets/prix.js). Relancer après modification, puis toute la chaîne du README (build_geo.py garde ces pages
+hors de Google tant qu'aucun fournisseur public n'affiche de prix pour le produit) :
+  python3 scripts/build_prices.py && python3 scripts/build_seo.py && …"""
 import html, os, re, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -29,21 +30,25 @@ PRODUCTS = [
 T = {
   'fr': {'title': 'Prix de gros : {n} pour restaurants | Soorder', 'h1': 'Prix de gros : {n}', 'idx_title': 'Prix de gros pour restaurants | Soorder', 'idx_h1': 'Prix de gros pour restaurants',
          'desc': 'Prix HT des fournisseurs qui livrent les restaurants avec SoOrder à Genève et en Suisse romande, à jour en direct depuis leurs catalogues.',
+         'pdesc': '{n} : prix HT des fournisseurs qui livrent les restaurants avec SoOrder à Genève et en Suisse romande, à jour en direct depuis leurs catalogues.',
          'intro': 'Ces prix viennent directement des catalogues publics des fournisseurs sur SoOrder. Ils sont hors TVA, par unité de vente, et changent dès qu’un fournisseur modifie son prix. Les prix négociés propres à chaque restaurant n’apparaissent pas ici.',
          'loading': 'Chargement des prix…', 'others': 'Autres produits', 'home': 'Accueil', 'prices': 'Prix de gros',
          'cta': 'Commandez à ces prix chez tous vos fournisseurs, depuis une seule application.', 'start': 'Commencer'},
   'de': {'title': 'Grosshandelspreise: {n} für Restaurants | Soorder', 'h1': 'Grosshandelspreise: {n}', 'idx_title': 'Grosshandelspreise für Restaurants | Soorder', 'idx_h1': 'Grosshandelspreise für Restaurants',
          'desc': 'Preise exkl. MWST der Lieferanten, die Restaurants in Genf und der Westschweiz mit SoOrder beliefern, live aus ihren Katalogen.',
+         'pdesc': '{n}: Preise exkl. MWST der Lieferanten, die Restaurants in Genf und der Westschweiz mit SoOrder beliefern, live aus ihren Katalogen.',
          'intro': 'Diese Preise stammen direkt aus den öffentlichen Katalogen der Lieferanten auf SoOrder. Sie verstehen sich exkl. MWST pro Verkaufseinheit und ändern sich, sobald ein Lieferant seinen Preis anpasst. Ausgehandelte Preise einzelner Restaurants erscheinen hier nicht.',
          'loading': 'Preise werden geladen…', 'others': 'Weitere Produkte', 'home': 'Startseite', 'prices': 'Grosshandelspreise',
          'cta': 'Bestellen Sie zu diesen Preisen bei all Ihren Lieferanten, in einer einzigen App.', 'start': 'Loslegen'},
   'it': {'title': 'Prezzi all’ingrosso: {n} per ristoranti | Soorder', 'h1': 'Prezzi all’ingrosso: {n}', 'idx_title': 'Prezzi all’ingrosso per ristoranti | Soorder', 'idx_h1': 'Prezzi all’ingrosso per ristoranti',
          'desc': 'Prezzi IVA esclusa dei fornitori che riforniscono i ristoranti con SoOrder a Ginevra e nella Svizzera romanda, aggiornati in diretta dai loro cataloghi.',
+         'pdesc': '{n}: prezzi IVA esclusa dei fornitori che riforniscono i ristoranti con SoOrder a Ginevra e nella Svizzera romanda, aggiornati in diretta dai loro cataloghi.',
          'intro': 'Questi prezzi vengono direttamente dai cataloghi pubblici dei fornitori su SoOrder. Sono IVA esclusa, per unità di vendita, e cambiano appena un fornitore modifica il suo prezzo. I prezzi negoziati propri di ogni ristorante non appaiono qui.',
          'loading': 'Caricamento dei prezzi…', 'others': 'Altri prodotti', 'home': 'Home', 'prices': 'Prezzi all’ingrosso',
-         'cta': 'Ordina a questi prezzi da tutti i tuoi fornitori, da un’unica app.', 'start': 'Inizia'},
+         'cta': 'Ordinate a questi prezzi da tutti i vostri fornitori, da un’unica app.', 'start': 'Iniziare'},
   'en': {'title': 'Wholesale prices: {n} for restaurants | Soorder', 'h1': 'Wholesale prices: {n}', 'idx_title': 'Wholesale prices for restaurants | Soorder', 'idx_h1': 'Wholesale prices for restaurants',
          'desc': 'Prices excluding VAT from suppliers delivering to restaurants with SoOrder in Geneva and French-speaking Switzerland, live from their catalogues.',
+         'pdesc': '{n}: prices excluding VAT from suppliers delivering to restaurants with SoOrder in Geneva and French-speaking Switzerland, live from their catalogues.',
          'intro': 'These prices come straight from the suppliers’ public catalogues on SoOrder. They exclude VAT, are per sales unit, and change as soon as a supplier updates a price. Prices negotiated by individual restaurants are not shown here.',
          'loading': 'Loading prices…', 'others': 'Other products', 'home': 'Home', 'prices': 'Wholesale prices',
          'cta': 'Order at these prices from all your suppliers, in a single app.', 'start': 'Get started'},
@@ -59,7 +64,7 @@ STYLE = """
 .pr-sum div{border:1px solid #e7e9e8;border-radius:16px;padding:14px 16px}.pr-sum b{display:block;font-size:24px;font-weight:800}.pr-sum span{font-size:13px;color:#5f6661}
 .pr-table{width:100%;border-collapse:collapse;font-size:15px}.pr-table th{text-align:left;font-size:13px;color:#5f6661;font-weight:600;padding:10px 8px;border-bottom:1px solid #e7e9e8}
 .pr-table td{padding:12px 8px;border-bottom:1px solid #f0f2f1;vertical-align:top}.pr-table td.num{text-align:right;white-space:nowrap;font-weight:700}
-.pr-table a{text-decoration:underline}.pr-note{font-size:13px;color:#5f6661;margin-top:12px}
+.pr-table a{text-decoration:underline}.pr-note{font-size:13px;line-height:1.6;color:#5f6661;margin-top:12px;max-width:760px}
 .seo-links{margin-top:48px;padding-top:32px;border-top:1px solid #e7e9e8}.seo-links h2{margin:0 0 14px;font-size:20px;font-weight:800}
 .seo-links ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}.seo-links a{display:inline-block;padding:8px 14px;border:1px solid #e7e9e8;border-radius:999px;font-size:14px;font-weight:600;color:#3d4440}
 .crumbs{font-size:14px;color:#5f6661;margin-top:24px}.crumbs a{color:#5f6661;text-decoration:underline}
@@ -67,8 +72,14 @@ STYLE = """
 """
 e = lambda s: html.escape(s, quote=True)
 
+def _style_end(h):
+  """Où ajouter les styles propres à la page : après les styles communs (ils doivent pouvoir les préciser),
+  avant le bloc des petits écrans qui garde le dernier mot. Le premier <style> de la page ne contient que la police."""
+  i = h.find('/* petits ecrans */')
+  return i if i >= 0 else h.rindex('</style>', 0, h.index('</head>'))
+
 def head(title, desc, url):
-  h = HEAD.replace('</style>', STYLE + '</style>', 1)
+  i = _style_end(HEAD); h = HEAD[:i] + STYLE + HEAD[i:]
   h = re.sub(r'<title>.*?</title>', f'<title>{e(title)}</title>', h, count=1)
   h = re.sub(r'(<meta (?:name|property)="(?:description|og:description|twitter:description)" content=")[^"]*"', lambda m: m.group(1) + e(desc) + '"', h)
   h = re.sub(r'(<meta (?:property|name)="(?:og:title|twitter:title)" content=")[^"]*"', lambda m: m.group(1) + e(title) + '"', h)
@@ -87,7 +98,7 @@ for L, i in (('fr', 2), ('de', 3), ('it', 4), ('en', 5)):
   links = ''.join(f'<li><a href="{pre}/prix-fournisseurs/{p[0]}">{e(p[i])}</a></li>' for p in PRODUCTS)
   for p in PRODUCTS:
     name = p[i]; url = f'{SITE}{pre}/prix-fournisseurs/{p[0]}'
-    out = head(t['title'].format(n=name), t['desc'], url)
+    out = head(t['title'].format(n=name), t['pdesc'].format(n=name), url)
     out += '<body>\n<div class="s">\n<section class="pg">\n<div class="wrap">\n' + NAV + '\n'
     out += f'<div class="crumbs"><a href="{pre}/">{t["home"]}</a> / <a href="{pre}/prix-fournisseurs/">{t["prices"]}</a> / {e(name)}</div>\n'
     out += f'<div class="pg-head">\n<h1>{e(t["h1"].format(n=name))}</h1>\n<p>{e(t["desc"])}</p>\n</div>\n'
@@ -105,7 +116,8 @@ for L, i in (('fr', 2), ('de', 3), ('it', 4), ('en', 5)):
   write(os.path.join(base_dir, 'index.html'), out); urls.append(f'{pre}/prix-fournisseurs/')
 
 sm_path = os.path.join(ROOT, 'sitemap.xml'); sm = open(sm_path, encoding='utf-8').read()
+old = dict(re.findall(r'<url><loc>([^<]+)</loc><lastmod>([^<]+)</lastmod></url>', sm))
 sm = re.sub(r'\s*<url><loc>https://soorder\.ch(/(de|it|en))?/prix-fournisseurs/[^<]*</loc><lastmod>[^<]+</lastmod></url>', '', sm)
-sm = sm.replace('</urlset>', ''.join(f'  <url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod></url>\n' for u in urls) + '</urlset>')
+sm = sm.replace('</urlset>', ''.join(f'  <url><loc>{SITE}{u}</loc><lastmod>{old.get(SITE + u, TODAY)}</lastmod></url>\n' for u in urls) + '</urlset>')
 open(sm_path, 'w', encoding='utf-8').write(sm)
 print(len(urls), 'pages de prix')

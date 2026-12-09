@@ -48,7 +48,7 @@ def menu(path_for, cur):
 # Textes dans les scripts de l'accueil (animation « comment ça marche »)
 SCRIPT = {
  'Créez votre compte': ('Crie a sua conta', 'Cree su cuenta'), 'Nom de l’établissement': ('Nome do estabelecimento', 'Nombre del establecimiento'),
- 'Type d’activité': ('Tipo de atividade', 'Tipo de actividad'), 'Adresse email': ('Endereço de e-mail', 'Dirección de e-mail'), 'Compte créé': ('Conta criada', 'Cuenta creada'),
+ 'Type d’activité': ('Tipo de atividade', 'Tipo de actividad'), 'Adresse e-mail': ('Endereço de e-mail', 'Dirección de e-mail'), 'Compte créé': ('Conta criada', 'Cuenta creada'),
  'Retrouvez vos fournisseurs': ('Encontre os seus fornecedores', 'Encuentre a sus proveedores'), 'Parcourez les catalogues': ('Percorra os catálogos', 'Recorra los catálogos'),
  'Filtrez par catégorie': ('Filtre por categoria', 'Filtre por categoría'), 'Ajoutez un fournisseur': ('Adicione um fornecedor', 'Añada un proveedor'),
  'Commandez et suivez': ('Encomende e acompanhe', 'Pida y siga'), 'Préparez votre panier': ('Prepare o seu carrinho', 'Prepare su carrito'),
@@ -79,7 +79,7 @@ for path in PTES:
     h = re.sub(r'(href="/modeles/[a-z-]+)-' + l + r'\.(pdf|xlsx)"', r'\1-fr.\2"', h)  # pas de modèle dans cette langue : version française
     h = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n?', '', h)
     h = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url_of(path, l)}">', h, count=1)
-    h = h.replace('</head>', alternates(path) + '</head>', 1)
+    if 'rel="alternate" hreflang=' in src: h = h.replace('</head>', alternates(path) + '</head>', 1)  # la page « merci » n'en a pas
     h = re.sub(r'<div class="lang-menu">.*?</div>', lambda m: menu(lambda x: url_of(path, x)[len(SITE):] if (x in ('fr', 'pt', 'es') or os.path.exists(file_of(path, x))) else ('/' + x + '/'), l), h, count=1, flags=re.S)
     h = re.sub(r'(<details class="lang"><summary[^>]*>.*?<span>)[A-Z]{2}(</span>)', lambda m: m.group(1) + l.upper() + m.group(2), h, count=1, flags=re.S)
     os.makedirs(os.path.dirname(file_of(path, l)), exist_ok=True)

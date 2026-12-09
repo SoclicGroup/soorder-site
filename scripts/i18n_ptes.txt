@@ -28,7 +28,7 @@ Produits laitiers|Laticínios|Lácteos
 Emballages|Embalagens|Envases
 Boulangerie|Padaria|Panadería
 Fini les appels.|Acabaram-se os telefonemas.|Se acabaron las llamadas.
-Fini les emails perdus.|Acabaram-se os e-mails perdidos.|Se acabaron los e-mails perdidos.
+Fini les e-mails perdus.|Acabaram-se os e-mails perdidos.|Se acabaron los e-mails perdidos.
 Soorder remplace le téléphone, les messages et les bons de commande papier par une seule application, pensée pour aller vite même en plein service.|A Soorder substitui o telefone, as mensagens e as notas de encomenda em papel por uma só aplicação, pensada para ser rápida mesmo em pleno serviço.|Soorder sustituye el teléfono, los mensajes y las notas de pedido en papel por una sola aplicación, pensada para ir rápido incluso en pleno servicio.
 Comment ça marche|Como funciona|Cómo funciona
 Lecture|Reproduzir|Reproducir
@@ -40,10 +40,11 @@ Bienvenue sur Soorder|Bem-vindo à Soorder|Bienvenido a Soorder
 Votre espace est prêt en quelques minutes|O seu espaço fica pronto em poucos minutos|Su espacio está listo en pocos minutos
 Nom de l'établissement|Nome do estabelecimento|Nombre del establecimiento
 Mon restaurant|O meu restaurante|Mi restaurante
+contact@monresto.ch|contacto@omeurestaurante.ch|contacto@mirestaurante.ch
 Restaurant|Restaurante|Restaurante
 Bar|Bar|Bar
 Hôtel|Hotel|Hotel
-Adresse email|Endereço de e-mail|Dirección de e-mail
+Adresse e-mail|Endereço de e-mail|Dirección de e-mail
 Créer mon compte|Criar a minha conta|Crear mi cuenta
 Compte créé|Conta criada|Cuenta creada
 ÉTAPE 2 SUR 3|PASSO 2 DE 3|PASO 2 DE 3
@@ -150,7 +151,7 @@ Nom et prénom|Nome e apelido|Nombre y apellidos
 Jean Dupont|João Silva|Juan García
 Établissement|Estabelecimento|Establecimiento
 Nom de votre établissement|Nome do seu estabelecimento|Nombre de su establecimiento
-Email|E-mail|E-mail
+E-mail|E-mail|E-mail
 Téléphone|Telefone|Teléfono
 Vous êtes|Você é|Usted es
 Restaurateur|Restaurante|Restaurante
@@ -264,8 +265,8 @@ Nouvelle commande reçue|Nova encomenda recebida|Nuevo pedido recibido
 Un restaurateur vient de commander|Um restaurante acabou de encomendar|Un restaurante acaba de hacer un pedido
 Moins d’administratif.|Menos burocracia.|Menos papeleo.
 Plus de ventes.|Mais vendas.|Más ventas.
-Les commandes par téléphone, SMS et email se perdent et coûtent du temps à vos équipes. Avec Soorder, tout arrive au même endroit.|As encomendas por telefone, SMS e e-mail perdem-se e custam tempo às suas equipas. Com a Soorder, tudo chega ao mesmo sítio.|Los pedidos por teléfono, SMS y e-mail se pierden y le cuestan tiempo a sus equipos. Con Soorder, todo llega al mismo sitio.
-Des commandes dispersées entre appels, SMS et emails|Encomendas espalhadas entre chamadas, SMS e e-mails|Pedidos dispersos entre llamadas, SMS y e-mails
+Les commandes par téléphone, SMS et e-mail se perdent et coûtent du temps à vos équipes. Avec Soorder, tout arrive au même endroit.|As encomendas por telefone, SMS e e-mail perdem-se e custam tempo às suas equipas. Com a Soorder, tudo chega ao mesmo sítio.|Los pedidos por teléfono, SMS y e-mail se pierden y le cuestan tiempo a sus equipos. Con Soorder, todo llega al mismo sitio.
+Des commandes dispersées entre appels, SMS et e-mails|Encomendas espalhadas entre chamadas, SMS e e-mails|Pedidos dispersos entre llamadas, SMS y e-mails
 Des erreurs de saisie et des oublis|Erros de introdução e esquecimentos|Errores al copiar y olvidos
 Des tournées difficiles à organiser|Rotas de entrega difíceis de organizar|Rutas de reparto difíciles de organizar
 Peu de visibilité auprès de nouveaux restaurants|Pouca visibilidade junto de novos restaurantes|Poca visibilidad ante nuevos restaurantes
@@ -404,3 +405,10 @@ L’application Soorder arrive bientôt sur iPhone (App Store) et sur Android (G
 Tout l’essentiel est inclus.|Tudo o essencial incluído.|Todo lo esencial incluido.
 Prix de lancement garanti 24 mois, puis CHF 99 / mois. Application livreur : CHF 15 / mois par livreur. Options Pro+ (CHF 39) et CRM (CHF 49).|Preço de lançamento garantido durante 24 meses, depois CHF 99 / mês. App do estafeta: CHF 15 / mês por estafeta. Opções Pro+ (CHF 39) e CRM (CHF 49).|Precio de lanzamiento garantizado 24 meses, después CHF 99 / mes. App de reparto: CHF 15 / mes por repartidor. Opciones Pro+ (CHF 39) y CRM (CHF 49).
 Option Pro+ pour mieux maîtriser vos achats : CHF 19 / mois.|Opção Pro+ para controlar melhor as suas compras: CHF 19 / mês.|Opción Pro+ para controlar mejor sus compras: CHF 19 / mes.
+# Essai gratuit de 14 jours, bouton Connexion (décembre 2026)
+Connexion|Entrar|Iniciar sesión
+Essai gratuit|Teste grátis|Prueba gratis
+Essai gratuit de 14 jours, sans engagement.|Teste grátis de 14 dias, sem compromisso.|Prueba gratuita de 14 días, sin permanencia.
+Et aussi|E também|Y también
+14 jours gratuits, aucun débit avant la fin de l’essai|14 dias grátis, sem cobrança até ao fim do teste|14 días gratis, sin cargo hasta el final de la prueba
+Essayer 14 jours gratuits|Experimentar 14 dias grátis|Prueba 14 días gratis

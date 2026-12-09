@@ -1,0 +1,5 @@
+# GitHub Pages : les outils de génération et la notice du dépôt ne font pas partie du site publié.
+exclude:
+  - scripts
+  - README.md
+  - node_modules

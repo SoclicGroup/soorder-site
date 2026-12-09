@@ -259,7 +259,7 @@ NL = {
         'invalide': 'Cette adresse e-mail ne semble pas valide.', 'erreur': 'L’inscription n’a pas fonctionné. Réessayez dans un moment.',
         'small': 'Une lettre par mois au plus. Désinscription en un clic depuis chaque e-mail. Votre adresse sert uniquement à cette lettre.', 'priv': 'Protection des données'},
  'de': {'h': 'Der Monatsbrief für Restaurants', 'p': 'Einmal im Monat: Saisonprodukte, Neuheiten der Lieferanten auf SoOrder und die wichtigen Termine für die Gastronomie.',
-        'email': 'Ihre E-Mail-Adresse', 'lang': 'Sprache', 'btn': 'Anmelden', 'ok': 'Danke. Bestätigen Sie Ihre Anmeldung mit dem Link, den wir Ihnen soeben per E-Mail geschickt haben.',
+        'email': 'Ihre E-Mail-Adresse', 'lang': 'Sprache', 'btn': 'Abonnieren', 'ok': 'Danke. Bestätigen Sie Ihre Anmeldung mit dem Link, den wir Ihnen soeben per E-Mail geschickt haben.',
         'invalide': 'Diese E-Mail-Adresse scheint nicht gültig zu sein.', 'erreur': 'Die Anmeldung hat nicht funktioniert. Versuchen Sie es in einem Moment noch einmal.',
         'small': 'Höchstens ein Brief pro Monat. Abmeldung mit einem Klick in jeder E-Mail. Ihre Adresse wird nur für diesen Brief verwendet.', 'priv': 'Datenschutz'},
  'it': {'h': 'La lettera del mese per i ristoratori', 'p': 'Una volta al mese: i prodotti di stagione, le novità dei fornitori su SoOrder e le date che contano per la ristorazione.',
@@ -308,28 +308,30 @@ NL_PAGE = {
         'foot': 'Monthly letter'},
 }
 
-NL_CSS = ('.nl-sec{padding:56px 20px}.nl-box{box-sizing:border-box;max-width:980px;margin:0 auto;padding:34px 28px;border:1px solid #d5ece0;border-radius:20px;background:#f3fbf7}'
-          '.nl-box h2{margin:0 0 8px;font-size:24px;font-weight:800;line-height:1.25}.nl-box>p{margin:0 0 18px;font-size:16px;line-height:1.6;color:#3d4440;max-width:680px}'
+NL_CSS = ('.nl-sec{padding:56px 40px}.nl-box{box-sizing:border-box;max-width:1240px;margin:0 auto;padding:36px 40px;border:1px solid #d5ece0;border-radius:24px;background:#f3fbf7;'
+          'display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:22px 56px;align-items:center}'
+          '.nl-box h2{margin:0 0 8px;font-size:24px;font-weight:800;line-height:1.25}.nl-txt p{margin:0;font-size:16px;line-height:1.6;color:#3d4440;max-width:520px}'
           '.nl-form{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin:0}.nl-form label{display:block;font-size:14px;font-weight:600;margin:0 0 5px}'
           '.nl-form input[type=email],.nl-form select{box-sizing:border-box;height:48px;border:1.5px solid #b9c2bd;border-radius:12px;padding:0 14px;font:inherit;font-size:16px;background:#fff;color:#000}'
-          '.nl-form input[type=email]{width:320px;max-width:100%}.nl-form button{border:0;cursor:pointer;min-height:48px;font:inherit;font-weight:700}.nl-form button:disabled{opacity:.6;cursor:default}'
+          '.nl-form>div:first-child{flex:1 1 160px;min-width:0}.nl-form input[type=email]{width:100%}.nl-form button{border:0;cursor:pointer;min-height:48px;font:inherit;font-weight:700}.nl-form button:disabled{opacity:.6;cursor:default}'
           '.nl-hp{display:none!important}.nl-msgs p{margin:14px 0 0;font-weight:600;font-size:16px}.nl-msgs p[hidden]{display:none}'
-          '.nl-small{font-size:13px!important;color:#5f6661!important;margin:12px 0 0!important}.nl-small a{color:inherit;text-decoration:underline}'
+          '.nl-small{font-size:13px!important;line-height:1.55;color:#5f6661!important;margin:12px 0 0!important}.nl-small a{color:inherit;text-decoration:underline}'
           '.nl-status{margin:0 0 30px;padding:18px 22px;border-radius:16px;background:#e6f9f0;font-size:17px;font-weight:600;max-width:760px}.nl-status p{margin:0}.nl-status p[hidden]{display:none}'
-          '@media (max-width:600px){.nl-box{padding:24px 18px}.nl-form>div,.nl-form input[type=email],.nl-form select,.nl-form button{width:100%}}')
+          '@media (max-width:1180px){.nl-box{grid-template-columns:minmax(0,1fr)}.nl-txt p{max-width:680px}}'
+          '@media (max-width:640px){.nl-sec{padding:40px 20px}.nl-box{padding:24px 18px}.nl-form>div,.nl-form select,.nl-form button{width:100%;flex:0 0 100%}}')
 
 def nl_box(l, src, priv_href, uid='nl'):
   """Bloc d'inscription (texte dans la langue l). src : provenance notée avec l'inscription."""
   t = NL[l]
   opts = ''.join(f'<option value="{k}"{" selected" if k == l else ""}>{v}</option>' for k, v in NL_LANGS)
-  return (f'<div class="nl-box"><h2 id="{uid}-h">{t["h"]}</h2><p>{t["p"]}</p>'
-          f'<form class="nl-form" data-src="{src}" novalidate aria-labelledby="{uid}-h">'
+  return (f'<div class="nl-box"><div class="nl-txt"><h2 id="{uid}-h">{t["h"]}</h2><p>{t["p"]}</p></div>'
+          f'<div class="nl-act"><form class="nl-form" data-src="{src}" novalidate aria-labelledby="{uid}-h">'
           f'<div><label for="{uid}-e">{t["email"]}</label><input id="{uid}-e" type="email" name="email" autocomplete="email" required maxlength="200"></div>'
           f'<div><label for="{uid}-l">{t["lang"]}</label><select id="{uid}-l" name="lang">{opts}</select></div>'
           f'<div class="nl-hp" aria-hidden="true"><label for="{uid}-w">Website</label><input id="{uid}-w" type="text" name="website" tabindex="-1" autocomplete="off"></div>'
           f'<div><button type="submit" class="btn-black">{t["btn"]}</button></div></form>'
           f'<div class="nl-msgs" aria-live="polite"><p data-k="ok" hidden>{t["ok"]}</p><p data-k="invalide" hidden>{t["invalide"]}</p><p data-k="erreur" hidden>{t["erreur"]}</p></div>'
-          f'<p class="nl-small">{t["small"]} <a href="{priv_href}">{t["priv"]}</a></p></div>')
+          f'<p class="nl-small">{t["small"]} <a href="{priv_href}">{t["priv"]}</a></p></div></div>')
 
 # --- Centre d'aide : une page pas à pas par fonction (étapes vérifiées dans le code de pro.soorder.ch et de l'app au 03.12.2026) ---
 # Captures : assets/aide/<nom>_<langue>.webp, prises sur les apps avec des données de démonstration.

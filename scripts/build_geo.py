@@ -202,6 +202,20 @@ for f in PAGES:
   if s != o: wr(f, s)
 print('annuaire :', len(sup), 'fournisseurs publics,', hidden, 'pages de ville sans fournisseur hors de Google')
 
+# --- 1 bis. Pages « prix de gros » : hors de Google tant qu'aucun fournisseur public n'affiche de prix pour le produit ---
+# (une page « Aucun prix publié pour ce produit » n'a rien à faire dans les résultats ; elle y revient seule dès qu'un prix existe)
+priced = [norm(p.get('name')) for v in (vit or {}).values() for p in (v.get('products') or []) if p.get('price') is not None]
+pr_hidden = pr_total = 0
+for f in PAGES:
+  if '/prix-fournisseurs/' not in f.replace(os.sep, '/'): continue
+  s = o = rd(f); pr_total += 1
+  m = re.search(r'<div id="prices" data-terms="([^"]*)"', s)
+  ok = any(norm(html.unescape(t)) in n for t in m.group(1).split('|') if t for n in priced) if m else bool(priced)
+  s = set_robots(s, 'index, follow' if ok else 'noindex, follow')
+  if not ok: pr_hidden += 1
+  if s != o: wr(f, s)
+print('prix de gros :', pr_total - pr_hidden, 'pages avec des prix,', pr_hidden, 'sans prix hors de Google')
+
 # --- 2. Réponses courtes : données structurées ---
 HOME = {'fr': 'Accueil', 'de': 'Startseite', 'it': 'Home', 'en': 'Home'}
 for f in PAGES:
@@ -279,32 +293,7 @@ for pre in ('', 'de', 'it', 'en', 'pt', 'es'):
     if s != o: wr(f, s); k += 1
 print('lettre mensuelle :', k, 'pages')
 
-# --- 3. Pied de page : liens ajoutés à la colonne Aide ---
-FOOTL = [('/questions-restaurateurs', ('Questions des restaurateurs', 'Fragen der Restaurants', 'Domande dei ristoratori', 'Restaurant questions')),
-         ('/integrations', ('Intégrations et API', 'Integrationen und API', 'Integrazioni e API', 'Integrations and API')),
-         ('/reponses', ('Réponses courtes', 'Kurze Antworten', 'Risposte brevi', 'Short answers')),
-         ('/guide-excel', ('Guide Excel', 'Excel-Leitfaden', 'Guida Excel', 'Excel guide')),
-         ('/calendrier-saison', ('Calendrier de saison', 'Saisonkalender', 'Calendario di stagione', 'Seasonal calendar')),
-         ('/calendrier-restauration', ('Calendrier des fêtes', 'Kalender der Feiertage', 'Calendario delle feste', 'Holiday calendar')),
-         ('/institutions', ('Institutions', 'Institutionen', 'Istituzioni', 'Institutions')),
-         ('/livreurs', ('App livreur', 'Fahrer-App', 'App autisti', 'Driver app')),
-         ('/application', ('Application', 'App', 'App', 'App')),
-         ('/avant-apres', ('Avant et après', 'Vorher und nachher', 'Prima e dopo', 'Before and after')),
-         ('/lettre', ('Lettre mensuelle', 'Monatsbrief', 'Lettera mensile', 'Monthly letter')),
-         ('/aide', ('Centre d’aide', 'Hilfe-Center', 'Centro assistenza', 'Help centre'))]
-LIX = {'fr': 0, 'de': 1, 'it': 2, 'en': 3}
-n = 0
-for f in PAGES:
-  s = rd(f); l = lang_of(f)
-  if re.search(r'<html lang="(pt|es)', s): continue  # pages portugaises et espagnoles : pied de page traduit par build_ptes.py
-  m = re.search(r'<li><a href="(/(?:de|it|en)?/?ia)">[^<]*</a></li>', s)
-  if not m: continue
-  end = s.index('</ul>', m.end())
-  p2 = '' if m.group(1) == '/ia' else m.group(1)[:-3]
-  seg = s[m.start():end]
-  add = ''.join(f'<li><a href="{p2}{path}">{labels[LIX[l]]}</a></li>' for path, labels in FOOTL if f'href="{p2}{path}"' not in seg)
-  if add: wr(f, s[:end] + add + s[end:]); n += 1
-print('pied de page :', n, 'pages')
+# --- 3. Pied de page : construit en entier par scripts/build_coherence.py (liens, colonnes, six langues) ---
 
 # --- 4. Plan du site ---
 PAGES = [f for f in glob.glob(os.path.join(ROOT, '**', '*.html'), recursive=True) if '/scripts/' not in f.replace(os.sep, '/')]

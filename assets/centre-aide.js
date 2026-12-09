@@ -5,7 +5,7 @@
   var norm = function (s) { return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); };
   var cards = [].slice.call(document.querySelectorAll('.aide-card'));
   var groups = [].slice.call(document.querySelectorAll('.aide-group'));
-  var none = document.querySelector('.aide-none');
+  var none = document.querySelector('.ca-none');
   cards.forEach(function (c) { c._t = norm(c.textContent); });
   input.addEventListener('input', function () {
     var words = norm(input.value).split(/\s+/).filter(Boolean), n = 0;

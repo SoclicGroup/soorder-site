@@ -2,7 +2,7 @@
 
 > Soorder est une application B2B suisse qui connecte les restaurateurs à leurs fournisseurs du secteur food & drink. Les restaurateurs commandent auprès de tous leurs fournisseurs depuis une seule application ; les fournisseurs reçoivent et gèrent ces commandes en temps réel.
 
-Source : https://soorder.ch, mis à jour le 2026-12-05.
+Source : https://soorder.ch, mis à jour le 2026-12-09.
 
 
 ---
@@ -97,7 +97,7 @@ Tarif
 Un prix fixe chaque mois, quel que soit le nombre de fournisseurs et de commandes. Sans engagement.
 Restaurateurs
 ### Commandez plus vite
-CHF 29 / mois Sans engagement. Ou CHF 290 / an, 2 mois offerts Option Pro+ pour mieux maîtriser vos achats : CHF 19 / mois. Créer mon compte Inclus
+CHF 29 / mois 14 jours gratuits, aucun débit avant la fin de l’essai Essayer 14 jours gratuits Inclus
 - Tous vos fournisseurs dans une seule app
 
 - Commande en 3 clics
@@ -107,6 +107,7 @@ CHF 29 / mois Sans engagement. Ou CHF 290 / an, 2 mois offerts Option Pro+ pour 
 - Historique complet de vos achats
 
 - Application iPhone et Android, bientôt disponible
+Sans engagement. Ou CHF 290 / an, 2 mois offerts Option Pro+ pour mieux maîtriser vos achats : CHF 19 / mois.
 
 Questions fréquentes
 ## Questions de restaurateurs.
@@ -162,11 +163,11 @@ Nouvelle commande reçue Un restaurateur vient de commander
 Avant / après
 ## Moins d’administratif. Plus de ventes.
 
-Les commandes par téléphone, SMS et email se perdent et coûtent du temps à vos équipes. Avec Soorder, tout arrive au même endroit.
+Les commandes par téléphone, SMS et e-mail se perdent et coûtent du temps à vos équipes. Avec Soorder, tout arrive au même endroit.
 
 ### Sans Soorder
 
-- ✕ Des commandes dispersées entre appels, SMS et emails
+- ✕ Des commandes dispersées entre appels, SMS et e-mails
 
 - ✕ Des erreurs de saisie et des oublis
 
@@ -237,7 +238,7 @@ Tarif
 Un prix fixe chaque mois pour accéder à la plateforme, à vos outils de gestion et aux restaurateurs Soorder. Sans engagement.
 Fournisseurs
 ### Développez votre réseau
-CHF 59 / mois Sans engagement. Ou CHF 590 / an, 2 mois offerts Prix de lancement garanti 24 mois, puis CHF 99 / mois. Application livreur : CHF 15 / mois par livreur. Options Pro+ (CHF 39) et CRM (CHF 49). Devenir partenaire Inclus
+CHF 59 / mois 14 jours gratuits, aucun débit avant la fin de l’essai Essayer 14 jours gratuits Inclus
 - Commandes reçues en temps réel
 
 - Catalogue produits en ligne
@@ -247,6 +248,7 @@ CHF 59 / mois Sans engagement. Ou CHF 590 / an, 2 mois offerts Prix de lancement
 - Nouveaux clients restaurateurs
 
 - Visibilité boostée avec le Top Rank Soorder
+Sans engagement. Ou CHF 590 / an, 2 mois offerts Prix de lancement garanti 24 mois, puis CHF 99 / mois. Application livreur : CHF 15 / mois par livreur. Options Pro+ (CHF 39) et CRM (CHF 49).
 
 Questions fréquentes
 ## Questions de fournisseurs.
@@ -1095,7 +1097,7 @@ Demandez le catalogue avec les unités et les conditionnements, pas seulement un
 Gardez les fournisseurs qui vous conviennent et ajoutez-en un seul à la fois. Avec SoOrder, ils sont tous dans la même application, et votre fournisseur actuel peut vous y rejoindre sur invitation.
 
 ## Pour aller plus loin
-Fournisseurs pour restaurants à Genève Annuaire Choisir ses fournisseurs à Genève
+Fournisseurs pour restaurants à Genève Annuaire Conseils achats
 
 ## Autres questions
 Comment commander chez plusieurs fournisseurs depuis une seule application ? Comment arrêter de prendre les commandes par WhatsApp quand on est fournisseur ? Quel logiciel de prise de commande choisir pour un grossiste alimentaire en Suisse ? Comment envoyer automatiquement les commandes de ses clients dans Bexio ? Comment donner un prix différent à chaque client restaurant ? Comment relancer les restaurants qui ne paient pas leurs factures ? Comment éviter les erreurs de préparation de commandes dans un dépôt alimentaire ? Toutes les réponses

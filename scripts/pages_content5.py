@@ -227,7 +227,7 @@ GUIDE = {
            ('Come aggiorno i prezzi in seguito?', 'Reimportate lo stesso file: gli articoli con un riferimento già esistente vengono aggiornati, i nuovi aggiunti. Se il vostro gestionale lo consente, può anche aggiornare prezzi e scorte da solo tramite l’API.'),
            ('I miei prezzi sono IVA inclusa, cosa faccio?', 'SoOrder lavora con prezzi IVA esclusa, come le fatture tra professionisti. Dividete per 1.026 per gli alimenti, per 1.081 per alcolici e non alimentari, o aggiungete una colonna in Excel prima dell’importazione.'),
            ('E i clienti che ordinano ancora per telefono?', 'Inserite il loro ordine per loro in SoOrder, o incollate il loro messaggio WhatsApp: l’ordine si riempie con i vostri articoli. Passano all’app con i loro tempi.')],
-  'dl': 'Scarica il listino Excel', 'preview': 'Vedere il mio catalogo prima di iscrivermi', 'foot': 'Guida Excel'},
+  'dl': 'Scaricare il listino Excel', 'preview': 'Vedere il mio catalogo prima di iscrivermi', 'foot': 'Guida Excel'},
  'en': {'title': 'From Excel to SoOrder in one hour: the guide for suppliers', 'h1': 'From Excel to SoOrder in one hour',
   'desc': 'Step-by-step guide for suppliers who keep their price list in Excel: import the catalogue, set delivery and customer prices, and invite the first restaurants.',
   'intro': 'Your price list is in a spreadsheet? That is the best place to start. In one hour your catalogue is online and your first customers can order.',
