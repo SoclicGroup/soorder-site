@@ -11,6 +11,7 @@
   italien), entre CHF et le montant (toutes les langues). Un signe de ponctuation ou un montant ne commence plus une ligne.
   L'espace est le caractère U+00A0 lui-même : les scripts de traduction l'assimilent à une espace ordinaire (norm, \\s+).
   Les pages légales (CGU, confidentialité, mentions légales) ne sont pas concernées.
+- Titre de l'onglet : si le titre contient déjà « SoOrder », le suffixe « | SoOrder » est retiré.
 Pour ajouter un lien au pied de page : une ligne dans COLS ci-dessous, puis relancer la chaîne (voir README).
 À lancer après build_a11y.py, avant fix_meta.py."""
 import datetime, glob, os, re
@@ -201,5 +202,9 @@ for f in sorted(glob.glob(os.path.join(ROOT, '**', '*.html'), recursive=True)):
   if path not in LEGAL:
     t = typo(s, l)
     if t != s: s = t; nt += 1
+  # Titre de l'onglet : le nom une seule fois (« Démo de SoOrder | SoOrder » devient « Démo de SoOrder »)
+  m = re.search(r'<title>([^<]*)</title>', s)
+  if m and m.group(1).endswith(' | SoOrder') and 'SoOrder' in m.group(1)[:-len(' | SoOrder')]:
+    s = s[:m.start(1)] + m.group(1)[:-len(' | SoOrder')] + s[m.end(1):]
   if s != o: open(f, 'w', encoding='utf-8').write(s)
 print('pied de page et menu :', nf, 'pages mises à jour ; inscription fournisseur :', ns, 'pages ; typographie :', nt, 'pages')
