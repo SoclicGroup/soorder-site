@@ -1027,7 +1027,7 @@ Prix par client et remises par quantité, heure limite et minimum par zone de li
 
 ## Ce que fait SoOrder
 
-SoOrder couvre la commande, la préparation, la livraison et les factures, en français, allemand, italien et anglais, avec la TVA suisse. Les commandes peuvent partir dans Bexio ou dans votre logiciel par webhook ou par API. Un CRM est disponible en option pour vos commerciaux.
+SoOrder couvre la commande, la préparation, la livraison et les factures, en français, allemand, italien, anglais, portugais et espagnol, avec la TVA suisse. Les commandes peuvent partir dans Bexio ou dans votre logiciel par webhook ou par API. Un CRM est disponible en option pour vos commerciaux.
 
 ## Comment tester sans risque
 

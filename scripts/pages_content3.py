@@ -8,7 +8,7 @@ U3 = {
   'tools': [
     ('Affichette à imprimer', 'Une page A4 avec votre nom et un QR code qui ouvre l’inscription. À glisser avec une livraison ou à laisser au comptoir.'),
     ('Étiquettes QR', 'Une planche de 24 autocollants « Commandez chez nous sur soorder.ch », à coller sur vos bons de livraison et vos factures papier.'),
-    ('Bouton pour votre site', 'Un code à coller sur WordPress, Wix ou Squarespace, en quatre langues et trois couleurs. Il ouvre votre vitrine SoOrder, ou l’inscription si elle n’est pas publiée.'),
+    ('Bouton pour votre site', 'Un code à coller sur WordPress, Wix ou Squarespace, en six langues et trois couleurs. Il ouvre votre vitrine SoOrder, ou l’inscription si elle n’est pas publiée.'),
     ('Version sans script', 'Le même bouton en simple lien, pour votre signature d’e-mail et les sites qui n’acceptent pas de code.'),
     ('Catalogue PDF', 'Votre catalogue à imprimer ou à envoyer. Chaque page rappelle « Commandez sur soorder.ch » avec un QR code vers votre vitrine.'),
     ('Invitations en nombre', 'Collez la liste de vos clients : chacun reçoit une invitation à votre nom.'),
@@ -78,7 +78,7 @@ U3 = {
   'tools': [
     ('Aushang zum Ausdrucken', 'Eine A4-Seite mit Ihrem Namen und einem QR-Code, der die Anmeldung öffnet. Zur Lieferung legen oder an der Theke lassen.'),
     ('QR-Etiketten', 'Ein Bogen mit 24 Aufklebern «Bestellen Sie bei uns auf soorder.ch» für Ihre Lieferscheine und Papierrechnungen.'),
-    ('Button für Ihre Website', 'Ein Code für WordPress, Wix oder Squarespace, in vier Sprachen und drei Farben. Er öffnet Ihr SoOrder-Schaufenster oder die Anmeldung, falls es nicht veröffentlicht ist.'),
+    ('Button für Ihre Website', 'Ein Code für WordPress, Wix oder Squarespace, in sechs Sprachen und drei Farben. Er öffnet Ihr SoOrder-Schaufenster oder die Anmeldung, falls es nicht veröffentlicht ist.'),
     ('Version ohne Skript', 'Derselbe Button als einfacher Link, für Ihre E-Mail-Signatur und Websites, die keinen Code erlauben.'),
     ('Katalog als PDF', 'Ihr Katalog zum Drucken oder Versenden. Jede Seite erinnert an «Bestellen auf soorder.ch», mit QR-Code zu Ihrem Schaufenster.'),
     ('Einladungen in grosser Zahl', 'Fügen Sie die Liste Ihrer Kunden ein: Jeder erhält eine Einladung in Ihrem Namen.'),
@@ -148,7 +148,7 @@ U3 = {
   'tools': [
     ('Locandina da stampare', 'Una pagina A4 con il vostro nome e un codice QR che apre l’iscrizione. Da mettere con una consegna o lasciare al banco.'),
     ('Etichette QR', 'Un foglio di 24 adesivi «Ordinate da noi su soorder.ch», da applicare sulle bolle di consegna e sulle fatture cartacee.'),
-    ('Pulsante per il vostro sito', 'Un codice da incollare su WordPress, Wix o Squarespace, in quattro lingue e tre colori. Apre la vostra vetrina SoOrder, o l’iscrizione se non è pubblicata.'),
+    ('Pulsante per il vostro sito', 'Un codice da incollare su WordPress, Wix o Squarespace, in sei lingue e tre colori. Apre la vostra vetrina SoOrder, o l’iscrizione se non è pubblicata.'),
     ('Versione senza script', 'Lo stesso pulsante come semplice link, per la firma e-mail e i siti che non accettano codice.'),
     ('Catalogo PDF', 'Il vostro catalogo da stampare o inviare. Ogni pagina ricorda «Ordinate su soorder.ch» con un codice QR verso la vostra vetrina.'),
     ('Inviti in blocco', 'Incollate l’elenco dei vostri clienti: ognuno riceve un invito a vostro nome.'),
@@ -218,7 +218,7 @@ U3 = {
   'tools': [
     ('Printable poster', 'An A4 page with your name and a QR code that opens sign-up. Slip it in with a delivery or leave it on the counter.'),
     ('QR stickers', 'A sheet of 24 stickers saying “Order from us on soorder.ch”, for your delivery notes and paper invoices.'),
-    ('Button for your website', 'A code to paste into WordPress, Wix or Squarespace, in four languages and three colours. It opens your SoOrder storefront, or sign-up if it is not published.'),
+    ('Button for your website', 'A code to paste into WordPress, Wix or Squarespace, in six languages and three colours. It opens your SoOrder storefront, or sign-up if it is not published.'),
     ('Version without script', 'The same button as a plain link, for your email signature and websites that do not accept code.'),
     ('PDF catalogue', 'Your catalogue to print or send. Every page says “Order on soorder.ch” with a QR code to your storefront.'),
     ('Bulk invitations', 'Paste your customer list: each one gets an invitation in your name.'),
