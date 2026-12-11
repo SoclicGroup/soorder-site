@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pages principales en portugais (/pt/) et en espagnol (/es/), pour les restaurateurs et cuisiniers lusophones et hispanophones de Suisse.
+"""Toutes les pages en portugais (/pt/) et en espagnol (/es/), pour les restaurateurs et cuisiniers lusophones et hispanophones de Suisse.
 Textes : scripts/i18n_ptes.txt (français|portugais|espagnol). Les autres pages restent en français (ou en allemand, italien, anglais) :
 leurs liens depuis /pt/ et /es/ mènent vers la version française. Le menu des langues de toutes les pages propose aussi PT et ES.
 À lancer après build_native.py :  ... && python3 scripts/build_native.py && python3 scripts/build_ptes.py && python3 scripts/selfhost_fonts.py && ..."""
@@ -9,7 +9,15 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_i18n as B
 
 SITE = 'https://soorder.ch'
-PTES = ['/', '/restaurateurs', '/fournisseurs', '/comment-ca-marche', '/questions-restaurateurs', '/merci']
+# Toutes les pages qui existent en anglais (pages principales, guides, glossaire, pages par ville et par catégorie…)
+def _paths():
+  out = set()
+  for f in glob.glob(os.path.join(ROOT, 'en', '**', '*.html'), recursive=True):
+    rel = os.path.relpath(f, os.path.join(ROOT, 'en')).replace(os.sep, '/')[:-5]
+    p = '/' if rel == 'index' else '/' + (rel[:-5] if rel.endswith('/index') else rel)  # index d'un dossier : « /prix-fournisseurs/ »
+    if os.path.exists(file_of(p)): out.add(p)
+  return sorted(out | {'/', '/restaurateurs', '/fournisseurs', '/comment-ca-marche', '/questions-restaurateurs', '/merci'})
+PTES = None  # rempli après file_of
 NAMES = {'fr': ('fr', 'Français'), 'de': ('de-CH', 'Deutsch'), 'it': ('it-CH', 'Italiano'), 'en': ('en', 'English'), 'pt': ('pt', 'Português'), 'es': ('es', 'Español')}
 D = {'pt': {}, 'es': {}}
 for line in open(os.path.join(ROOT, 'scripts', 'i18n_ptes.txt'), encoding='utf-8'):
@@ -29,8 +37,9 @@ def tr_path(href, l):
 B.tr_path = tr_path
 
 def file_of(path, l='fr'):
-  rel = 'index' if path == '/' else path.strip('/')
+  rel = 'index' if path == '/' else path.strip('/') + ('/index' if path.endswith('/') else '')
   return os.path.join(ROOT, (l + '/') if l != 'fr' else '', rel + '.html')
+PTES = _paths()
 def url_of(path, l):
   if l == 'fr': return SITE + path
   return SITE + '/' + l + ('/' if path == '/' else path)
@@ -97,16 +106,16 @@ def path_of(f):
   rel = os.path.relpath(f, ROOT).replace(os.sep, '/')[:-5]
   m = re.match(r'^(de|it|en|pt|es)/(.*)$', rel)
   rel = m.group(2) if m else rel
-  return '/' if rel == 'index' else '/' + (rel[:-6] if rel.endswith('/index') else rel)
+  return '/' if rel == 'index' else '/' + (rel[:-5] if rel.endswith('/index') else rel)
 m2 = 0
 for f in glob.glob(os.path.join(ROOT, '**', '*.html'), recursive=True):
   if '/scripts/' in f.replace(os.sep, '/'): continue
   s = o = open(f, encoding='utf-8').read()
   p = path_of(f)
+  cur = os.path.relpath(f, ROOT).replace(os.sep, '/').split('/')[0]
   def add(m):
-    blk = m.group(0)
-    if 'lang="pt"' in blk: return blk
-    extra = ''.join(f'<a href="{url_of(p, x)[len(SITE):] if p in PTES else "/" + x + "/"}" lang="{x}">{NAMES[x][1]}</a>' for x in ('pt', 'es'))
+    blk = re.sub(r'<a href="[^"]*" lang="(?:pt|es)"[^>]*>[^<]*</a>', '', m.group(0))  # PT et ES refaits : page traduite si elle existe
+    extra = ''.join(f'<a href="{url_of(p, x)[len(SITE):] if p in PTES else "/" + x + "/"}" lang="{x}"{' aria-current="true"' if cur == x else ''}>{NAMES[x][1]}</a>' for x in ('pt', 'es'))
     return blk[:-len('</div>')] + extra + '</div>'
   s = re.sub(r'<div class="lang-menu">.*?</div>', add, s, count=1, flags=re.S)
   if p in PTES and 'hreflang="pt"' not in s and 'hreflang="fr"' in s:

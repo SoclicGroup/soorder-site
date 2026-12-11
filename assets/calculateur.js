@@ -3,7 +3,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var n = function (id) { var v = parseFloat(String($(id).value).replace(',', '.')); return isFinite(v) && v > 0 ? v : 0; };
   var lang = (document.documentElement.lang || 'fr').slice(0, 2);
-  var fmt = function (x, d) { return x.toLocaleString(lang === 'en' ? 'en-CH' : lang + '-CH', { maximumFractionDigits: d, minimumFractionDigits: d }); };
+  var fmt = function (x, d) { return x.toLocaleString({ en: 'en-CH', es: 'es-ES', pt: 'pt-PT' }[lang] || lang + '-CH', { maximumFractionDigits: d, minimumFractionDigits: d }); };
   function run() {
     var entry = n('c-orders') * n('c-min') * n('c-days') / 60 * 0.8;
     var remind = n('c-remind') * 0.75;

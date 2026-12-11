@@ -2,7 +2,7 @@
 
 > SoOrder est une application B2B suisse qui connecte les restaurateurs à leurs fournisseurs du secteur food & drink. Les restaurateurs commandent auprès de tous leurs fournisseurs depuis une seule application ; les fournisseurs reçoivent et gèrent ces commandes en temps réel.
 
-Source : https://soorder.ch, mis à jour le 2026-12-10.
+Source : https://soorder.ch, mis à jour le 2026-12-12.
 
 
 ---
@@ -214,6 +214,36 @@ Boostez votre visibilité et apparaissez en avant auprès des restaurateurs.
 
 Les restaurateurs de la plateforme peuvent vous découvrir et vous commander.
 
+Caisse et dépôt
+## Vendez au comptoir, gérez votre dépôt.
+
+Pour les fournisseurs qui ont un dépôt et reçoivent des clients sur place : une caisse complète et la gestion du stock, reliées à vos commandes et à vos factures.
+
+### Caisse du dépôt
+
+Article touché ou scanné, prix au poids, rendu de monnaie, ticket de caisse, paiement réparti entre espèces, carte et TWINT.
+
+### Clôture, X et Z
+
+Fond de caisse, espèces comptées, écart, entrées et sorties d’argent, chiffre par vendeur. Le X et le Z du mois de toutes vos factures, avec la TVA par taux.
+
+### Retours et remboursements
+
+Le client rapporte un article : avoir ou remboursement en un geste, note de crédit numérotée, article remis en stock.
+
+### Stock et entrée de marchandises
+
+On scanne, on tape la quantité, c’est en stock. Inventaire, pertes, dates limites et emplacements.
+
+### Plan du dépôt en 3D
+
+Votre entrepôt tel qu’il est, à modifier à la souris : racks, étagères, chambres froides, quais. Alertes et chemin de préparation.
+Option Pro+
+### App du dépôt
+
+Vos manutentionnaires préparent, réceptionnent et rangent avec leur téléphone ou un scanner Android, chacun avec son code.
+Option Pro+
+
 Comment ça marche
 ## Vendez sur SoOrder en 3 étapes.
 
@@ -248,7 +278,7 @@ CHF 59 / mois 14 jours gratuits, aucun débit avant la fin de l’essai Essayer 
 - Nouveaux clients restaurateurs
 
 - Factures avec QR-facture et bons de livraison
-Sans engagement. Ou CHF 590 / an, 2 mois offerts Prix de lancement garanti 24 mois, puis CHF 99 / mois. Application livreur : CHF 15 / mois par livreur. Options Pro+ (CHF 39), CRM (CHF 49) et Tendances du marché (CHF 29). Top Rank et outils marketing : à la carte, payés en crédits.
+Sans engagement. Ou CHF 590 / an, 2 mois offerts Prix de lancement garanti 24 mois, puis CHF 99 / mois. Application livreur : CHF 15 / mois par livreur. Options Pro+ (CHF 39), CRM (CHF 49) et Tendances du marché (CHF 29). Top Rank et outils marketing : à la carte, payés en crédits. Pro+ comprend le plan du dépôt en 3D, l’écran et l’app du dépôt, plusieurs dépôts et les analyses avancées.
 
 Questions fréquentes
 ## Questions de fournisseurs.

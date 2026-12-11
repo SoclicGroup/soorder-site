@@ -6,7 +6,7 @@
   var t = function (k) { var el = box.querySelector('[data-t="' + k + '"]'); return el ? el.textContent : k; };
   var esc = function (s) { var d = document.createElement('div'); d.textContent = s; return d.innerHTML; };
   var L = (document.documentElement.lang || 'fr').slice(0, 2);
-  var loc = { fr: 'fr-CH', de: 'de-CH', it: 'it-CH', en: 'en-GB' }[L] || 'fr-CH';
+  var loc = { fr: 'fr-CH', de: 'de-CH', it: 'it-CH', en: 'en-GB', es: 'es-ES', pt: 'pt-PT' }[L] || 'fr-CH';
   var price = function (s) {
     var c = s.replace(/chf|fr\.?|sfr|\s|'|’/gi, '');
     if (!/^\d+([.,]\d{1,3})?$/.test(c)) return null;

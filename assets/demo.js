@@ -45,7 +45,7 @@
     var total = render();
     var label = box.querySelector('.chip-d.on').textContent;
     var d = new Date(); d.setDate(d.getDate() + day);
-    var loc = { fr: 'fr-CH', de: 'de-CH', it: 'it-CH', en: 'en-GB' }[L] || 'fr-CH';
+    var loc = { fr: 'fr-CH', de: 'de-CH', it: 'it-CH', en: 'en-GB', es: 'es-ES', pt: 'pt-PT' }[L] || 'fr-CH';
     $('.ds-date').textContent = label + ', ' + d.toLocaleDateString(loc, { weekday: 'long', day: 'numeric', month: 'long' });
     var lines = '';
     prods.forEach(function (li, i) {
@@ -74,7 +74,7 @@
   if (v) {
     var base = v.getAttribute('data-base');
     var src = document.createElement('source'); src.src = base + '-' + L + '.mp4'; src.type = 'video/mp4';
-    var fb = document.createElement('source'); fb.src = base + '-fr.mp4'; fb.type = 'video/mp4';
+    var fb = document.createElement('source'); fb.src = base + (L === 'es' || L === 'pt' ? '-en' : '-fr') + '.mp4'; fb.type = 'video/mp4';
     v.appendChild(src); if (L !== 'fr') v.appendChild(fb);
   }
 

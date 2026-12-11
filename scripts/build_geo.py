@@ -25,7 +25,7 @@ text = lambda s: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', s))).
 norm = lambda s: unicodedata.normalize('NFD', str(s or '').lower()).encode('ascii', 'ignore').decode()
 def lang_of(f):
   rel = os.path.relpath(f, ROOT).replace(os.sep, '/')
-  return rel.split('/')[0] if rel.split('/')[0] in ('de', 'it', 'en') else 'fr'
+  return rel.split('/')[0] if rel.split('/')[0] in ('de', 'it', 'en', 'pt', 'es') else 'fr'
 def url_of(f):
   rel = os.path.relpath(f, ROOT).replace(os.sep, '/')[:-5]
   if rel == 'index': return SITE + '/'
@@ -46,7 +46,8 @@ except Exception:
   print('annuaire : copie locale utilisée (' + str(len(sup)) + ' fournisseurs)')
 
 VER = {'fr': ('Vérifié', 'Fournisseur vérifié', 'Entreprise inscrite au registre du commerce : '), 'de': ('Verifiziert', 'Verifizierter Lieferant', 'Im Handelsregister eingetragenes Unternehmen: '),
-       'it': ('Verificato', 'Fornitore verificato', 'Azienda iscritta al registro di commercio: '), 'en': ('Verified', 'Verified supplier', 'Company in the commercial register: ')}
+       'it': ('Verificato', 'Fornitore verificato', 'Azienda iscritta al registro di commercio: '), 'en': ('Verified', 'Verified supplier', 'Company in the commercial register: '),
+       'pt': ('Verificado', 'Fornecedor verificado', 'Empresa inscrita no registo comercial: '), 'es': ('Verificado', 'Proveedor verificado', 'Empresa inscrita en el registro mercantil: ')}
 VSVG = '<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#00a866"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 
 # --- 0. Vitrines des fournisseurs : une page indexable par fournisseur, soorder.ch/nom-du-fournisseur ---
@@ -154,7 +155,9 @@ PAGES = [f for f in glob.glob(os.path.join(ROOT, '**', '*.html'), recursive=True
 L = {'fr': {'zones': 'Livre : ', 'min': 'Minimum ', 'ht': ' HT', 'free': 'Livraison offerte dès ', 'cat': 'Voir le catalogue'},
      'de': {'zones': 'Liefert: ', 'min': 'Mindestbestellwert ', 'ht': ' exkl. MWST', 'free': 'Gratislieferung ab ', 'cat': 'Katalog ansehen'},
      'it': {'zones': 'Consegna: ', 'min': 'Minimo ', 'ht': ' IVA escl.', 'free': 'Consegna gratuita da ', 'cat': 'Vedere il catalogo'},
-     'en': {'zones': 'Delivers: ', 'min': 'Minimum ', 'ht': ' excl. VAT', 'free': 'Free delivery from ', 'cat': 'See the catalogue'}}
+     'en': {'zones': 'Delivers: ', 'min': 'Minimum ', 'ht': ' excl. VAT', 'free': 'Free delivery from ', 'cat': 'See the catalogue'},
+     'pt': {'zones': 'Entrega: ', 'min': 'Mínimo ', 'ht': ' sem IVA', 'free': 'Entrega grátis a partir de ', 'cat': 'Ver o catálogo'},
+     'es': {'zones': 'Entrega: ', 'min': 'Mínimo ', 'ht': ' sin IVA', 'free': 'Entrega gratuita desde ', 'cat': 'Ver el catálogo'}}
 
 def matches(s, cats, zone, npas, spec):
   if spec and spec not in (s.get('specs') or []): return False
@@ -171,7 +174,7 @@ def card(s, l):
   if s.get('zones'): meta.append(t['zones'] + e(', '.join(s['zones'])))
   if s.get('minOrder'): meta.append(t['min'] + f"CHF {float(s['minOrder']):.0f}" + t['ht'])
   if s.get('freeFrom'): meta.append(t['free'] + f"CHF {float(s['freeFrom']):.0f}" + t['ht'])
-  pre = '' if l == 'fr' else '/' + l
+  pre = '' if l in ('fr', 'pt', 'es') else '/' + l  # vitrines en 4 langues : page française depuis /pt/ et /es/
   href = f"{pre}/{e(s['slug'])}" if s.get('showcase') and s.get('slug') else None
   vb = f' <span class="vbadge" title="{VER[l][2].rstrip(" :")}">{VSVG}{VER[l][0]}</span>' if s.get('verified') else ''
   body = (f'<article class="dsup"><div class="dsup-cover"></div><div class="dsup-body"><div class="dsup-name"><span>{e(s.get("name"))}</span>{vb}</div>'
@@ -217,7 +220,7 @@ for f in PAGES:
 print('prix de gros :', pr_total - pr_hidden, 'pages avec des prix,', pr_hidden, 'sans prix hors de Google')
 
 # --- 2. Réponses courtes : données structurées ---
-HOME = {'fr': 'Accueil', 'de': 'Startseite', 'it': 'Home', 'en': 'Home'}
+HOME = {'fr': 'Accueil', 'de': 'Startseite', 'it': 'Home', 'en': 'Home', 'pt': 'Início', 'es': 'Inicio'}
 for f in PAGES:
   p = f.replace(os.sep, '/')
   if '/reponses/' not in p: continue
@@ -283,7 +286,7 @@ for pre in ('', 'de', 'it', 'en', 'pt', 'es'):
     f = os.path.join(ROOT, pre, name) if pre else os.path.join(ROOT, name)
     if not os.path.exists(f): continue
     s = o = rd(f); l = pre or 'fr'
-    priv = f'/{pre}/confidentialite' if pre in ('de', 'it', 'en') else '/confidentialite'
+    priv = f'/{pre}/confidentialite' if pre in ('de', 'it', 'en', 'pt', 'es') else '/confidentialite'
     blk = NLM[0] + f'<section class="nl-sec">{nl_box(l, src, priv, "nlh")}</section><script src="/assets/lettre.js" defer></script>' + NLM[1]
     if NLM[0] in s: s = re.sub(re.escape(NLM[0]) + '.*?' + re.escape(NLM[1]), lambda m: blk, s, count=1, flags=re.S)
     else: s = s.replace('<footer class="foot"', blk + '\n<footer class="foot"', 1)

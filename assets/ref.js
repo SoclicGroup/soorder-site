@@ -1,12 +1,12 @@
 /* Liens vers l'espace pro (pro.soorder.ch).
-   1. Langue : depuis une page en allemand, en italien ou en anglais, le lien porte lang=de, it ou en :
+   1. Langue : depuis une page en allemand, en italien, en anglais, en espagnol ou en portugais, le lien porte lang=de, it, en, es ou pt :
       l'inscription et la connexion s'ouvrent dans la langue que le visiteur lisait, même si son navigateur est dans une autre.
    2. Parrainage : soorder.ch/?ref=CODE garde le code 30 jours sur cet appareil et l'ajoute aux liens d'inscription,
       pour que le parrain ou l'ambassadeur soit bien crédité. */
 (function () {
   var PRO = 'https://pro.soorder.ch/', SIGNUP = PRO + '#/inscription';
   var lg = (document.documentElement.getAttribute('lang') || '').slice(0, 2).toLowerCase();
-  if (lg !== 'de' && lg !== 'it' && lg !== 'en') lg = '';
+  if (lg !== 'de' && lg !== 'it' && lg !== 'en' && lg !== 'es' && lg !== 'pt') lg = '';
 
   var KEY = 'soorder_ref', DAYS = 30, code = null;
   var m = location.search.match(/[?&]ref=([A-Za-z0-9]{6,12})(?:&|$)/);

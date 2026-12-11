@@ -9,7 +9,7 @@
   if (!/^[0-9a-f-]{36}$/.test(sid) || !/^https:\/\/(soorder\.ch|pro\.soorder\.ch)\//.test(url)) return;
   var lang = (me.getAttribute('data-lang') || 'fr').slice(0, 2);
   var style = me.getAttribute('data-style') || 'dark';
-  var TXT = { fr: ['Commander chez nous', 'sur SoOrder'], de: ['Bei uns bestellen', 'auf SoOrder'], it: ['Ordinate da noi', 'su SoOrder'], en: ['Order from us', 'on SoOrder'] }[lang] || ['Commander chez nous', 'sur SoOrder'];
+  var TXT = { fr: ['Commander chez nous', 'sur SoOrder'], de: ['Bei uns bestellen', 'auf SoOrder'], it: ['Ordinate da noi', 'su SoOrder'], en: ['Order from us', 'on SoOrder'], es: ['Pida con nosotros', 'en SoOrder'], pt: ['Encomende connosco', 'na SoOrder'] }[lang] || ['Commander chez nous', 'sur SoOrder'];
   var C = { dark: ['#0f1a14', '#ffffff', '#0f1a14'], green: ['#00d884', '#000000', '#00d884'], light: ['#ffffff', '#0f1a14', '#d7dbd8'] }[style] || ['#0f1a14', '#ffffff', '#0f1a14'];
   var a = document.createElement('a');
   a.href = url; a.target = '_blank'; a.rel = 'noopener';
