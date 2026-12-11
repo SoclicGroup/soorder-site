@@ -86,6 +86,7 @@ for path in PTES:
     h = tr_scripts(h, l)
     h = re.sub(r'<script type="application/ld\+json">.*?</script>\n?', '', h, flags=re.S)  # données structurées en français : refaites par build_ld
     h = re.sub(r'(href="/modeles/[a-z-]+)-' + l + r'\.(pdf|xlsx)"', r'\1-fr.\2"', h)  # pas de modèle dans cette langue : version française
+    h = re.sub(r'(src="/assets/aide/[a-z_]+)_' + l + r'\.webp"', r'\1_en.webp"', h)  # captures du centre d'aide : pas encore prises dans cette langue, version anglaise
     h = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n?', '', h)
     h = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url_of(path, l)}">', h, count=1)
     if 'rel="alternate" hreflang=' in src: h = h.replace('</head>', alternates(path) + '</head>', 1)  # la page « merci » n'en a pas
