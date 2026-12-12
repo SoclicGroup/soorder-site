@@ -260,4 +260,10 @@ VITRINE = {
  'en': {'title': '{n}: catalogue and online ordering for restaurants', 'desc': '{n} delivers to restaurants{c}. Catalogue, delivery terms and online ordering on SoOrder.', 'from': ' from {c}',
         'based': 'based in ', 'delivers': 'delivers to ', 'cutoff': 'Order before {t} for the next day', 'min': 'minimum ', 'free': 'free delivery from ', 'ht': ' excl. VAT',
         'order': 'Order on SoOrder', 'site': 'Website', 'sold': 'Sold per ', 'empty': 'Catalogue in preparation.', 'others': 'Category', 'list': 'Suppliers on SoOrder', 'dir': 'Supplier directory'},
+ 'pt': {'title': '{n}: catálogo e encomendas online para restaurantes', 'desc': '{n} entrega a restaurantes{c}. Catálogo, condições de entrega e encomendas online na SoOrder.', 'from': ' a partir de {c}',
+        'based': 'sediado em ', 'delivers': 'entrega em ', 'cutoff': 'Encomenda até às {t} para o dia seguinte', 'min': 'mínimo ', 'free': 'entrega grátis a partir de ', 'ht': ' sem IVA',
+        'order': 'Encomendar na SoOrder', 'site': 'Site', 'sold': 'Vendido ao ', 'empty': 'Catálogo em preparação.', 'others': 'Categoria', 'list': 'Fornecedores na SoOrder', 'dir': 'Diretório de fornecedores'},
+ 'es': {'title': '{n}: catálogo y pedidos en línea para restaurantes', 'desc': '{n} entrega a restaurantes{c}. Catálogo, condiciones de entrega y pedidos en línea en SoOrder.', 'from': ' desde {c}',
+        'based': 'con sede en ', 'delivers': 'entrega en ', 'cutoff': 'Pedido antes de las {t} para el día siguiente', 'min': 'mínimo ', 'free': 'entrega gratuita desde ', 'ht': ' sin IVA',
+        'order': 'Pedir en SoOrder', 'site': 'Sitio web', 'sold': 'Vendido por ', 'empty': 'Catálogo en preparación.', 'others': 'Categoría', 'list': 'Proveedores en SoOrder', 'dir': 'Directorio de proveedores'},
 }

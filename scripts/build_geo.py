@@ -70,14 +70,15 @@ else:
     wr(vp, json.dumps(vit, ensure_ascii=False, indent=1))
   except Exception:
     vit = json.loads(rd(vp)) if os.path.exists(vp) else {}
-RESERVED = {'de', 'it', 'en', 'assets', 'scripts', 'modeles', 'metiers', 'reponses', 'conseils', 'type-restaurant', 'fournisseurs-restaurants', 'prix-fournisseurs', 'vitrine', 'index', 'sitemap', 'robots', 'llms', 'glossaire', 'institutions', 'lettre', 'avant-apres', 'aide'}
+RESERVED = {'de', 'it', 'en', 'pt', 'es', 'assets', 'scripts', 'modeles', 'metiers', 'reponses', 'conseils', 'type-restaurant', 'fournisseurs-restaurants', 'prix-fournisseurs', 'vitrine', 'index', 'sitemap', 'robots', 'llms', 'glossaire', 'institutions', 'lettre', 'avant-apres', 'aide'}
 def vit_ok(slug):
   if not re.match(r'^[a-z0-9][a-z0-9-]{1,79}$', slug) or slug in RESERVED: return False
   f = os.path.join(ROOT, slug + '.html')
   return not os.path.exists(f) or MARK in rd(f)
 GEN_VIT = {slug for slug in vit if vit_ok(slug)}
 # Pages des fournisseurs qui ne sont plus publics : retirées
-for l in ('fr', 'de', 'it', 'en'):
+VLANGS = ('fr', 'de', 'it', 'en', 'pt', 'es')
+for l in VLANGS:
   d = ROOT if l == 'fr' else os.path.join(ROOT, l)
   for f in glob.glob(os.path.join(d, '*.html')):
     if os.path.basename(f)[:-5] not in GEN_VIT and MARK in rd(f)[:400]: os.remove(f)
@@ -124,7 +125,7 @@ def vit_ld(v, l, url):
   graph = [org, {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': VITRINE[l]['dir'], 'item': SITE + ('' if l == 'fr' else '/' + l) + '/annuaire'}, {'@type': 'ListItem', 'position': 2, 'name': v['name'], 'item': url}]}]
   if items: graph.append({'@type': 'ItemList', 'name': v['name'], 'itemListElement': items})
   return '<script type="application/ld+json" data-gen="geo">' + json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False).replace('</', '<\\/') + '</script>\n'
-for l in ('fr', 'de', 'it', 'en'):
+for l in VLANGS:
   tf = os.path.join(ROOT, 'vitrine.html') if l == 'fr' else os.path.join(ROOT, l, 'vitrine.html')
   tpl = rd(tf)
   # La page vitrine?f=… reste hors de Google : chaque fournisseur a sa propre page
@@ -143,13 +144,13 @@ for l in ('fr', 'de', 'it', 'en'):
     h = re.sub(r'(<meta property="og:url" content=")[^"]*"', rf'\g<1>{url}"', h, count=1)
     h = re.sub(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="index, follow">', h, count=1)
     h = re.sub(r'<link rel="(?:canonical|alternate)"[^>]*>\n?', '', h)
-    alts = ''.join(f'<link rel="alternate" hreflang="{k}" href="{SITE}{"" if k == "fr" else "/" + k}/{slug}">\n' for k in ('fr', 'de', 'it', 'en'))
+    alts = ''.join(f'<link rel="alternate" hreflang="{k}" href="{SITE}{"" if k == "fr" else "/" + k}/{slug}">\n' for k in VLANGS)
     h = h.replace('</head>', f'<link rel="canonical" href="{url}">\n{alts}<link rel="alternate" hreflang="x-default" href="{SITE}/{slug}">\n' + vit_ld(v, l, url) + '</head>', 1)
-    h = re.sub(r'(<div class="lang-menu">.*?</div>)', lambda m: re.sub(r'href="((?:/(?:de|it|en))?)/vitrine"', rf'href="\1/{slug}"', m.group(1)), h, count=1, flags=re.S)
+    h = re.sub(r'(<div class="(?:lang-menu|burger-langs)">.*?</div>)', lambda m: re.sub(r'href="((?:/(?:de|it|en|pt|es))?)/vitrine"', rf'href="\1/{slug}"', m.group(1)), h, flags=re.S)
     h = re.sub(r'<div id="v" aria-live="polite">.*?</div>\n', f'<div id="v" aria-live="polite" data-slug="{slug}">{vit_html(v, l)}</div>\n', h, count=1, flags=re.S)
     os.makedirs(os.path.dirname(os.path.join(ROOT, pre.strip('/'), slug + '.html')), exist_ok=True)
     wr(os.path.join(ROOT, pre.strip('/'), slug + '.html'), h)
-print('vitrines :', len(GEN_VIT), 'fournisseurs, 4 langues')
+print('vitrines :', len(GEN_VIT), 'fournisseurs, 6 langues')
 PAGES = [f for f in glob.glob(os.path.join(ROOT, '**', '*.html'), recursive=True) if '/scripts/' not in f.replace(os.sep, '/')]
 
 L = {'fr': {'zones': 'Livre : ', 'min': 'Minimum ', 'ht': ' HT', 'free': 'Livraison offerte dès ', 'cat': 'Voir le catalogue'},
@@ -174,7 +175,7 @@ def card(s, l):
   if s.get('zones'): meta.append(t['zones'] + e(', '.join(s['zones'])))
   if s.get('minOrder'): meta.append(t['min'] + f"CHF {float(s['minOrder']):.0f}" + t['ht'])
   if s.get('freeFrom'): meta.append(t['free'] + f"CHF {float(s['freeFrom']):.0f}" + t['ht'])
-  pre = '' if l in ('fr', 'pt', 'es') else '/' + l  # vitrines en 4 langues : page française depuis /pt/ et /es/
+  pre = '' if l == 'fr' else '/' + l
   href = f"{pre}/{e(s['slug'])}" if s.get('showcase') and s.get('slug') else None
   vb = f' <span class="vbadge" title="{VER[l][2].rstrip(" :")}">{VSVG}{VER[l][0]}</span>' if s.get('verified') else ''
   body = (f'<article class="dsup"><div class="dsup-cover"></div><div class="dsup-body"><div class="dsup-name"><span>{e(s.get("name"))}</span>{vb}</div>'
