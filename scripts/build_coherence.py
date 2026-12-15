@@ -70,6 +70,7 @@ COLS = [
     ('/mentions-legales', ('Mentions légales', 'Impressum', 'Note legali', 'Legal notice', 'Informação legal', 'Aviso legal')),
     ('/confidentialite', ('Politique de confidentialité', 'Datenschutz\u00aderklärung', 'Informativa sulla privacy', 'Privacy policy', 'Política de privacidade', 'Política de privacidad')),
     ('/cgu', ('CGU', 'AGB', 'Condizioni generali', 'Terms of use', 'Condições gerais', 'Condiciones generales')),
+    ('/suppression-compte', ('Supprimer mon compte', 'Mein Konto löschen', 'Eliminare il mio account', 'Delete my account', 'Eliminar a minha conta', 'Eliminar mi cuenta')),
   ])],
 ]
 

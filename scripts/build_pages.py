@@ -850,7 +850,7 @@ appld = {'@context': 'https://schema.org', '@type': 'MobileApplication', 'name':
 if LINKS.get('ios') or LINKS.get('android'): appld['downloadUrl'] = [x for x in (LINKS.get('ios'), LINKS.get('android')) if x]
 page('/application', ap('title') + ' | SoOrder', ap('desc'),
      f'<div class="pg-head"><h1>{ap("h1")}</h1><p>{ap("intro")}</p></div>\n'
-     f'<div class="app-cols">{col("resto_h", "resto")}{col("drv_h", "drv")}<div><h2>{ap("sup_h")}</h2><p style="margin:0;font-size:16px;line-height:1.7;color:#3d4440">{ap("sup")}</p></div></div>\n'
+     f'<div class="app-cols">{col("resto_h", "resto")}{col("drv_h", "drv")}{col("sup_h", "sup")}</div>\n'
      f'<div class="hiw-shots" style="margin-top:30px"><figure><img src="/assets/ecrans/app-catalogue.webp" alt="" loading="lazy" width="780" height="1560"></figure><figure><img src="/assets/ecrans/app-panier.webp" alt="" loading="lazy" width="780" height="1560"></figure></div>\n'
      f'<h2 class="ty-sub">{ap("dl_h")}</h2>{dl}\n'
      f'<div class="pg-cta"><a href="https://pro.soorder.ch/#/inscription" class="btn-black">{ap("web")}</a><a href="/livreurs" class="btn-line">{ap("drivers")}</a></div>\n'
@@ -952,6 +952,28 @@ for l in ('fr', 'de', 'it', 'en'):
   _af = os.path.join(ROOT, 'assets', f'aide-{l}.json'); _ad = json.load(open(_af, encoding='utf-8'))
   _ad['links'] = [[AIDE_UI[l]['foot'], LP(l, '/aide')]] + [x for x in _ad['links'] if not x[1].endswith('/aide')]
   json.dump(_ad, open(_af, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+
+# --- Supprimer mon compte : lien demandé par Google Play (suppression du compte et des données), procédure réelle de l'application ---
+from pages_content8 import ACCOUNT_DEL, ACCOUNT_DEL_PTES
+ad = lambda k: tr(lambda l: ACCOUNT_DEL[l][k])
+adl = lambda k: [tr(lambda l, i=i: ACCOUNT_DEL[l][k][i]) for i in range(len(ACCOUNT_DEL['fr'][k]))]
+_li = 'margin:0 0 6px;font-size:16px;line-height:1.7;color:#3d4440'
+_lst = lambda k: ''.join(f'<li style="{_li}">{t}</li>' for t in adl(k))
+_ul = 'margin:0;padding-left:22px'
+page('/suppression-compte', ad('title') + ' | SoOrder', ad('desc'),
+     f'<div class="pg-head"><h1>{ad("h1")}</h1><p>{ad("intro")}</p></div>\n<div class="sec-list">'
+     f'<div><h2>{ad("app_h")}</h2><ol style="{_ul}">{_lst("app_steps")}</ol><p style="margin-top:10px">{ad("app_note")}</p></div>'
+     f'<div><h2>{ad("mail_h")}</h2><p>{ad("mail_p")}</p><p style="margin-top:14px"><a href="mailto:contact@soorder.ch?subject=Suppression%20de%20compte" class="btn-line">{ad("mail_btn")}</a></p></div>'
+     f'<div><h2>{ad("gone_h")}</h2><ul style="{_ul}">{_lst("gone")}</ul></div>'
+     f'<div><h2>{ad("kept_h")}</h2><ul style="{_ul}">{_lst("kept")}</ul></div>'
+     f'<div><h2>{ad("part_h")}</h2><p>{ad("part_p")}</p></div>'
+     f'<div><h2>{ad("contact_h")}</h2><p>{ad("contact_p")}</p><p style="margin-top:10px"><a href="/confidentialite" style="text-decoration:underline">{ad("policy")}</a></p></div>'
+     '</div>\n')
+# Portugais et espagnol : les lignes de cette page sont ajoutées à i18n_ptes.txt si elles manquent
+_pf = os.path.join(ROOT, 'scripts', 'i18n_ptes.txt'); _pt = open(_pf, encoding='utf-8').read()
+_have = {x.split('|')[0] for x in _pt.split('\n')}
+_add = ['|'.join(x) for x in ACCOUNT_DEL_PTES if x[0] not in _have]
+if _add: open(_pf, 'w', encoding='utf-8').write(_pt.rstrip('\n') + '\n' + '\n'.join(_add) + '\n')
 
 seen = set(); out = []
 for g in gen:
