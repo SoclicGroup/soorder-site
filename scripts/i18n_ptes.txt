@@ -1002,7 +1002,7 @@ Note vocale, 0:42|Nota de voz, 0:42|Nota de voz, 0:42
 Photo de la liste|Fotografia da lista|Foto de la lista
 C’est bon pour demain ?|Está tudo certo para amanhã?|¿Todo bien para mañana?
 Dans SoOrder|Na SoOrder|En SoOrder
-Commande de Trattoria del Lago|Encomenda de Trattoria del Lago|Pedido de Trattoria del Lago
+Commande de Pizzeria Nardello|Encomenda de Pizzeria Nardello|Pedido de Pizzeria Nardello
 Prête à préparer|Pronta a preparar|Lista para preparar
 Livraison demain matin|Entrega amanhã de manhã|Entrega mañana por la mañana
 Tomates grappe|Tomates de cacho|Tomates en rama
@@ -1189,7 +1189,7 @@ Il choisit le jour de livraison et envoie : pas d’appel, pas de message à rec
 Vous recevez la commande prête à préparer, puis vous la confirmez.|Recebe a encomenda pronta a preparar e depois confirma-a.|Usted recibe el pedido listo para preparar y luego lo confirma.
 Commande confirmée : le restaurant est prévenu dans son app.|Encomenda confirmada: o restaurante é avisado na sua app.|Pedido confirmado: el restaurante recibe el aviso en su app.
 Côté restaurant|Lado restaurante|Lado restaurante
-Primeurs du Léman (fournisseur fictif)|Primeurs du Léman (fornecedor fictício)|Primeurs du Léman (proveedor ficticio)
+Primeurs Valdor (fournisseur fictif)|Primeurs Valdor (fornecedor fictício)|Primeurs Valdor (proveedor ficticio)
 CHF 4.20 /|CHF 4.20 /|CHF 4.20 /
 kg|kg|kg
 Retirer|Retirar|Quitar
@@ -1209,7 +1209,7 @@ Demain|Amanhã|Mañana
 Après-demain|Depois de amanhã|Pasado mañana
 Côté fournisseur|Lado fornecedor|Lado proveedor
 En attente d’une commande. Elle s’affiche ici dès que le restaurant l’envoie.|A aguardar uma encomenda. Aparecerá aqui assim que o restaurante a enviar.|A la espera de un pedido. Aparecerá aquí en cuanto el restaurante lo envíe.
-Café des Bastions (restaurant fictif)|Café des Bastions (restaurante fictício)|Café des Bastions (restaurante ficticio)
+Café Solenne (restaurant fictif)|Café Solenne (restaurante fictício)|Café Solenne (restaurante ficticio)
 Liste de préparation|Lista de preparação|Lista de preparación
 Confirmer la commande|Confirmar a encomenda|Confirmar el pedido
 Recommencer|Recomeçar|Empezar de nuevo

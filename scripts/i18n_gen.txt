@@ -593,7 +593,7 @@ Commande confirmée : le restaurant est prévenu dans son app.|Bestellung bestä
 Essayez une commande en 30 secondes|Testen Sie eine Bestellung in 30 Sekunden|Provate un ordine in 30 secondi|Try an order in 30 seconds
 Sans inscription. Vous êtes un restaurant : choisissez quelques articles, puis envoyez la commande pour voir ce que reçoit votre fournisseur. Les données sont fictives.|Ohne Anmeldung. Sie sind ein Restaurant: Wählen Sie einige Artikel und senden Sie die Bestellung, um zu sehen, was Ihr Lieferant erhält. Die Daten sind fiktiv.|Senza registrazione. Siete un ristorante: scegliete qualche articolo, poi inviate l’ordine per vedere cosa riceve il vostro fornitore. I dati sono fittizi.|No sign-up. You are a restaurant: pick a few items, then send the order to see what your supplier receives. The data is fictitious.
 Côté restaurant|Restaurantseite|Lato ristorante|Restaurant side
-Primeurs du Léman (fournisseur fictif)|Primeurs du Léman (fiktiver Lieferant)|Primeurs du Léman (fornitore fittizio)|Primeurs du Léman (fictitious supplier)
+Primeurs Valdor (fournisseur fictif)|Primeurs Valdor (fiktiver Lieferant)|Primeurs Valdor (fornitore fittizio)|Primeurs Valdor (fictitious supplier)
 Votre panier|Ihr Warenkorb|Il vostro carrello|Your basket
 Ajoutez des articles avec le bouton +.|Fügen Sie Artikel mit der Taste + hinzu.|Aggiungete articoli con il pulsante +.|Add items with the + button.
 Total HT|Total exkl. MWST|Totale IVA escl.|Total excl. VAT
@@ -604,7 +604,7 @@ Envoyer la commande|Bestellung senden|Inviare l’ordine|Send the order
 Côté fournisseur|Lieferantenseite|Lato fornitore|Supplier side
 En attente d’une commande. Elle s’affiche ici dès que le restaurant l’envoie.|Warten auf eine Bestellung. Sie erscheint hier, sobald das Restaurant sie sendet.|In attesa di un ordine. Appare qui appena il ristorante lo invia.|Waiting for an order. It appears here as soon as the restaurant sends it.
 Nouvelle commande reçue|Neue Bestellung eingegangen|Nuovo ordine ricevuto|New order received
-Café des Bastions (restaurant fictif)|Café des Bastions (fiktives Restaurant)|Café des Bastions (ristorante fittizio)|Café des Bastions (fictitious restaurant)
+Café Solenne (restaurant fictif)|Café Solenne (fiktives Restaurant)|Café Solenne (ristorante fittizio)|Café Solenne (fictitious restaurant)
 Liste de préparation|Rüstliste|Lista di preparazione|Picking list
 Confirmer la commande|Bestellung bestätigen|Confermare l’ordine|Confirm the order
 Recommencer|Neu beginnen|Ricominciare|Start again
@@ -802,7 +802,7 @@ Arrive avant l’heure limite, ou passe au jour suivant|Kommt vor Bestellschluss
 La même commande, avant et après|Dieselbe Bestellung, vorher und nachher|Lo stesso ordine, prima e dopo|The same order, before and after
 Exemple fictif.|Fiktives Beispiel.|Esempio fittizio.|Fictional example.
 Par WhatsApp|Per WhatsApp|Su WhatsApp|On WhatsApp
-Commande de Trattoria del Lago|Bestellung von Trattoria del Lago|Ordine di Trattoria del Lago|Order from Trattoria del Lago
+Commande de Pizzeria Nardello|Bestellung von Pizzeria Nardello|Ordine di Pizzeria Nardello|Order from Pizzeria Nardello
 Prête à préparer|Bereit zum Rüsten|Pronto da preparare|Ready to pick
 Livraison demain matin|Lieferung morgen früh|Consegna domani mattina|Delivery tomorrow morning
 Hors ligne|Offline|Offline|Offline
