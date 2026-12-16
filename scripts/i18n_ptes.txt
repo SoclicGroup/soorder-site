@@ -395,7 +395,7 @@ vous@exemple.ch|voce@exemplo.ch|usted@ejemplo.ch
 SoOrder pour les IA|SoOrder para as IA|SoOrder para las IA
 Lettre mensuelle|Carta mensal|Carta mensual
 # Décembre 2026 : applications bientôt disponibles, tarifs complets
-Application iPhone et Android, bientôt disponible|Aplicação iPhone e Android, disponível em breve|Aplicación iPhone y Android, disponible pronto
+Application Android, bientôt sur iPhone|Aplicação Android, em breve para iPhone|Aplicación Android, próximamente en iPhone
 Disponible sur Android, bientôt sur iPhone|Disponível para Android, em breve para iPhone|Disponible en Android, próximamente en iPhone
 L’application SoOrder est disponible sur Google Play et arrive bientôt sur l’App Store. Créez votre compte, puis connectez-vous dans l’app.|A aplicação SoOrder está disponível no Google Play e chega em breve à App Store. Crie a sua conta e depois inicie sessão na aplicação.|La aplicación SoOrder está disponible en Google Play y llegará pronto al App Store. Cree su cuenta y luego inicie sesión en la aplicación.
 Bientôt dans|Em breve na|Próximamente en
