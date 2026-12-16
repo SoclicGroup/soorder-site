@@ -843,7 +843,8 @@ LINKS = json.load(open(_al)) if os.path.exists(_al) else {'ios': '', 'android': 
 dl = ''
 if LINKS.get('ios'): dl += f'<a class="btn-black" href="{html.escape(LINKS["ios"])}" rel="noopener">{ap("ios")}</a>'
 if LINKS.get('android'): dl += f'<a class="btn-black" href="{html.escape(LINKS["android"])}" rel="noopener">{ap("android")}</a>'
-dl = f'<div class="app-dl">{dl}</div>' if dl else f'<p style="max-width:760px;font-size:16px;line-height:1.7;margin:8px 0 0">{ap("soon")}</p>'
+_note = f'<p style="max-width:760px;font-size:16px;line-height:1.7;margin:8px 0 0">{ap("ios_soon")}</p>' if LINKS.get('android') and not LINKS.get('ios') else ''
+dl = (f'<div class="app-dl">{dl}</div>' + _note) if dl else f'<p style="max-width:760px;font-size:16px;line-height:1.7;margin:8px 0 0">{ap("soon")}</p>'
 col = lambda h, k: f'<div><h2>{ap(h)}</h2><ul>' + ''.join(f'<li>{tr(lambda l, i=i: APP[l][k][i])}</li>' for i in range(len(APP["fr"][k]))) + '</ul></div>'
 appld = {'@context': 'https://schema.org', '@type': 'MobileApplication', 'name': 'SoOrder', 'operatingSystem': 'iOS, Android', 'applicationCategory': 'BusinessApplication',
          'publisher': {'@type': 'Organization', 'name': 'Soclic Group Sàrl', 'url': 'https://soorder.ch/'}}

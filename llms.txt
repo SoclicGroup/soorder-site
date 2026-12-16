@@ -2,7 +2,7 @@
 
 > SoOrder est une application B2B suisse qui connecte les restaurateurs à leurs fournisseurs du secteur food & drink. Les restaurateurs commandent auprès de tous leurs fournisseurs depuis une seule application ; les fournisseurs reçoivent et gèrent ces commandes en temps réel.
 
-SoOrder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genève, Suisse (IDE CHE-430.016.769). Le service est disponible en Suisse. L'espace professionnel s'utilise dans un navigateur ; l'application mobile arrive bientôt sur iPhone et Android. Contact : contact@soorder.ch
+SoOrder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genève, Suisse (IDE CHE-430.016.769). Le service est disponible en Suisse. L'espace professionnel s'utilise dans un navigateur ; l'application mobile est disponible sur Android (https://play.google.com/store/apps/details?id=ch.soclic.soorder) et arrive bientôt sur iPhone. Contact : contact@soorder.ch
 
 ## Pour qui
 

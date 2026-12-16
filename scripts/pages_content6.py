@@ -210,7 +210,7 @@ APP = {
   'drv_h': 'Pour les livreurs', 'drv': ['La tournée du jour dans le bon ordre.', 'Colis scannés au chargement.', 'Preuve de livraison, retours et encaissement.'],
   'sup_h': 'Pour les fournisseurs', 'sup': ['Le patron voit les nouvelles commandes, les confirme et répond aux messages des clients.', 'Chiffre du jour et ruptures sur le téléphone.', 'Mode Dépôt (option Pro+) : préparation, réception et rangement par scan, avec le code de chaque employé.', 'Le catalogue, les factures, la caisse et les tournées se gèrent sur pro.soorder.ch.'],
   'dl_h': 'Télécharger l’application', 'ios': 'Télécharger dans l’App Store', 'android': 'Disponible sur Google Play',
-  'soon': 'Les liens de téléchargement seront ajoutés ici dès la publication sur l’App Store et Google Play.', 'web': 'Créer mon compte sur soorder.ch', 'drivers': 'L’app livreur en détail', 'foot': 'Application'},
+  'soon': 'Les liens de téléchargement seront ajoutés ici dès la publication sur l’App Store et Google Play.', 'ios_soon': 'Sur iPhone, l’application arrive bientôt sur l’App Store.', 'web': 'Créer mon compte sur soorder.ch', 'drivers': 'L’app livreur en détail', 'foot': 'Application'},
  'de': {'title': 'Die SoOrder-App für iPhone und Android', 'h1': 'Die SoOrder-App',
   'desc': 'Die SoOrder-App für Restaurants und Fahrer: bei allen Lieferanten bestellen, Lieferungen verfolgen, Rechnungen erhalten, auf iPhone und Android.',
   'intro': 'Das Restaurant bestellt bei allen Lieferanten vom Telefon aus, und die Fahrer verwalten dort ihre Tour. Anmeldung und Abo laufen über soorder.ch, die App dient dann dem Alltag.',
@@ -218,7 +218,7 @@ APP = {
   'drv_h': 'Für Fahrer', 'drv': ['Die Tour des Tages in der richtigen Reihenfolge.', 'Pakete beim Laden gescannt.', 'Liefernachweis, Retouren und Inkasso.'],
   'sup_h': 'Für Lieferanten', 'sup': ['Der Chef sieht neue Bestellungen, bestätigt sie und beantwortet Kundennachrichten.', 'Tagesumsatz und Engpässe auf dem Handy.', 'Lagermodus (Option Pro+): Rüsten, Annahme und Einlagerung per Scan, mit dem Code jeder Person.', 'Katalog, Rechnungen, Kasse und Touren werden auf pro.soorder.ch verwaltet.'],
   'dl_h': 'App herunterladen', 'ios': 'Im App Store laden', 'android': 'Jetzt bei Google Play',
-  'soon': 'Die Download-Links werden hier ergänzt, sobald die App im App Store und bei Google Play veröffentlicht ist.', 'web': 'Mein Konto auf soorder.ch erstellen', 'drivers': 'Die Fahrer-App im Detail', 'foot': 'App'},
+  'soon': 'Die Download-Links werden hier ergänzt, sobald die App im App Store und bei Google Play veröffentlicht ist.', 'ios_soon': 'Für das iPhone erscheint die App bald im App Store.', 'web': 'Mein Konto auf soorder.ch erstellen', 'drivers': 'Die Fahrer-App im Detail', 'foot': 'App'},
  'it': {'title': 'L’app SoOrder per iPhone e Android', 'h1': 'L’app SoOrder',
   'desc': 'L’app SoOrder per ristoranti e autisti: ordinare da tutti i fornitori, seguire le consegne, ricevere le fatture, su iPhone e Android.',
   'intro': 'Il ristorante ordina da tutti i suoi fornitori dal telefono, e gli autisti vi gestiscono il loro giro. Iscrizione e abbonamento si fanno su soorder.ch, l’app serve poi ogni giorno.',
@@ -226,7 +226,7 @@ APP = {
   'drv_h': 'Per gli autisti', 'drv': ['Il giro del giorno nell’ordine giusto.', 'Colli scansionati al carico.', 'Prova di consegna, resi e incasso.'],
   'sup_h': 'Per i fornitori', 'sup': ['Il titolare vede i nuovi ordini, li conferma e risponde ai messaggi dei clienti.', 'Incasso del giorno e rotture di stock sul telefono.', 'Modalità Deposito (opzione Pro+): preparazione, ricezione e sistemazione con lo scanner, con il codice di ogni dipendente.', 'Catalogo, fatture, cassa e giri si gestiscono su pro.soorder.ch.'],
   'dl_h': 'Scaricare l’app', 'ios': 'Scarica su App Store', 'android': 'Disponibile su Google Play',
-  'soon': 'I link per il download saranno aggiunti qui non appena l’app sarà pubblicata su App Store e Google Play.', 'web': 'Creare il mio account su soorder.ch', 'drivers': 'L’app autisti nel dettaglio', 'foot': 'App'},
+  'soon': 'I link per il download saranno aggiunti qui non appena l’app sarà pubblicata su App Store e Google Play.', 'ios_soon': 'Su iPhone, l’app arriverà presto su App Store.', 'web': 'Creare il mio account su soorder.ch', 'drivers': 'L’app autisti nel dettaglio', 'foot': 'App'},
  'en': {'title': 'The SoOrder app for iPhone and Android', 'h1': 'The SoOrder app',
   'desc': 'The SoOrder app for restaurants and drivers: order from all your suppliers, track deliveries, receive invoices, on iPhone and Android.',
   'intro': 'Restaurants order from all their suppliers on their phone, and drivers manage their rounds there. Sign-up and subscription happen on soorder.ch, then the app is for everyday use.',
@@ -234,7 +234,7 @@ APP = {
   'drv_h': 'For drivers', 'drv': ['The day’s round in the right order.', 'Parcels scanned at loading.', 'Proof of delivery, returns and cash collection.'],
   'sup_h': 'For suppliers', 'sup': ['The owner sees new orders, confirms them and answers customer messages.', 'Today’s sales and stock-outs on the phone.', 'Warehouse mode (Pro+ option): picking, receiving and put-away by scanning, with each employee’s code.', 'Catalogue, invoices, till and routes are managed at pro.soorder.ch.'],
   'dl_h': 'Download the app', 'ios': 'Download on the App Store', 'android': 'Get it on Google Play',
-  'soon': 'Download links will be added here as soon as the app is published on the App Store and Google Play.', 'web': 'Create my account on soorder.ch', 'drivers': 'The driver app in detail', 'foot': 'App'},
+  'soon': 'Download links will be added here as soon as the app is published on the App Store and Google Play.', 'ios_soon': 'On iPhone, the app is coming soon to the App Store.', 'web': 'Create my account on soorder.ch', 'drivers': 'The driver app in detail', 'foot': 'App'},
 }
 
 # --- Pages écrites directement en allemand et en italien (mots-clés locaux), sans équivalent français ---
