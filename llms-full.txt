@@ -2,7 +2,7 @@
 
 > SoOrder est une application B2B suisse qui connecte les restaurateurs à leurs fournisseurs du secteur food & drink. Les restaurateurs commandent auprès de tous leurs fournisseurs depuis une seule application ; les fournisseurs reçoivent et gèrent ces commandes en temps réel.
 
-Source : https://soorder.ch, mis à jour le 2026-12-16.
+Source : https://soorder.ch, mis à jour le 2026-12-19.
 
 
 ---
@@ -263,12 +263,12 @@ Ajoutez vos produits, vos prix et vos disponibilités.
 Les commandes arrivent en temps réel : préparez, livrez, c’est suivi.
 
 Tarif
-## Un abonnement simple. Tout l’essentiel est inclus.
+## Un prix selon votre taille. Tout l’essentiel est inclus.
 
-Un prix fixe chaque mois pour accéder à la plateforme, à vos outils de gestion et aux restaurateurs SoOrder. Sans engagement.
+Votre formule dépend du nombre de restaurants qui commandent chez vous et s’ajuste toute seule. Sans engagement au mois, ou 2 mois offerts à l’année.
 Fournisseurs
 ### Développez votre réseau
-CHF 59 / mois 14 jours gratuits, aucun débit avant la fin de l’essai Essayer 14 jours gratuits Inclus
+dès CHF 99 / mois payé à l’année, ou dès CHF 119 au mois 14 jours gratuits, aucun débit avant la fin de l’essai Essayer 14 jours gratuits Inclus
 - Commandes reçues en temps réel
 
 - Catalogue produits en ligne
@@ -278,7 +278,31 @@ CHF 59 / mois 14 jours gratuits, aucun débit avant la fin de l’essai Essayer 
 - Nouveaux clients restaurateurs
 
 - Factures avec QR-facture et bons de livraison
-Sans engagement. Ou CHF 590 / an, 2 mois offerts Prix de lancement garanti 24 mois, puis CHF 99 / mois. Application livreur : CHF 15 / mois par livreur. Options Pro+ (CHF 39), CRM (CHF 49) et Tendances du marché (CHF 29). Top Rank et outils marketing : à la carte, payés en crédits. Pro+ comprend le plan du dépôt en 3D, l’écran et l’app du dépôt, plusieurs dépôts et les analyses avancées.
+
+Formule
+
+À l’année
+
+Au mois
+
+Essentiel jusqu’à 30 clients actifs
+
+CHF 99
+
+CHF 119
+
+Pro jusqu’à 100 clients actifs, Pro+ inclus
+
+CHF 229
+
+CHF 275
+
+Entreprise plus de 100 clients actifs, Pro+ et CRM inclus
+
+CHF 599
+
+CHF 719
+Prix par mois. Client actif : un restaurant qui a commandé chez vous au cours des 30 derniers jours. Votre formule s’ajuste toute seule. Sans engagement au mois. Application livreur : CHF 15 / mois par livreur. Options Pro+ (CHF 39), CRM (CHF 49) et Tendances du marché (CHF 29). Top Rank et outils marketing : à la carte, payés en crédits. Pro+ comprend le plan du dépôt en 3D, l’écran et l’app du dépôt, plusieurs dépôts et les analyses avancées.
 
 Questions fréquentes
 ## Questions de fournisseurs.

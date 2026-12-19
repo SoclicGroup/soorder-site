@@ -25,7 +25,7 @@ SoOrder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genè
 ## Tarifs
 
 - Restaurateurs : CHF 29 par mois, sans engagement, ou CHF 290 par an. Option Pro+ : CHF 19 par mois. Options tablette de cuisine et lecture illimitée des factures par l'IA : CHF 9 par mois chacune, incluses dans Pro+.
-- Fournisseurs : CHF 59 par mois, sans engagement, ou CHF 590 par an. Prix de lancement garanti 24 mois, puis CHF 99 par mois.
+- Fournisseurs : trois formules selon le nombre de clients actifs (restaurants qui ont commandé chez le fournisseur au cours des 30 derniers jours), sans engagement au mois. Essentiel, jusqu'à 30 clients actifs : CHF 119 par mois, ou CHF 1'188 par an (CHF 99 par mois). Pro, jusqu'à 100 clients actifs, Pro+ inclus : CHF 275 par mois, ou CHF 2'748 par an (CHF 229 par mois). Entreprise, plus de 100 clients actifs, Pro+ et CRM inclus : CHF 719 par mois, ou CHF 7'188 par an (CHF 599 par mois). La formule s'ajuste toute seule avant chaque renouvellement.
 - Application livreur : CHF 15 par mois et par livreur. Options fournisseur : Pro+ (CHF 39 par mois), CRM (CHF 49 par mois) et Tendances du marché (CHF 29 par mois). Outils marketing (Top Rank, mots-clés sponsorisés, campagnes) : à la carte, payés en crédits achetés d'avance, 1 crédit = CHF 1, sans expiration.
 - Abonnement mensuel : il suffit de le résilier avant la fin du mois en cours pour ne pas payer le mois suivant.
 
@@ -40,7 +40,7 @@ SoOrder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genè
 
 - [SoOrder — Commandez à tous vos fournisseurs en 3 clics](https://soorder.ch/): SoOrder est l'application B2B qui connecte restaurateurs et fournisseurs en Suisse. Fruits, légumes, boissons, viandes : commandez et suivez vos livraisons depuis une seule app.
 - [SoOrder pour les restaurateurs — Tous vos fournisseurs, une app](https://soorder.ch/restaurateurs): Restaurants, bars, hôtels, traiteurs : commandez à tous vos fournisseurs en 3 clics et suivez vos livraisons en temps réel. CHF 29/mois, sans engagement.
-- [SoOrder pour les fournisseurs — Développez votre réseau clients](https://soorder.ch/fournisseurs): Recevez les commandes des restaurateurs en temps réel, gérez clients, livreurs et ventes, et gagnez en visibilité avec le Top Rank. CHF 59/mois.
+- [SoOrder pour les fournisseurs — Développez votre réseau clients](https://soorder.ch/fournisseurs): Recevez les commandes des restaurateurs en temps réel, gérez clients, livreurs et ventes, et gagnez en visibilité avec le Top Rank. Dès CHF 99/mois.
 - [Questions des restaurateurs](https://soorder.ch/questions-restaurateurs): Prix, fournisseurs, minimum de commande, livraison, factures, plusieurs établissements, abonnement : les réponses aux questions des restaurants sur SoOrder.
 - [Comment ça marche](https://soorder.ch/comment-ca-marche): SoOrder en trois étapes, pour les restaurants et pour les fournisseurs : le catalogue, la commande, la livraison et la facture.
 - [Démo de SoOrder](https://soorder.ch/demo): Démo interactive de SoOrder sans inscription : passez une commande comme un restaurant, puis voyez ce que reçoit le fournisseur.
