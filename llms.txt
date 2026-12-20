@@ -168,6 +168,10 @@ SoOrder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genè
 - [Rupture de stock : définition](https://soorder.ch/glossaire/rupture): Un article n’est plus disponible chez le fournisseur. Si personne ne prévient, le restaurant le découvre à la livraison.
 - [Tournée de livraison : définition](https://soorder.ch/glossaire/tournee): Ordre dans lequel le livreur passe chez les clients d’une même zone, souvent les mêmes jours chaque semaine.
 
+### Pour les marques
+
+- [Espace marque : vos articles mis en avant auprès des restaurants](https://soorder.ch/marques): Brasseurs, fabricants de boissons et de produits alimentaires : campagnes « Sponsorisé par » auprès des restaurants qui commandent sur SoOrder, par zone, et rapport de marché anonyme. Crédits par carte ou TWINT, sans abonnement.
+
 ### Programmes
 
 - [Parrainage SoOrder — Gagnez jusqu'à CHF 100 par recommandation](https://soorder.ch/parrainage): Recommandez SoOrder à un restaurateur (CHF 50) ou à un fournisseur (CHF 100) et touchez une commission à chaque inscription.

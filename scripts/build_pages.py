@@ -976,6 +976,22 @@ _have = {x.split('|')[0] for x in _pt.split('\n')}
 _add = ['|'.join(x) for x in ACCOUNT_DEL_PTES if x[0] not in _have]
 if _add: open(_pf, 'w', encoding='utf-8').write(_pt.rstrip('\n') + '\n' + '\n'.join(_add) + '\n')
 
+# --- Marques : l'espace marque en libre-service, campagnes, rapport, crédits, recharge automatique (pages_content9.py, v318) ---
+from pages_content9 import MARQUES, MARQUES_PTES
+mq = lambda k: tr(lambda l: MARQUES[l][k])
+mf = ''.join(f'<div><h2>{tr(lambda l, i=i: MARQUES[l]["feats"][i][0])}</h2><p>{tr(lambda l, i=i: MARQUES[l]["feats"][i][1])}</p></div>' for i in range(len(MARQUES['fr']['feats'])))
+ms = ''.join(f'<li><p>{tr(lambda l, i=i: MARQUES[l]["steps"][i])}</p></li>' for i in range(len(MARQUES['fr']['steps'])))
+mqa = ''.join(f'<details><summary>{tr(lambda l, i=i: MARQUES[l]["faq"][i][0])}</summary><p>{tr(lambda l, i=i: MARQUES[l]["faq"][i][1])}</p></details>' for i in range(len(MARQUES['fr']['faq'])))
+page('/marques', mq('title') + ' | SoOrder', mq('desc'),
+     f'<div class="pg-head"><h1>{mq("h1")}</h1><p>{mq("intro")}</p></div>\n<div class="sec-list">{mf}</div>\n'
+     f'<h2 class="ty-sub">{mq("steps_h")}</h2><ol class="hiw-steps" style="margin-top:16px">{ms}</ol>\n'
+     f'<h2 class="ty-sub">{mq("faq_h")}</h2><div class="qa" style="margin-top:16px">{mqa}</div>\n'
+     f'<div class="pg-cta"><p>{mq("cta")}</p><a href="https://pro.soorder.ch/#/inscription?type=marque" class="btn-black">{mq("btn")}</a><a href="mailto:contact@soorder.ch?subject=Espace%20marque" class="btn-line">{mq("mail")}</a></div>')
+_pt = open(_pf, encoding='utf-8').read()
+_have = {x.split('|')[0] for x in _pt.split('\n')}
+_add = ['|'.join(x) for x in MARQUES_PTES if x[0] not in _have]
+if _add: open(_pf, 'w', encoding='utf-8').write(_pt.rstrip('\n') + '\n' + '\n'.join(_add) + '\n')
+
 seen = set(); out = []
 for g in gen:
   k = g.split('|')[0]

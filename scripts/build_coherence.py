@@ -43,6 +43,7 @@ COLS = [
     ('/metiers', ('Par métier', 'Nach Branche', 'Per mestiere', 'By trade', 'Por profissão', 'Por oficio')),
     ('/institutions', ('Institutions', 'Institutionen', 'Istituzioni', 'Institutions', 'Instituições', 'Instituciones')),
     ('/fiduciaires', ('Fiduciaires', 'Treuhänder', 'Fiduciarie', 'Accountants', 'Contabilistas', 'Gestorías')),
+    ('/marques', ('Marques', 'Marken', 'Marchi', 'Brands', 'Marcas', 'Marcas')),
     ('/crm-fournisseurs', ('CRM', 'CRM', 'CRM', 'CRM', 'CRM', 'CRM')),
     ('/outils-fournisseurs', ('Outils fournisseurs', 'Werkzeuge für Lieferanten', 'Strumenti per fornitori', 'Supplier tools', 'Ferramentas para fornecedores', 'Herramientas para proveedores')),
     ('/apercu-catalogue', ('Aperçu du catalogue', 'Katalog-Vorschau', 'Anteprima del catalogo', 'Catalogue preview', 'Pré-visualização do catálogo', 'Vista previa del catálogo')),

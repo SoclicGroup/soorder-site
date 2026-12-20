@@ -335,6 +335,7 @@ GROUPS = [
   ('Ressources', ['/guide-excel', '/calendrier-saison', '/calendrier-restauration', '/modeles-gratuits', '/lettre', '/conseils-achats', '/blog', '/securite']),
   ('Centre d’aide', ['/aide'] + sorted('/aide/' + os.path.basename(x)[:-5] for x in glob.glob(os.path.join(ROOT, 'aide', '*.html')))),
   ('Glossaire', ['/glossaire'] + sorted('/glossaire/' + os.path.basename(x)[:-5] for x in glob.glob(os.path.join(ROOT, 'glossaire', '*.html')))),
+  ('Pour les marques', ['/marques']),
   ('Programmes', ['/parrainage', '/ambassadeur']),
   ('Fournisseurs sur SoOrder', ['/' + x for x in sorted(GEN_VIT)]),
   ('Informations légales', ['/mentions-legales', '/confidentialite', '/cgu']),
@@ -363,7 +364,7 @@ def md(f):
   s = html.unescape(re.sub(r'<[^>]+>', ' ', s)).replace('\u00a0', ' ')  # texte brut pour les IA : espaces ordinaires
   s = '\n'.join(re.sub(r'[ \t]+', ' ', x).strip() for x in s.split('\n'))
   return re.sub(r'\n{3,}', '\n\n', s).strip()
-FULL = ['/restaurateurs', '/fournisseurs', '/comment-ca-marche', '/questions-fournisseurs', '/integrations', '/ia', '/securite', '/crm-fournisseurs', '/chaines-et-cuisines-centrales', '/fiduciaires', '/glossaire', '/avant-apres'] + GROUPS[1][1][1:]
+FULL = ['/restaurateurs', '/fournisseurs', '/comment-ca-marche', '/questions-fournisseurs', '/integrations', '/ia', '/securite', '/crm-fournisseurs', '/chaines-et-cuisines-centrales', '/fiduciaires', '/marques', '/glossaire', '/avant-apres'] + GROUPS[1][1][1:]
 full = '# SoOrder : texte complet des pages principales\n\n> ' + headpart.split('\n> ', 1)[1].split('\n', 1)[0] + '\n\nSource : https://soorder.ch, mis à jour le ' + TODAY + '.\n'
 for p in FULL:
   f = fr(p)
