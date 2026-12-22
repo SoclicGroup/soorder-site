@@ -120,6 +120,12 @@ Autant que vous voulez. L’abonnement couvre tous vos fournisseurs présents su
 ### Mon fournisseur n’est pas encore sur SoOrder, que faire ?
 Commandez-lui quand même : dans votre espace sur pro.soorder.ch, ajoutez-le dans « Autres fournisseurs ». La commande lui part par e-mail, à votre nom, et il confirme la réception d’un clic. Vous pouvez aussi l’inviter à s’inscrire.
 
+### Puis-je commander sans créer de compte ?
+Oui, avec le lien de commande de votre fournisseur : vous voyez son catalogue avec vos prix et vous passez 3 commandes sans compte. Demandez-lui ce lien.
+
+### Mon fournisseur peut-il m’offrir l’abonnement ?
+Oui. S’il vous l’offre, vous n’avez rien à payer et vous commandez chez tous vos fournisseurs. Il ne voit que les commandes que vous passez chez lui.
+
 ### Qui livre mes commandes ?
 Vos fournisseurs, comme aujourd’hui. SoOrder transmet la commande et vous permet d’en suivre l’avancement.
 
@@ -214,6 +220,23 @@ Boostez votre visibilité et apparaissez en avant auprès des restaurateurs.
 
 Les restaurateurs de la plateforme peuvent vous découvrir et vous commander.
 
+Vos clients
+## Vos clients commandent dès aujourd’hui.
+
+Un restaurant hésite ? Il commande d’abord, il s’inscrit ensuite. Et vous pouvez lui offrir SoOrder.
+
+### Commander sans compte
+
+Envoyez un lien à un restaurant : il voit votre catalogue avec ses prix, choisit sa date de livraison et passe 3 commandes avant de créer son compte.
+Voir un exemple
+### Abonnement offert
+
+Offrez SoOrder à vos clients pour CHF 19 par mois et par restaurant, au lieu de CHF 29. Ils n’ont rien à payer, et vous arrêtez quand vous voulez.
+
+### Toute votre liste invitée
+
+Collez votre liste de clients : chacun reçoit un SMS et un e-mail avec un lien où son nom et son adresse sont déjà remplis.
+
 Caisse et dépôt
 ## Vendez au comptoir, gérez votre dépôt.
 
@@ -302,7 +325,7 @@ Entreprise plus de 100 clients actifs, Pro+ et CRM inclus
 CHF 599
 
 CHF 719
-Prix par mois. Client actif : un restaurant qui a commandé chez vous au cours des 30 derniers jours. Votre formule s’ajuste toute seule. Sans engagement au mois. Application livreur : CHF 15 / mois par livreur. Accès d’équipe : 3 en Essentiel, 10 en Pro, illimités en Entreprise, puis CHF 9 / mois par personne. Options Pro+ (CHF 39), CRM (CHF 49) et Tendances du marché (CHF 29). Top Rank et outils marketing : à la carte, payés en crédits. Pro+ comprend le plan du dépôt en 3D, l’écran et l’app du dépôt, plusieurs dépôts et les analyses avancées.
+Prix par mois. Client actif : un restaurant qui a commandé chez vous au cours des 30 derniers jours. Votre formule s’ajuste toute seule. Sans engagement au mois. Application livreur : CHF 15 / mois par livreur. Accès d’équipe : 3 en Essentiel, 10 en Pro, illimités en Entreprise, puis CHF 9 / mois par personne. Abonnement offert à un restaurant : CHF 19 / mois. Options Pro+ (CHF 39), CRM (CHF 49) et Tendances du marché (CHF 29). Top Rank et outils marketing : à la carte, payés en crédits. Pro+ comprend le plan du dépôt en 3D, l’écran et l’app du dépôt, plusieurs dépôts et les analyses avancées.
 
 Questions fréquentes
 ## Questions de fournisseurs.
@@ -313,7 +336,10 @@ Tout ce qu’il faut savoir avant de rejoindre SoOrder.
 Tous les fournisseurs du secteur food & drink : grossistes, primeurs, boucheries, boulangeries, distributeurs de boissons, emballages…
 
 ### Mes clients actuels peuvent-ils commander via SoOrder ?
-Oui. Invitez-les à créer leur compte restaurateur : ils retrouveront votre catalogue et pourront commander directement.
+Oui. Invitez-les à créer leur compte restaurateur : ils retrouveront votre catalogue et pourront commander directement. S’ils hésitent, envoyez-leur un lien : ils passent 3 commandes sans compte.
+
+### Mes clients doivent-ils payer un abonnement ?
+Oui, CHF 29 par mois, après un premier mois gratuit quand c’est vous qui les invitez. Vous pouvez aussi leur offrir l’abonnement, pour CHF 19 par mois et par restaurant ajoutés au vôtre : ils n’ont alors rien à payer.
 
 ### Qu’est-ce que le Top Rank SoOrder ?
 Une option de visibilité qui met votre entreprise en avant auprès des restaurateurs sur la plateforme.
@@ -380,6 +406,14 @@ Oui. Chaque client peut avoir ses propres prix, une remise générale ou des pri
 ### Mes clients doivent-ils tous passer par SoOrder ?
 
 Non. Vous les invitez par SMS et e-mail depuis SoOrder, à votre rythme. Un client qui préfère écrire par WhatsApp ou SMS peut continuer : sa commande est reprise dans SoOrder.
+
+### Un restaurant peut-il commander sans compte ?
+
+Oui. Dans Clients, onglet « Commandes sans compte », envoyez-lui son lien : il voit votre catalogue avec ses prix, choisit sa date de livraison et envoie sa commande. Après 3 commandes, il crée son compte et retrouve ses prix et son historique.
+
+### Puis-je offrir l’abonnement à mes restaurants ?
+
+Oui, pour CHF 19 par mois et par restaurant, ajoutés à votre abonnement. Le restaurant n’a rien à payer et utilise SoOrder avec tous ses fournisseurs, et vous ne voyez que ses commandes chez vous. Vous arrêtez quand vous voulez : il garde l’accès jusqu’à la fin de la période payée, 14 jours au moins.
 
 ### Et mes livreurs ?
 
