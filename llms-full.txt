@@ -2,7 +2,7 @@
 
 > SoOrder est une application B2B suisse qui connecte les restaurateurs à leurs fournisseurs du secteur food & drink. Les restaurateurs commandent auprès de tous leurs fournisseurs depuis une seule application ; les fournisseurs reçoivent et gèrent ces commandes en temps réel.
 
-Source : https://soorder.ch, mis à jour le 2026-12-20.
+Source : https://soorder.ch, mis à jour le 2026-12-22.
 
 
 ---
@@ -51,7 +51,7 @@ Une application simple, rapide et utilisable par toute votre équipe, du chef au
 
 ### Tous vos fournisseurs
 
-Primeur, boucher, grossiste en boissons : tous leurs catalogues réunis au même endroit.
+Primeur, boucher, grossiste en boissons : tous leurs catalogues réunis au même endroit. Ceux qui n’y sont pas encore reçoivent vos commandes par e-mail.
 
 ### Commande en 3 clics
 
@@ -118,7 +118,7 @@ Tout ce qu’il faut savoir avant de commencer.
 Autant que vous voulez. L’abonnement couvre tous vos fournisseurs présents sur SoOrder.
 
 ### Mon fournisseur n’est pas encore sur SoOrder, que faire ?
-Invitez-le à s’inscrire comme fournisseur.
+Commandez-lui quand même : dans votre espace sur pro.soorder.ch, ajoutez-le dans « Autres fournisseurs ». La commande lui part par e-mail, à votre nom, et il confirme la réception d’un clic. Vous pouvez aussi l’inviter à s’inscrire.
 
 ### Qui livre mes commandes ?
 Vos fournisseurs, comme aujourd’hui. SoOrder transmet la commande et vous permet d’en suivre l’avancement.
@@ -1019,7 +1019,7 @@ Vous créez le compte de votre établissement, puis vous ajoutez vos fournisseur
 
 ## Si votre fournisseur n’est pas encore sur SoOrder
 
-Invitez-le depuis l’application : il reçoit un lien pour créer son compte et mettre en ligne son catalogue. En attendant, vous continuez à commander chez lui comme d’habitude.
+Vous pouvez quand même lui commander. Dans votre espace sur pro.soorder.ch, ajoutez-le dans « Autres fournisseurs » : la commande lui part par e-mail, à votre nom, et il confirme la réception d’un clic. S’il crée ensuite son compte, vous le retrouvez dans l’application avec son catalogue.
 
 ## Ce que vous gagnez
 
