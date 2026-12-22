@@ -2,11 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://soorder.ch/aide</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/aide/ajouter-fournisseur</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://soorder.ch/aide/commander-ordinateur</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://soorder.ch/aide/demarrer-fournisseur</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/aide/importer-catalogue</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/aide/inviter-clients</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/aide/passer-commande</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/aide/preparation-etiquettes</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://soorder.ch/aide/qr-bon-de-livraison</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://soorder.ch/aide/recevoir-commandes</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/aide/suivre-commande</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/ambassadeur</loc><lastmod>2026-12-03</lastmod></url>
@@ -27,11 +29,13 @@
   <url><loc>https://soorder.ch/crm-fournisseurs</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/de/aide</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/de/aide/ajouter-fournisseur</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://soorder.ch/de/aide/commander-ordinateur</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://soorder.ch/de/aide/demarrer-fournisseur</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/de/aide/importer-catalogue</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/de/aide/inviter-clients</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/de/aide/passer-commande</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/de/aide/preparation-etiquettes</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://soorder.ch/de/aide/qr-bon-de-livraison</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://soorder.ch/de/aide/recevoir-commandes</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/de/aide/suivre-commande</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/de/ambassadeur</loc><lastmod>2026-12-03</lastmod></url>
@@ -152,11 +156,13 @@
   <url><loc>https://soorder.ch/devenir-fournisseur</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://soorder.ch/en/aide</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/en/aide/ajouter-fournisseur</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://soorder.ch/en/aide/commander-ordinateur</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://soorder.ch/en/aide/demarrer-fournisseur</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/en/aide/importer-catalogue</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/en/aide/inviter-clients</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/en/aide/passer-commande</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/en/aide/preparation-etiquettes</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://soorder.ch/en/aide/qr-bon-de-livraison</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://soorder.ch/en/aide/recevoir-commandes</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/en/aide/suivre-commande</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/en/ambassadeur</loc><lastmod>2026-12-03</lastmod></url>
@@ -273,11 +279,13 @@
   <url><loc>https://soorder.ch/en/types-de-restaurant</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://soorder.ch/es/aide</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://soorder.ch/es/aide/ajouter-fournisseur</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://soorder.ch/es/aide/commander-ordinateur</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://soorder.ch/es/aide/demarrer-fournisseur</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://soorder.ch/es/aide/importer-catalogue</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://soorder.ch/es/aide/inviter-clients</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://soorder.ch/es/aide/passer-commande</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://soorder.ch/es/aide/preparation-etiquettes</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://soorder.ch/es/aide/qr-bon-de-livraison</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://soorder.ch/es/aide/recevoir-commandes</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://soorder.ch/es/aide/suivre-commande</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://soorder.ch/es/ambassadeur</loc><lastmod>2026-12-12</lastmod></url>
@@ -451,11 +459,13 @@
   <url><loc>https://soorder.ch/inviter-mon-fournisseur</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/it/aide</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/it/aide/ajouter-fournisseur</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://soorder.ch/it/aide/commander-ordinateur</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://soorder.ch/it/aide/demarrer-fournisseur</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/it/aide/importer-catalogue</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/it/aide/inviter-clients</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/it/aide/passer-commande</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/it/aide/preparation-etiquettes</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://soorder.ch/it/aide/qr-bon-de-livraison</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://soorder.ch/it/aide/recevoir-commandes</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/it/aide/suivre-commande</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/it/ambassadeur</loc><lastmod>2026-12-03</lastmod></url>
@@ -591,11 +601,13 @@
   <url><loc>https://soorder.ch/parrainage</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/pt/aide</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://soorder.ch/pt/aide/ajouter-fournisseur</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://soorder.ch/pt/aide/commander-ordinateur</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://soorder.ch/pt/aide/demarrer-fournisseur</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://soorder.ch/pt/aide/importer-catalogue</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://soorder.ch/pt/aide/inviter-clients</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://soorder.ch/pt/aide/passer-commande</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://soorder.ch/pt/aide/preparation-etiquettes</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://soorder.ch/pt/aide/qr-bon-de-livraison</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://soorder.ch/pt/aide/recevoir-commandes</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://soorder.ch/pt/aide/suivre-commande</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://soorder.ch/pt/ambassadeur</loc><lastmod>2026-12-12</lastmod></url>

@@ -933,9 +933,9 @@ for slug, side, shots, c in AIDE:
   figs = ''.join(f'<figure><img src="/assets/aide/{sh}_fr.webp" alt="{tr(lambda l, c=c, i=i: c[l][3][i])}" loading="lazy"><figcaption>{tr(lambda l, c=c, i=i: c[l][3][i])}</figcaption></figure>' for i, sh in enumerate(shots))
   others = ''.join(f'<a href="/aide/{s2}">{tr(lambda l, c2=c2: c2[l][0])}</a>' for s2, sd2, _, c2 in AIDE if s2 != slug and sd2 == side)
   page(f'/aide/{slug}', title + ' | ' + au('h1') + ' | SoOrder', intro,
-       f'<div class="pg-head"><h1>{title}</h1><p>{intro}</p></div>\n<p class="aide-where">{au("where_" + side)}</p>\n'
+       f'<div class="pg-head"><h1>{title}</h1><p>{intro}</p></div>\n<p class="aide-where">{au("where_web" if side == "resto" and shots[0].startswith("pro_") else "where_" + side)}</p>\n'
        f'<h2 class="ty-sub" style="margin-top:22px">{au("steps")}</h2><ol class="hiw-steps aide-steps" style="margin-top:16px;max-width:760px">{steps}</ol>\n'
-       f'<div class="aide-figs {"aide-pro" if side == "sup" else "aide-app"}">{figs}</div><p class="aide-note">{au("note")}</p>\n'
+       f'<div class="aide-figs {"aide-app" if shots[0].startswith(("app_", "pro_qr")) else "aide-pro"}">{figs}</div><p class="aide-note">{au("note")}</p>\n'
        f'<h2 class="ty-sub">{au("others")}</h2><div class="ty-links">{others}<a href="/aide">{au("all")}</a></div>\n' + (SUPCTA() if side == 'sup' else CTA2()))
   kw = ''.join(f'<span>{tr(lambda l, c=c, i=i: c[l][2][i])}</span>' for i in range(len(c['fr'][2])))
   cards[side] += f'<a class="ty-card aide-card" href="/aide/{slug}"><h3 style="margin:0 0 8px;font-size:21px;font-weight:800">{title}</h3><p>{intro}</p><span hidden>{kw}</span></a>'

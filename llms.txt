@@ -124,11 +124,13 @@ SoOrder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genè
 
 - [Centre d’aide SoOrder](https://soorder.ch/aide): Guides pas à pas pour utiliser SoOrder : créer son catalogue, importer ses articles, inviter ses clients, recevoir et préparer les commandes, commander chez ses fournisseurs et suivre ses livraisons.
 - [Ajouter un fournisseur | Centre d’aide](https://soorder.ch/aide/ajouter-fournisseur): Retrouvez vos fournisseurs dans l’application et suivez-les pour commander chez eux.
+- [Commander sur ordinateur | Centre d’aide](https://soorder.ch/aide/commander-ordinateur): Sur ordinateur, tablette ou iPhone, commandez dans votre navigateur. Le panier est le même que dans l’application, pour toute l’équipe.
 - [Démarrer comme fournisseur | Centre d’aide](https://soorder.ch/aide/demarrer-fournisseur): La page Démarrage liste ce qu’il faut faire pour recevoir vos premières commandes, et coche chaque étape faite.
 - [Importer son catalogue depuis Excel | Centre d’aide](https://soorder.ch/aide/importer-catalogue): Mettez tous vos articles en ligne en une fois, depuis votre liste de prix Excel ou CSV.
 - [Inviter ses clients | Centre d’aide](https://soorder.ch/aide/inviter-clients): Faites passer vos clients actuels sur SoOrder : inscrits avec votre lien, ils vous suivent automatiquement.
 - [Passer une commande | Centre d’aide](https://soorder.ch/aide/passer-commande): Remplissez un seul panier, même chez plusieurs fournisseurs : chacun reçoit sa commande.
 - [Préparer les commandes et imprimer les étiquettes | Centre d’aide](https://soorder.ch/aide/preparation-etiquettes): La page Préparation regroupe les commandes du jour, avec la liste de prélèvement et une étiquette par colis.
+- [Le QR code du bon de livraison | Centre d’aide](https://soorder.ch/aide/qr-bon-de-livraison): Votre client scanne le bon et la même commande s’ouvre déjà remplie. Il peut aussi vous signaler un problème sur la livraison.
 - [Recevoir et confirmer une commande | Centre d’aide](https://soorder.ch/aide/recevoir-commandes): Les commandes arrivent dans Commandes, en direct. Confirmez-les avant l’heure limite.
 - [Suivre une commande et sa livraison | Centre d’aide](https://soorder.ch/aide/suivre-commande): De l’envoi à la livraison, chaque étape de la commande est visible dans l’application.
 

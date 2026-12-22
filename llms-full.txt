@@ -61,17 +61,17 @@ Choisissez vos produits, validez, c’est envoyé. Même en plein service.
 
 Vous savez quand votre commande est confirmée, préparée et en route.
 
-### Historique complet
+### Commandez à nouveau
 
-Retrouvez vos commandes passées et recommandez en un geste.
+Reprenez une commande passée en un geste, ou scannez le QR code du bon de livraison : elle s’ouvre déjà remplie.
 
 ### Fini les appels
 
 Plus besoin d’appeler ni de relancer : tout passe par l’app.
 
-### iOS et Android
+### Téléphone et ordinateur
 
-Sur le téléphone ou la tablette de toute votre équipe.
+L’application sur Android, le navigateur sur iPhone et sur ordinateur. Un seul panier pour toute votre équipe.
 
 Comment ça marche
 ## Démarrez en 3 étapes.
@@ -106,7 +106,7 @@ CHF 29 / mois 14 jours gratuits, aucun débit avant la fin de l’essai Essayer 
 
 - Historique complet de vos achats
 
-- Application Android, bientôt sur iPhone
+- Sur Android, iPhone et ordinateur
 Sans engagement. Ou CHF 290 / an, 2 mois offerts Option Pro+ pour mieux maîtriser vos achats : CHF 19 / mois. Deux options à CHF 9 / mois chacune, incluses dans Pro+ : tablette de cuisine, lecture illimitée des factures par l’IA.
 
 Questions fréquentes
@@ -130,7 +130,7 @@ Oui. S’il vous l’offre, vous n’avez rien à payer et vous commandez chez t
 Vos fournisseurs, comme aujourd’hui. SoOrder transmet la commande et vous permet d’en suivre l’avancement.
 
 ### Plusieurs personnes de mon équipe peuvent-elles commander ?
-Oui, l’application peut être utilisée sur les téléphones et tablettes de votre équipe.
+Oui, chacun avec son accès, sur téléphone, tablette ou ordinateur. Le panier est commun, et vous pouvez demander à valider chaque commande.
 
 ### Puis-je arrêter mon abonnement ?
 Oui, à tout moment. Résiliez avant la fin du mois en cours et le mois suivant ne vous sera pas facturé.
@@ -227,7 +227,7 @@ Un restaurant hésite ? Il commande d’abord, il s’inscrit ensuite. Et vous p
 
 ### Commander sans compte
 
-Envoyez un lien à un restaurant : il voit votre catalogue avec ses prix, choisit sa date de livraison et passe 3 commandes avant de créer son compte.
+Envoyez un lien à un restaurant : il voit votre catalogue avec ses prix, choisit sa date de livraison et passe 3 commandes avant de créer son compte. Le QR code de vos bons de livraison rouvre la même commande, déjà remplie.
 Voir un exemple
 ### Abonnement offert
 
@@ -410,6 +410,10 @@ Non. Vous les invitez par SMS et e-mail depuis SoOrder, à votre rythme. Un clie
 ### Un restaurant peut-il commander sans compte ?
 
 Oui. Dans Clients, onglet « Commandes sans compte », envoyez-lui son lien : il voit votre catalogue avec ses prix, choisit sa date de livraison et envoie sa commande. Après 3 commandes, il crée son compte et retrouve ses prix et son historique.
+
+### À quoi sert le QR code de mes bons de livraison ?
+
+Votre client le scanne avec son téléphone : la même commande s’ouvre déjà remplie, il choisit la date et l’envoie, avec ou sans compte. Il peut aussi vous signaler un problème sur la livraison. Vous le retirez dans Réglages si vous n’en voulez pas.
 
 ### Puis-je offrir l’abonnement à mes restaurants ?
 
