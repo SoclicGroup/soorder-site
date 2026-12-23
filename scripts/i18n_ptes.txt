@@ -2770,3 +2770,86 @@ Sur pro.soorder.ch, entrez votre e-mail et cliquez sur « Recevoir un code par e
 On entre avec son mot de passe, ou avec un code reçu par e-mail, valable 10 minutes et une seule fois. La double authentification est disponible pour les comptes fournisseur et restaurant. Chaque employé a ses propres accès et peut être limité à ce dont il a besoin : commandes, catalogue, factures, livreurs.|Entra-se com a palavra-passe, ou com um código recebido por e-mail, válido durante 10 minutos e uma única vez. A autenticação de dois fatores está disponível para as contas de fornecedor e de restaurante. Cada funcionário tem os seus próprios acessos e pode ser limitado ao que necessita: encomendas, catálogo, faturas, estafetas.|Se entra con la contraseña, o con un código recibido por correo, válido durante 10 minutos y una sola vez. La autenticación en dos pasos está disponible para las cuentas de proveedor y de restaurante. Cada empleado tiene sus propios accesos y puede limitarse a lo que necesita: pedidos, catálogo, facturas, repartidores.
 Connexion sans mot de passe|Início de sessão sem palavra-passe|Inicio de sesión sin contraseña
 Sur pro.soorder.ch, un code reçu par e-mail suffit pour ouvrir son espace. Le mot de passe fonctionne toujours.|Em pro.soorder.ch, basta um código recebido por e-mail para abrir o seu espaço. A palavra-passe continua a funcionar.|En pro.soorder.ch, basta un código recibido por correo para abrir su espacio. La contraseña sigue funcionando.
+Oranges|Laranjas|Naranjas
+À vous d’essayer : touchez un +|Experimente: toque num +|Pruebe: toque un +
+Voir le calcul complet|Ver o cálculo completo|Ver el cálculo completo
+heures retrouvées chaque mois|horas recuperadas todos os meses|horas recuperadas cada mes
+Combien d’heures|Quantas horas|¿Cuántas horas
+récupérez-vous ?|recupera?|recupera?
+Commandes par semaine, à chacun|Encomendas por semana, a cada um|Pedidos por semana, a cada uno
+Minutes par commande aujourd’hui|Minutos por encomenda hoje|Minutos por pedido hoy
+Estimation : une commande dans SoOrder prend 70 % de temps en moins (articles habituels, pas d’attente de réponse).|Estimativa: uma encomenda na SoOrder demora menos 70 % do tempo (artigos habituais, sem esperar por resposta).|Estimación: un pedido en SoOrder lleva un 70 % menos de tiempo (artículos habituales, sin esperar respuesta).
+pour CHF 29 par mois|por CHF 29 por mês|por CHF 29 al mes
+Commandes passées|Encomendas feitas|Pedidos hechos
+Temps aujourd’hui|Tempo hoje|Tiempo hoy
+Votre mois|O seu mês|Su mes
+Chez le fournisseur|No fornecedor|En el proveedor
+clics, et c’est envoyé.|cliques, e está enviada.|clics, y está enviado.
+Voir la démo, sans compte|Ver a demonstração, sem conta|Ver la demo, sin cuenta
+Votre prochaine commande|A sua próxima encomenda|Su próximo pedido
+part en 3 clics.|parte em 3 cliques.|sale en 3 clics.
+Vos fournisseurs n’ont rien à installer : sans SoOrder, ils reçoivent votre commande par e-mail.|Os seus fornecedores não têm de instalar nada: sem a SoOrder, recebem a encomenda por e-mail.|Sus proveedores no tienen que instalar nada: sin SoOrder, reciben su pedido por correo.
+0 % de commission|0 % de comissão|0 % de comisión
+Vous payez un abonnement, jamais un pourcentage.|Paga uma assinatura, nunca uma percentagem.|Paga una suscripción, nunca un porcentaje.
+14 jours gratuits|14 dias grátis|14 días gratis
+Aucun débit avant la fin de l’essai.|Sem cobrança até ao fim do teste.|Sin cargo hasta el final de la prueba.
+Vous arrêtez quand vous voulez, à la fin du mois.|Para quando quiser, no fim do mês.|Lo deja cuando quiera, a final de mes.
+6 langues|6 línguas|6 idiomas
+Toute l’équipe s’y retrouve, du chef au livreur.|Toda a equipa se orienta, do chefe ao estafeta.|Todo el equipo se maneja, del chef al repartidor.
+à tous vos fournisseurs|a todos os seus fornecedores|a todos sus proveedores
+Un seul panier pour le primeur, le boucher et les boissons. Chacun reçoit sa commande aussitôt, sans appel ni papier.|Um só carrinho para legumes, carne e bebidas. Cada fornecedor recebe logo a sua encomenda, sem telefonemas nem papel.|Un solo carrito para la verdura, la carne y las bebidas. Cada proveedor recibe su pedido al momento, sin llamadas ni papel.
+Livraison demain, 6h-8h|Entrega amanhã, 6h-8h|Entrega mañana, 6-8 h
+Nouvelle commande|Nova encomenda|Nuevo pedido
+Listes habituelles envoyées toutes seules|Listas habituais enviadas sozinhas|Listas habituales que salen solas
+Liste WhatsApp ou Excel collée, articles retrouvés|Lista do WhatsApp ou Excel colada, artigos encontrados|Lista de WhatsApp o Excel pegada, artículos reconocidos
+CHF 1.80 / pièce|CHF 1.80 / unidade|CHF 1.80 / pieza
+Remplacement choisi d’avance si un article manque|Substituição escolhida com antecedência se faltar um artigo|Sustituto elegido de antemano si falta un artículo
+Fournisseurs hors SoOrder : commande par e-mail|Fornecedores fora da SoOrder: encomenda por e-mail|Proveedores fuera de SoOrder: pedido por correo
+Messages traduits entre vous et vos fournisseurs|Mensagens traduzidas entre si e os seus fornecedores|Mensajes traducidos entre usted y sus proveedores
+Un abonnement, c’est tout. SoOrder ne prend aucune commission, ni au restaurant ni au fournisseur. Sans engagement : résiliez avant la fin du mois et vous ne payez pas le suivant.|Uma assinatura, e é tudo. A SoOrder não cobra comissão, nem ao restaurante nem ao fornecedor. Sem compromisso: cancele antes do fim do mês e não paga o seguinte.|Una suscripción, y ya está. SoOrder no cobra comisión, ni al restaurante ni al proveedor. Sin permanencia: cancele antes de fin de mes y no paga el siguiente.
+Aucun débit avant la fin de l’essai. Sans engagement.|Sem cobrança até ao fim do teste. Sem compromisso.|Sin cargo hasta el final de la prueba. Sin permanencia.
+12 pièces|12 unidades|12 piezas
+SoOrder prend-il une commission ?|A SoOrder cobra comissão?|¿SoOrder cobra comisión?
+Non. Vous payez un abonnement, jamais un pourcentage de vos commandes. Si un fournisseur propose le paiement en ligne par carte ou TWINT, seuls s’appliquent les frais du prestataire de paiement, à la charge du fournisseur.|Não. Paga uma assinatura, nunca uma percentagem das encomendas. Se um fornecedor oferecer pagamento online por cartão ou TWINT, aplicam-se apenas as taxas do prestador de pagamentos, a cargo do fornecedor.|No. Paga una suscripción, nunca un porcentaje de sus pedidos. Si un proveedor ofrece el pago en línea con tarjeta o TWINT, solo se aplican los gastos del prestador de pagos, a cargo del proveedor.
+Tous vos fournisseurs, un seul panier|Todos os seus fornecedores, um só carrinho|Todos sus proveedores, un solo carrito
+Vos articles, vos prix, vos quantités habituelles. Un fournisseur n’est pas sur SoOrder ? Sa commande part par e-mail.|Os seus artigos, os seus preços, as suas quantidades habituais. Um fornecedor não está na SoOrder? A encomenda segue por e-mail.|Sus artículos, sus precios, sus cantidades habituales. ¿Un proveedor no está en SoOrder? Su pedido sale por correo.
+Collez votre liste, elle devient une commande|Cole a sua lista e ela torna-se uma encomenda|Pegue su lista y se convierte en un pedido
+Un message WhatsApp, un tableau Excel, vos notes : SoOrder retrouve les articles et les quantités. Vous vérifiez, c’est prêt.|Uma mensagem do WhatsApp, uma tabela Excel, as suas notas: a SoOrder encontra os artigos e as quantidades. Verifique, está pronto.|Un mensaje de WhatsApp, una tabla de Excel, sus notas: SoOrder encuentra los artículos y las cantidades. Usted comprueba y listo.
+La commande de chaque semaine part toute seule|A encomenda de cada semana parte sozinha|El pedido de cada semana sale solo
+Enregistrez-la une fois. Vous êtes prévenu le matin, et vous pouvez encore la changer.|Guarde-a uma vez. É avisado de manhã e ainda a pode alterar.|Guárdelo una vez. Se le avisa por la mañana y aún puede cambiarlo.
+Un article manque ? C’est déjà réglé|Falta um artigo? Já está resolvido|¿Falta un artículo? Ya está resuelto
+Vous dites d’avance ce qui le remplace, ou rien. Plus d’appel à six heures du matin.|Diz com antecedência o que o substitui, ou nada. Acabaram-se os telefonemas às seis da manhã.|Usted dice de antemano qué lo sustituye, o nada. Se acabaron las llamadas a las seis de la mañana.
+Reçue à|Recebida às|Recibido a las
+Appeler le primeur. Ça sonne occupé.|Ligar para a frutaria. Ocupado.|Llamar al frutero. Comunica.
+Un seul panier, tous vos fournisseurs.|Um só carrinho, todos os seus fornecedores.|Un solo carrito, todos sus proveedores.
+Laisser un message au boucher.|Deixar uma mensagem ao talho.|Dejar un mensaje al carnicero.
+Chacun reçoit sa commande, par écrit.|Cada um recebe a sua encomenda, por escrito.|Cada uno recibe su pedido, por escrito.
+Chercher le prix dans ses papiers.|Procurar o preço nos papéis.|Buscar el precio entre papeles.
+Vos prix sont à côté de chaque article.|Os seus preços estão ao lado de cada artigo.|Sus precios están junto a cada artículo.
+Recopier la même liste que lundi dernier.|Copiar a mesma lista da segunda-feira passada.|Copiar la misma lista del lunes pasado.
+Votre liste du lundi part toute seule.|A sua lista de segunda-feira parte sozinha.|Su lista del lunes sale sola.
+Se demander si tout arrivera demain.|Perguntar-se se amanhã chega tudo.|Preguntarse si mañana llegará todo.
+Confirmée, préparée, en route : vous le voyez.|Confirmada, preparada, a caminho: pode ver.|Confirmado, preparado, en camino: lo ve.
+Avant|Antes|Antes
+22 h 43. C’est envoyé, vous rentrez.|22h43. Enviado, vai para casa.|22:43. Enviado, se va a casa.
+22 h 40, le service est fini.|22h40, o serviço acabou.|22:40, el servicio ha terminado.
+Vos commandes commencent.|Começam as encomendas.|Empiezan los pedidos.
+Regardez-le travailler.|Veja-a a funcionar.|Véalo en acción.
+Choisissez votre côté.|Escolha o seu lado.|Elija su lado.
+Total|Total|Total
+Tout pour les fournisseurs|Tudo para os fornecedores|Todo para los proveedores
+Tout pour les restaurants|Tudo para os restaurantes|Todo para los restaurantes
+Chaque commande s’annonce, déjà écrite|Cada encomenda anuncia-se, já escrita|Cada pedido avisa, ya escrito
+Un son, une notification, et la commande est là : articles, quantités, date. Plus rien à recopier.|Um som, uma notificação, e a encomenda está lá: artigos, quantidades, data. Nada mais para copiar.|Un sonido, una notificación, y el pedido está ahí: artículos, cantidades, fecha. Nada más que copiar.
+Un message WhatsApp devient une commande|Uma mensagem do WhatsApp torna-se uma encomenda|Un mensaje de WhatsApp se convierte en un pedido
+Vos clients gardent leurs habitudes. Collez leur message : les articles, les quantités et la date sont reconnus.|Os seus clientes mantêm os seus hábitos. Cole a mensagem: os artigos, as quantidades e a data são reconhecidos.|Sus clientes mantienen sus costumbres. Pegue su mensaje: los artículos, las cantidades y la fecha se reconocen.
+Préparez sans vous tromper|Prepare sem se enganar|Prepare sin equivocarse
+Liste de prélèvement, étiquettes, lots : chaque colis est scanné jusque chez le client.|Lista de recolha, etiquetas, lotes: cada volume é lido até chegar ao cliente.|Lista de preparación, etiquetas, lotes: cada bulto se escanea hasta llegar al cliente.
+Votre bon de livraison revend pour vous|A sua guia de entrega vende outra vez por si|Su albarán vuelve a vender por usted
+Le client scanne le QR code : la même commande s’ouvre, déjà remplie. Même sans compte.|O cliente lê o código QR: a mesma encomenda abre, já preenchida. Mesmo sem conta.|El cliente escanea el código QR: el mismo pedido se abre, ya relleno. Incluso sin cuenta.
+Rien à recopier.|Nada para copiar.|Nada que copiar.
+2 caisses de tomates, 10 kg de courgettes, 24 salades, 4 bottes de basilic. Merci !|2 caixas de tomate, 10 kg de curgetes, 24 alfaces, 4 molhos de manjericão. Obrigado!|2 cajas de tomates, 10 kg de calabacines, 24 lechugas, 4 manojos de albahaca. ¡Gracias!
+Commander la même chose|Encomendar o mesmo|Pedir lo mismo
+0 % de commission.|0 % de comissão.|0 % de comisión.
+Vos ventes restent vos ventes.|As suas vendas continuam a ser suas.|Sus ventas siguen siendo suyas.
+Vous gardez vos clients, vos prix et votre marge. SoOrder coûte un abonnement, pas un pourcentage.|Fica com os seus clientes, os seus preços e a sua margem. A SoOrder custa uma assinatura, não uma percentagem.|Conserva sus clientes, sus precios y su margen. SoOrder cuesta una suscripción, no un porcentaje.

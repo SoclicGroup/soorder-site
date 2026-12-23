@@ -15,9 +15,19 @@ Pour les restaurateurs
 
 Fini le téléphone, les messages et les bons papier. Commandez fruits, légumes, boissons, viandes et emballages en quelques clics, même en plein service.
 
-Créer mon compte Voir comment ça marche
+Essayer 14 jours gratuits Voir la démo, sans compte
 
-Commande envoyée Votre fournisseur est notifié
+Aucun débit avant la fin de l’essai. Sans engagement.
+
+Commande envoyée Primeurs Valdor, SO-2612-1047
+
+- 0 % de commission Vous payez un abonnement, jamais un pourcentage.
+
+- 14 jours gratuits Aucun débit avant la fin de l’essai.
+
+- Sans engagement Vous arrêtez quand vous voulez, à la fin du mois.
+
+- 6 langues Toute l’équipe s’y retrouve, du chef au livreur.
 
 Avant / après
 ## Votre temps est en cuisine. Pas au téléphone.
@@ -49,13 +59,29 @@ Ce que vous y gagnez
 
 Une application simple, rapide et utilisable par toute votre équipe, du chef au gérant.
 
-### Tous vos fournisseurs
+### Tous vos fournisseurs, un seul panier
 
-Primeur, boucher, grossiste en boissons : tous leurs catalogues réunis au même endroit. Ceux qui n’y sont pas encore reçoivent vos commandes par e-mail.
+Vos articles, vos prix, vos quantités habituelles. Un fournisseur n’est pas sur SoOrder ? Sa commande part par e-mail.
 
-### Commande en 3 clics
+- PV Primeurs Valdor CHF 127.60
 
-Choisissez vos produits, validez, c’est envoyé. Même en plein service.
+- BF Boucherie Ferlan CHF 214.00
+
+- BF Boulangerie Fournelle CHF 48.50
+
+### Collez votre liste, elle devient une commande
+
+Un message WhatsApp, un tableau Excel, vos notes : SoOrder retrouve les articles et les quantités. Vous vérifiez, c’est prêt.
+
+WhatsApp 2 caisses de tomates, 10 kg de courgettes, 24 salades, 4 bottes de basilic. Merci !
+
+### La commande de chaque semaine part toute seule
+
+Enregistrez-la une fois. Vous êtes prévenu le matin, et vous pouvez encore la changer.
+
+### Un article manque ? C’est déjà réglé
+
+Vous dites d’avance ce qui le remplace, ou rien. Plus d’appel à six heures du matin.
 
 ### Suivi en temps réel
 
@@ -65,13 +91,31 @@ Vous savez quand votre commande est confirmée, préparée et en route.
 
 Reprenez une commande passée en un geste, ou laissez votre liste habituelle partir seule chaque semaine. Le QR code du bon de livraison l’ouvre aussi, déjà remplie.
 
-### Fini les appels
-
-Plus besoin d’appeler ni de relancer : tout passe par l’app.
-
 ### Téléphone et ordinateur
 
 L’application sur Android, le navigateur sur iPhone et sur ordinateur. Un seul panier pour toute votre équipe. Dans le navigateur, collez votre liste WhatsApp ou Excel : SoOrder retrouve les articles.
+
+## Combien d’heures récupérez-vous ?
+
+### Votre mois
+
+### Commandes passées
+
+65
+
+### Temps aujourd’hui
+
+8.7 h
+
+### Avec SoOrder
+
+2.6 h
+
+6.1 heures retrouvées chaque mois
+
+pour CHF 29 par mois
+
+Estimation : une commande dans SoOrder prend 70 % de temps en moins (articles habituels, pas d’attente de réponse). Voir le calcul complet
 
 Comment ça marche
 ## Démarrez en 3 étapes.
@@ -98,6 +142,7 @@ Un prix fixe chaque mois, quel que soit le nombre de fournisseurs et de commande
 Restaurateurs
 ### Commandez plus vite
 CHF 29 / mois 14 jours gratuits, aucun débit avant la fin de l’essai Essayer 14 jours gratuits Inclus
+
 - Tous vos fournisseurs dans une seule app
 
 - Commande en 3 clics
@@ -107,6 +152,17 @@ CHF 29 / mois 14 jours gratuits, aucun débit avant la fin de l’essai Essayer 
 - Historique complet de vos achats
 
 - Sur Android, iPhone et ordinateur
+
+- Listes habituelles envoyées toutes seules
+
+- Liste WhatsApp ou Excel collée, articles retrouvés
+
+- Remplacement choisi d’avance si un article manque
+
+- Fournisseurs hors SoOrder : commande par e-mail
+
+- Messages traduits entre vous et vos fournisseurs
+
 Sans engagement. Ou CHF 290 / an, 2 mois offerts Option Pro+ pour mieux maîtriser vos achats : CHF 19 / mois. Deux options à CHF 9 / mois chacune, incluses dans Pro+ : tablette de cuisine, lecture illimitée des factures par l’IA.
 
 Questions fréquentes
@@ -152,6 +208,8 @@ L’inscription n’a pas fonctionné. Réessayez dans un moment.
 
 Une lettre par mois au plus. Désinscription en un clic depuis chaque e-mail. Votre adresse sert uniquement à cette lettre. Protection des données
 
+Essayer 14 jours gratuits
+
 ---
 
 Adresse : https://soorder.ch/fournisseurs
@@ -162,9 +220,19 @@ Pour les fournisseurs
 
 Recevez les commandes des restaurateurs en temps réel, gérez vos clients, vos livreurs et vos ventes depuis un seul tableau de bord.
 
-Devenir partenaire Voir les avantages
+Essayer 14 jours gratuits Voir la démo, sans compte
 
-Nouvelle commande reçue Un restaurateur vient de commander
+Aucun débit avant la fin de l’essai. Sans engagement.
+
+Nouvelle commande Hôtel Belvane, SO-2612-1047
+
+- 0 % de commission Vous payez un abonnement, jamais un pourcentage.
+
+- 14 jours gratuits Aucun débit avant la fin de l’essai.
+
+- Sans engagement Vous arrêtez quand vous voulez, à la fin du mois.
+
+- 6 langues Toute l’équipe s’y retrouve, du chef au livreur.
 
 Avant / après
 ## Moins d’administratif. Plus de ventes.
@@ -196,10 +264,22 @@ Vos avantages
 
 Un outil complet pour recevoir, préparer et livrer vos commandes, et trouver de nouveaux clients.
 
-### Commandes en temps réel
+### Chaque commande s’annonce, déjà écrite
 
-Chaque commande arrive instantanément, sans ressaisie ni appel. Un son et une notification vous préviennent sur votre ordinateur.
+Un son, une notification, et la commande est là : articles, quantités, date. Plus rien à recopier.
+Nouvelle commande Hôtel Belvane, SO-2612-1047
+### Un message WhatsApp devient une commande
 
+Vos clients gardent leurs habitudes. Collez leur message : les articles, les quantités et la date sont reconnus.
+
+### Préparez sans vous tromper
+
+Liste de prélèvement, étiquettes, lots : chaque colis est scanné jusque chez le client.
+
+### Votre bon de livraison revend pour vous
+
+Le client scanne le QR code : la même commande s’ouvre, déjà remplie. Même sans compte.
+Bon de livraison Commander la même chose
 ### Catalogue en ligne
 
 Publiez vos produits et tenez-les à jour : vos clients voient toujours la bonne offre.
@@ -219,6 +299,10 @@ Boostez votre visibilité et apparaissez en avant auprès des restaurateurs.
 ### Nouveaux clients
 
 Les restaurateurs de la plateforme peuvent vous découvrir et vous commander.
+
+## 0 % de commission. Vos ventes restent vos ventes.
+
+Vous gardez vos clients, vos prix et votre marge. SoOrder coûte un abonnement, pas un pourcentage.
 
 Vos clients
 ## Vos clients commandent dès aujourd’hui.
@@ -354,6 +438,8 @@ Oui, à tout moment. Résiliez avant la fin du mois en cours et le mois suivant 
 
 Rejoignez SoOrder et recevez vos premières commandes de restaurateurs.
 Devenir partenaire Nous contacter
+
+Essayer 14 jours gratuits
 
 ---
 

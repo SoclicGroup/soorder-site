@@ -116,7 +116,7 @@ def translate(h, d, l):
       elif tag in ('/script', '/style'): skip = False
       part = re.sub(r'((?:placeholder|title|aria-label|alt|content)=")([^"]*)"', attr, part)
       part = re.sub(r'href="(/[^"]*)"', lambda m: f'href="{tr_path(m.group(1), l)}"', part)
-      part = re.sub(r'(src="/assets/aide/[a-z_]+)_fr\.webp"', lambda m: f'{m.group(1)}_{l}.webp"', part)  # captures du centre d'aide dans la langue de la page
+      part = re.sub(r'(src="/assets/(?:aide|vente)/[a-z0-9_]+)_fr\.webp"', lambda m: f'{m.group(1)}_{l}.webp"', part)  # captures du centre d'aide dans la langue de la page
       part = re.sub(r'(href="/modeles/[a-z-]+)-fr\.(pdf|xlsx)"', lambda m: f'{m.group(1)}-{l}.{m.group(2)}"', part)  # modèles PDF dans la langue de la page
       out.append(part)
     else:
