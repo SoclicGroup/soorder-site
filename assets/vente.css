@@ -383,6 +383,7 @@
 .v-ligne>div:first-child{padding:64px 56px;display:flex;flex-direction:column;justify-content:center;gap:18px}
 .v-ligne h3{margin:0;font-size:clamp(28px,2.9vw,42px);font-weight:800;letter-spacing:-.03em;line-height:1.1}
 .v-ligne p{margin:0;font-size:19px;line-height:1.6;color:#4d5651;max-width:480px}
+.ben-card p a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .v-ligne:nth-child(even)>div:first-child{order:2}
 .v-vue{position:relative;min-height:470px;overflow:hidden}
 .v-vue .v-tel{position:absolute;left:50%;top:56px;margin-left:-152px}

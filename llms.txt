@@ -2,7 +2,7 @@
 
 > SoOrder est une application B2B suisse qui connecte les restaurateurs à leurs fournisseurs du secteur food & drink. Les restaurateurs commandent auprès de tous leurs fournisseurs depuis une seule application ; les fournisseurs reçoivent et gèrent ces commandes en temps réel.
 
-SoOrder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genève, Suisse (IDE CHE-430.016.769). Le service est disponible en Suisse. L'espace professionnel s'utilise dans un navigateur ; l'application mobile est disponible sur Android (https://play.google.com/store/apps/details?id=ch.soclic.soorder) et arrive bientôt sur iPhone. Contact : contact@soorder.ch
+SoOrder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genève, Suisse (IDE CHE-430.016.769). Le service est disponible en Suisse. L'espace professionnel s'utilise dans un navigateur ; l'application mobile est disponible sur iPhone (https://apps.apple.com/ch/app/id6846222789) et sur Android (https://play.google.com/store/apps/details?id=ch.soclic.soorder). Contact : contact@soorder.ch
 
 ## Pour qui
 
@@ -124,7 +124,7 @@ SoOrder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genè
 
 - [Centre d’aide SoOrder](https://soorder.ch/aide): Guides pas à pas pour utiliser SoOrder : créer son catalogue, importer ses articles, inviter ses clients, recevoir et préparer les commandes, commander chez ses fournisseurs et suivre ses livraisons.
 - [Ajouter un fournisseur | Centre d’aide](https://soorder.ch/aide/ajouter-fournisseur): Retrouvez vos fournisseurs dans l’application et suivez-les pour commander chez eux.
-- [Commander sur ordinateur | Centre d’aide](https://soorder.ch/aide/commander-ordinateur): Sur ordinateur, tablette ou iPhone, commandez dans votre navigateur. Le panier est le même que dans l’application, pour toute l’équipe.
+- [Commander sur ordinateur | Centre d’aide](https://soorder.ch/aide/commander-ordinateur): Sur ordinateur ou tablette, commandez dans votre navigateur. Le panier est le même que dans l’application, pour toute l’équipe.
 - [Démarrer comme fournisseur | Centre d’aide](https://soorder.ch/aide/demarrer-fournisseur): La page Démarrage liste ce qu’il faut faire pour recevoir vos premières commandes, et coche chaque étape faite.
 - [Importer son catalogue depuis Excel | Centre d’aide](https://soorder.ch/aide/importer-catalogue): Mettez tous vos articles en ligne en une fois, depuis votre liste de prix Excel ou CSV.
 - [Inviter ses clients | Centre d’aide](https://soorder.ch/aide/inviter-clients): Faites passer vos clients actuels sur SoOrder : inscrits avec votre lien, ils vous suivent automatiquement.

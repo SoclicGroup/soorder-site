@@ -93,7 +93,7 @@ Reprenez une commande passée en un geste, ou laissez votre liste habituelle par
 
 ### Téléphone et ordinateur
 
-L’application sur Android, le navigateur sur iPhone et sur ordinateur. Un seul panier pour toute votre équipe. Dans le navigateur, collez votre liste WhatsApp ou Excel : SoOrder retrouve les articles.
+L’application sur iPhone et Android , le navigateur sur ordinateur. Un seul panier pour toute votre équipe. Dans le navigateur, collez votre liste WhatsApp ou Excel : SoOrder retrouve les articles.
 
 ## Votre boucher n’est pas sur SoOrder ? Il reçoit quand même votre commande.
 
