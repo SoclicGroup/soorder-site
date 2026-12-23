@@ -54,7 +54,7 @@
     seen(stage, function (v) { visible = v; if (v) play(); else clearTimeout(timer); }, { threshold: 0.3 });
   })();
 
-  /* 2. La nuit : le défilement fait tourner l'heure, éclaircit le ciel et change la scène ; et le mur de photos glisse */
+  /* 2. La nuit : le défilement fait tourner l'heure, éclaircit le ciel et change la scène */
   var clamp = function (x) { return x < 0 ? 0 : x > 1 ? 1 : x; };
   var lerp = function (K, p) { for (var i = 1; i < K.length; i++) if (p <= K[i][0]) { var a = K[i - 1], b = K[i], t = (p - a[0]) / ((b[0] - a[0]) || 1); return a[1].map ? a[1].map(function (v, k) { return Math.round(v + (b[1][k] - v) * t); }) : a[1] + (b[1] - a[1]) * t; } return K[K.length - 1][1]; };
   var jobs = [], queued = false;
@@ -92,11 +92,6 @@
     }
     size(); run(); job(nuit, run, size); addEventListener('load', function () { size(); run(); });
   })();
-
-  if (!still && 'IntersectionObserver' in window) all('.v-mur').forEach(function (mur) {
-    var rows = [].slice.call(mur.children);
-    job(mur, function () { var r = mur.getBoundingClientRect(), q = clamp((innerHeight - r.top) / (innerHeight + r.height)), x = q * innerWidth * 0.34; rows[0].style.transform = 'translate3d(' + (-x).toFixed(1) + 'px,0,0)'; rows[1].style.transform = 'translate3d(' + (x - innerWidth * 0.06).toFixed(1) + 'px,0,0)'; });
-  });
 
   // Téléphone : le bouton « ? » s'efface devant la nuit et devant les derniers boutons
   var calme = all('.v-nuit.anime, .v-final'); calme.forEach(function (x) { x._c = false; seen(x, function (v) { x._c = v; d.body.classList.toggle('v-scene-on', calme.some(function (y) { return y._c; })); }, { rootMargin: '-45% 0px -45% 0px' }); });

@@ -183,4 +183,12 @@ T = {
  'f_nuit': ('commandes reçues cette nuit', 'Bestellungen in dieser Nacht', 'ordini ricevuti stanotte', 'orders received overnight', 'encomendas recebidas esta noite', 'pedidos recibidos esta noche'),
  'f_art': ('articles', 'Artikel', 'articoli', 'items', 'artigos', 'artículos'),
  'exemple': ('Exemple', 'Beispiel', 'Esempio', 'Example', 'Exemplo', 'Ejemplo'),
+ # Les rayons
+ 'ra1': ('Légumes', 'Gemüse', 'Verdura', 'Vegetables', 'Legumes', 'Verdura'),
+ 'ra2': ('Fruits', 'Obst', 'Frutta', 'Fruit', 'Fruta', 'Fruta'),
+ 'ra3': ('Viandes', 'Fleisch', 'Carne', 'Meat', 'Carne', 'Carne'),
+ 'ra4': ('Poissons', 'Fisch', 'Pesce', 'Fish', 'Peixe', 'Pescado'),
+ 'ra5': ('Pains', 'Brot', 'Pane', 'Bread', 'Pão', 'Pan'),
+ 'ra6': ('Épices', 'Gewürze', 'Spezie', 'Spices', 'Especiarias', 'Especias'),
+ 'ra7': ('Et aussi les boissons, les produits laitiers et les emballages.', 'Und auch Getränke, Milchprodukte und Verpackungen.', 'E anche bevande, latticini e imballaggi.', 'Plus drinks, dairy and packaging.', 'E também bebidas, laticínios e embalagens.', 'Y también bebidas, lácteos y envases.'),
 }

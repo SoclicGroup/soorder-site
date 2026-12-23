@@ -182,14 +182,19 @@
 .n-avis strong{display:block;font-size:22.5px;font-weight:800;letter-spacing:-.025em;line-height:1.15}.n-avis small{display:block;font-size:17.5px;color:rgba(255,255,255,.8);margin-top:4px}
 .s4 .n-avis{opacity:1;transform:none;transition-delay:.45s}.s4 .n-avis i{animation:vRing .7s 1s 2}
 
-/* ---------- le marché : un mur de photos, bord à bord ---------- */
-.v-etal{padding:120px 0 0;background:#fff;overflow:hidden;overflow:clip}
+/* ---------- le marché : six rayons, le produit dépasse de sa carte ---------- */
+.v-etal{padding:120px 0 116px;background:#fff}
 .v-etal-h{display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,.9fr);gap:48px;align-items:end}
 .v-etal-h p{margin:0;font-size:20px;line-height:1.6;color:#4d5651;max-width:500px;justify-self:end}
-.v-mur{margin-top:64px}
-.v-mur>div{display:flex;width:max-content;will-change:transform}
-.v-mur img{display:block;width:clamp(150px,20vw,330px);height:auto;aspect-ratio:1;object-fit:cover}
-.v-mur>div+div{margin-left:-30vw}
+.v-rayons{list-style:none;margin:112px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.v-rayons li{position:relative;height:226px;border-radius:30px;display:flex;align-items:flex-end;padding:20px 20px 19px;box-sizing:border-box;color:#000}
+.v-rayons b{position:relative;font-size:21px;font-weight:800;letter-spacing:-.025em;line-height:1.15}
+.v-rayons img{position:absolute;left:50%;bottom:62px;height:auto;filter:drop-shadow(0 18px 16px rgba(0,20,10,.34));transform:translateX(-50%) rotate(var(--r,0deg));transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.v-rayons li:hover img{transform:translate(-50%,-10px) rotate(calc(var(--r,0deg) - 4deg))}
+.fd-g{background:var(--v-green)}.fd-f{background:var(--v-forest)}.fd-m{background:#dcf7ea}.fd-n{background:#000}
+.v-rayons .fd-f,.v-rayons .fd-n{color:#fff}
+.r-salade img{width:100%}.r-citron img{width:80%;--r:-6deg}.r-steak img{width:89%;--r:8deg}.r-saumon img{width:96%;--r:-4deg;bottom:74px}.r-pain img{width:88%;--r:-14deg;bottom:70px}.r-piments img{width:56%;--r:12deg}
+.v-aussi{margin:34px 0 0;font-size:18px;font-weight:600;color:#4d5651}
 
 /* ---------- le fournisseur sans SoOrder ---------- */
 .v-mail{background:#dcf7ea;padding:120px 0}
@@ -373,8 +378,6 @@
 .v-rl li span{color:var(--v-grey);font-weight:600}.v-rl em{font-style:normal}
 .v-js .v-rl.va ol{transform:translateY(calc(-100% + 34px + var(--n,0)*74px));transition:transform .5s steps(6)}
 .v-px-h p{margin:0;font-size:19px;line-height:1.6;color:rgba(255,255,255,.75);max-width:440px}
-.v-final-m{overflow:hidden;overflow:clip}.v-final-m .v-mur{margin:0}.v-final-m .v-final-g{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:90px;padding-bottom:100px}
-.v-final-m .v-final-g>div{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:0 60px;align-items:end}.v-final-m .h2{grid-row:1/3}.v-final-m p{margin:0}
 .v-lignes{display:flex;flex-direction:column;gap:28px}
 .v-ligne{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:0;align-items:stretch;border-radius:40px;overflow:hidden;background:var(--v-soft)}
 .v-ligne>div:first-child{padding:64px 56px;display:flex;flex-direction:column;justify-content:center;gap:18px}
@@ -474,6 +477,7 @@ body.v-scene-on #aide-btn{opacity:0;pointer-events:none}
 .anime .v-soleil{left:50%;width:min(62vh,104vw)}
 .v-nuit.anime{height:430vh;height:calc(100lvh + 330vh)}
 }
+@media (min-width:641px) and (max-width:1100px){.v-rayons{grid-template-columns:repeat(3,minmax(0,1fr));gap:70px 16px;margin-top:92px}.v-rayons li{height:clamp(196px,25vw,240px)}.r-salade img{width:min(78%,214px)}.r-citron img{width:min(58%,160px)}.r-steak img{width:min(66%,182px)}.r-saumon img{width:min(78%,214px)}.r-pain img{width:min(64%,176px)}.r-piments img{width:min(40%,110px)}}
 @media (max-width:640px){
 .v-ctas .v-go,.v-ctas .btn-line,.v-final .btn-black{width:100%;box-sizing:border-box}
 .v-large{display:none!important}
@@ -509,7 +513,8 @@ body.v-scene-on #aide-btn{opacity:0;pointer-events:none}
 .v-facts b{font-size:20px}.v-facts span{font-size:14px}
 .v-facts li{padding:0 0 0 18px}
 .v-nuit{padding:64px 0 72px}.v-nuit-g{padding:0 20px}
-.v-etal{padding-top:76px}.v-etal-h p{font-size:17.5px}.v-mur{margin-top:36px}.v-mur img{width:44vw}
+.v-etal{padding:76px 0 72px}.v-etal-h p{font-size:17.5px}.v-rayons{margin-top:66px;grid-template-columns:repeat(2,minmax(0,1fr));gap:52px 14px}.v-rayons li{height:172px;border-radius:26px;padding:16px 17px 15px}.v-rayons b{font-size:20px}.v-rayons img{bottom:50px}.r-saumon img{bottom:56px}.v-aussi{margin-top:24px;font-size:16.5px;line-height:1.5}
+.r-salade img{width:94%}.r-citron img{width:70%}.r-steak img{width:80%}.r-saumon img{width:92%}.r-pain img{width:80%}.r-piments img{width:46%}
 .v-mail{padding:80px 0 72px}.v-mail p{font-size:17.5px;margin-top:18px}.v-mail-g{gap:36px}
 .v-mail .v-mail-l{margin-top:26px}.v-langs{gap:6px;margin-top:10px}.v-langs button{padding:0 12px;font-size:13.5px;min-height:44px}
 .v-lettre{border-radius:22px}.v-lettre .v-lettre-h{padding:18px 18px;gap:12px}.v-lettre-h i{width:44px;height:44px;font-size:14px}.v-lettre-h b{font-size:16.5px}.v-lettre-h small{font-size:12.5px}
@@ -554,7 +559,6 @@ body.v-scene-on #aide-btn{opacity:0;pointer-events:none}
 .v-rl li{height:62px;grid-template-columns:47px minmax(0,1fr) auto;font-size:13px}.v-rl li b{font-size:16px}
 .v-js .v-rl.va ol{transform:translateY(calc(-100% + 30px + var(--n,0)*62px))}
 .v-px-h p{font-size:17px}
-.v-final-m .v-final-g{padding:60px 20px 64px}.v-final-m .v-final-g>div{grid-template-columns:minmax(0,1fr);gap:18px}.v-final-m .h2{grid-row:auto}
 .v-ligne{border-radius:30px}.v-ligne>div:first-child{padding:36px 26px 32px}.v-ligne p{font-size:17px}
 .v-vue{min-height:400px}.v-vue>.v-tel{top:36px;width:260px;margin-left:-140px}
 .v-vue .v-duo{top:36px;width:270px;margin-left:-135px}.v-vue .v-duo .v-tel{width:260px}

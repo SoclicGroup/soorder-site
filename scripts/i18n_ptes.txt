@@ -2908,3 +2908,6 @@ Fini les messages vocaux à réécouter au petit matin. Chaque restaurant comman
 commandes reçues cette nuit|encomendas recebidas esta noite|pedidos recibidos esta noche
 Envoyer les %n commandes|Enviar as %n encomendas|Enviar los %n pedidos
 %n commandes envoyées|%n encomendas enviadas|%n pedidos enviados
+Poissons|Peixe|Pescado
+Pains|Pão|Pan
+Et aussi les boissons, les produits laitiers et les emballages.|E também bebidas, laticínios e embalagens.|Y también bebidas, lácteos y envases.

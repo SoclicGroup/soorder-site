@@ -108,13 +108,15 @@ class Page:
 <ol class="v-frise" aria-hidden="true">{"".join(f"<li>{h}</li>" for h in H)}</ol>
 </div></div></section>'''
 
-  # --- Le marché : un mur de photos ---
+  # --- Le marché : six rayons, un produit détouré par carte (même style que la caisse) ---
   def etal(self):
-    R1, R2 = 'steak fraise dorade poivron pates oeufs citron saumon courge tarte ecrevisse baguette'.split(), 'salade macarons grenade piments pasteque oignon orange poulet myrtilles tomate cafe brocoli'.split()
-    im = lambda n: f'<img width="300" height="300" loading="lazy" decoding="async" src="/assets/vente/etal/{n}-300.webp" srcset="/assets/vente/etal/{n}-300.webp 300w, /assets/vente/etal/{n}-560.webp 560w" sizes="(max-width:760px) 46vw, 22vw" alt="">'
-    self.mur = f'<div class="v-mur" aria-hidden="true"><div>{"".join(map(im, R1))}</div><div>{"".join(map(im, R2))}</div></div>'
-    return f'''<section class="v-etal"><div class="wrap v-etal-h"><h2 class="h2">{self.t("mk1")}<br><span class="light">{self.t("mk2")}</span></h2><p>{self.t("mkp")}</p></div>
-{self.mur}</section>'''
+    from PIL import Image
+    li = ''
+    for n, k, c in (('salade', 'ra1', 'g'), ('citron', 'ra2', 'f'), ('steak', 'ra3', 'm'), ('saumon', 'ra4', 'n'), ('pain', 'ra5', 'g'), ('piments', 'ra6', 'm')):
+      w, h = Image.open(os.path.join(ROOT, 'assets', 'vente', f'rayon-{n}.webp')).size
+      li += f'<li class="r-{n} fd-{c}"><img width="{w}" height="{h}" loading="lazy" decoding="async" src="/assets/vente/rayon-{n}.webp" alt=""><b>{self.t(k)}</b></li>'
+    return f'''<section class="v-etal"><div class="wrap"><div class="v-etal-h"><h2 class="h2">{self.t("mk1")}<br><span class="light">{self.t("mk2")}</span></h2><p>{self.t("mkp")}</p></div>
+<ul class="v-rayons">{li}</ul><p class="v-aussi">{self.t("ra7")}</p></div></section>'''
 
   # --- Le fournisseur sans SoOrder : l'e-mail réel (fonction ext-order-send), dans sa langue ---
   def courriel(self):
@@ -203,9 +205,8 @@ class Page:
     else:
       h, t = f'{self.t("e_h1")}<br><span class="light">{self.t("e_h2")}</span>', self.t('e_p')
       liens = f'<a href="{SIGN}" class="btn-black">{self.t("essai")}</a><a href="{self.url("/demo")}" class="btn-line">{self.t("demo")}</a>'
-    if cote == 'r': self.etal()
-    return (f'<section class="v-final{" v-final-m" if cote == "r" else ""}">{self.mur if cote == "r" else ""}<div class="wrap v-final-g">\n<div><h2 class="h2">{h}</h2><p>{t}</p>\n<div class="v-ctas">{liens}</div></div>\n'
-            + (caisse if cote != 'r' else '') + '\n</div></section>')
+    return (f'<section class="v-final"><div class="wrap v-final-g">\n<div><h2 class="h2">{h}</h2><p>{t}</p>\n<div class="v-ctas">{liens}</div></div>\n'
+            + caisse + '\n</div></section>')
 
   # --- Haut de la page restaurateurs : l'app dans la caisse ---
   def affiche(self):
