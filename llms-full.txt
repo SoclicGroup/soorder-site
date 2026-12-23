@@ -63,7 +63,7 @@ Vous savez quand votre commande est confirmée, préparée et en route.
 
 ### Commandez à nouveau
 
-Reprenez une commande passée en un geste, ou scannez le QR code du bon de livraison : elle s’ouvre déjà remplie.
+Reprenez une commande passée en un geste, ou laissez votre liste habituelle partir seule chaque semaine. Le QR code du bon de livraison l’ouvre aussi, déjà remplie.
 
 ### Fini les appels
 
@@ -198,7 +198,7 @@ Un outil complet pour recevoir, préparer et livrer vos commandes, et trouver de
 
 ### Commandes en temps réel
 
-Chaque commande arrive instantanément, sans ressaisie ni appel.
+Chaque commande arrive instantanément, sans ressaisie ni appel. Un son et une notification vous préviennent sur votre ordinateur.
 
 ### Catalogue en ligne
 
@@ -407,6 +407,18 @@ Oui. Chaque client peut avoir ses propres prix, une remise générale ou des pri
 
 Non. Vous les invitez par SMS et e-mail depuis SoOrder, à votre rythme. Un client qui préfère écrire par WhatsApp ou SMS peut continuer : sa commande est reprise dans SoOrder.
 
+### Un client m’écrit par WhatsApp. Dois-je tout retaper ?
+
+Non. Collez son message dans « Commandes reçues » : SoOrder reconnaît les articles et les quantités de votre catalogue, vous vérifiez, puis vous créez la commande. Une photo de liste est lue par l’IA.
+
+### Comment savoir qu’une commande arrive ?
+
+Sur ordinateur, activez l’alerte dans Commandes : un son et une notification à chaque commande, même si vous travaillez dans un autre programme. L’application envoie aussi une notification sur votre téléphone.
+
+### Un article est en rupture. Que se passe-t-il ?
+
+Si le restaurant a choisi d’avance un autre article, un clic le remplace et il est prévenu. Sinon, vous lui proposez un remplacement : il accepte ou refuse.
+
 ### Un restaurant peut-il commander sans compte ?
 
 Oui. Dans Clients, onglet « Commandes sans compte », envoyez-lui son lien : il voit votre catalogue avec ses prix, choisit sa date de livraison et envoie sa commande. Il répond aussi par ce lien à vos propositions, un remplacement par exemple. Après 3 commandes, il crée son compte et retrouve ses prix et son historique.
@@ -513,7 +525,7 @@ L’IA sert à une chose : vous éviter de recopier. Elle lit, propose, et vous 
 
 ## Les commandes reçues par message
 
-Vous collez un message WhatsApp ou un e-mail, ou vous prenez en photo une liste écrite à la main : la commande est prête, avec les articles de votre catalogue. Vous vérifiez, puis vous validez.
+Vous prenez en photo une liste écrite à la main, ou vous collez un message compliqué : l’IA prépare la commande avec les articles de votre catalogue. Vous vérifiez, puis vous validez.
 
 ## La commande dictée
 
@@ -533,13 +545,17 @@ Le restaurant photographie une facture papier d’un fournisseur et voit ce que 
 
 ## Les traductions
 
-E-mails, SMS et notifications partent dans la langue de chaque client : français, allemand, italien ou anglais.
+E-mails, SMS et notifications partent dans la langue de chaque client : français, allemand, italien ou anglais. Dans Messages, « Traduire » affiche un message dans votre langue, si vous le demandez.
 
 ## L’assistant du site
 
 Le bouton « Une question ? » répond à partir de nos questions fréquentes, et renvoie vers nous quand il ne sait pas.
 
 ## Calculé à partir de vos commandes, sans IA
+
+## Les messages de commande simples
+
+Un message collé avec des articles et des quantités est lu tout de suite dans la page, sans rien envoyer à une IA.
 
 ## Les relances et le plan d’appels
 

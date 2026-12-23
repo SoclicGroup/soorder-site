@@ -128,6 +128,7 @@ SoOrder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genè
 - [Démarrer comme fournisseur | Centre d’aide](https://soorder.ch/aide/demarrer-fournisseur): La page Démarrage liste ce qu’il faut faire pour recevoir vos premières commandes, et coche chaque étape faite.
 - [Importer son catalogue depuis Excel | Centre d’aide](https://soorder.ch/aide/importer-catalogue): Mettez tous vos articles en ligne en une fois, depuis votre liste de prix Excel ou CSV.
 - [Inviter ses clients | Centre d’aide](https://soorder.ch/aide/inviter-clients): Faites passer vos clients actuels sur SoOrder : inscrits avec votre lien, ils vous suivent automatiquement.
+- [Enregistrer ses commandes habituelles | Centre d’aide](https://soorder.ch/aide/listes-habituelles): Une liste garde vos articles et leurs quantités. Vous la commandez d’un clic, ou elle part seule chaque semaine.
 - [Passer une commande | Centre d’aide](https://soorder.ch/aide/passer-commande): Remplissez un seul panier, même chez plusieurs fournisseurs : chacun reçoit sa commande.
 - [Préparer les commandes et imprimer les étiquettes | Centre d’aide](https://soorder.ch/aide/preparation-etiquettes): La page Préparation regroupe les commandes du jour, avec la liste de prélèvement et une étiquette par colis.
 - [Le QR code du bon de livraison | Centre d’aide](https://soorder.ch/aide/qr-bon-de-livraison): Votre client scanne le bon et la même commande s’ouvre déjà remplie. Il peut aussi vous signaler un problème sur la livraison.
