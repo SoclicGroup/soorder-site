@@ -537,6 +537,10 @@ Oui. Vous pouvez rendre votre catalogue visible uniquement par les restaurants q
 
 Un abonnement mensuel, sans engagement. Le prix est indiqué sur la page Fournisseurs.
 
+### SoOrder prend-il une commission ?
+
+Non. Vous payez un abonnement, jamais un pourcentage de vos commandes. Si un fournisseur propose le paiement en ligne par carte ou TWINT, seuls s’appliquent les frais du prestataire de paiement, à la charge du fournisseur.
+
 ### Que se passe-t-il si j’arrête ?
 
 Vous résiliez avant la fin du mois et le mois suivant n’est pas facturé. Avant de partir, vous pouvez exporter vos commandes et vos écritures comptables.

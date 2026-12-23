@@ -399,6 +399,10 @@ SUP_FAQ = {
     ('What happens if I stop?', 'You cancel before the end of the month and the following month is not charged. Before leaving, you can export your orders and accounting entries.'),
     ('Where is my data?', 'In a database hosted in the European Union. Each business only sees its own data, and your purchase prices are never visible to your clients.')],
 }
+# Commission : même texte que sur l'accueil (vente_textes.py), placée après la question du prix
+from vente_textes import T as _V
+_k = [q for q, _ in SUP_FAQ['fr']].index('Combien ça coûte ?') + 1
+for _i, _l in enumerate(('fr', 'de', 'it', 'en')): SUP_FAQ[_l].insert(_k, (_V['q_c'][_i], _V['q_ca'][_i]))
 
 # Modèles à imprimer : id, puis par langue (titre, description, ce que fait SoOrder)
 TEMPLATES = [
