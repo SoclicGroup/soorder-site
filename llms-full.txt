@@ -71,7 +71,7 @@ Plus besoin d’appeler ni de relancer : tout passe par l’app.
 
 ### Téléphone et ordinateur
 
-L’application sur Android, le navigateur sur iPhone et sur ordinateur. Un seul panier pour toute votre équipe.
+L’application sur Android, le navigateur sur iPhone et sur ordinateur. Un seul panier pour toute votre équipe. Dans le navigateur, collez votre liste WhatsApp ou Excel : SoOrder retrouve les articles.
 
 Comment ça marche
 ## Démarrez en 3 étapes.
@@ -409,7 +409,7 @@ Non. Vous les invitez par SMS et e-mail depuis SoOrder, à votre rythme. Un clie
 
 ### Un restaurant peut-il commander sans compte ?
 
-Oui. Dans Clients, onglet « Commandes sans compte », envoyez-lui son lien : il voit votre catalogue avec ses prix, choisit sa date de livraison et envoie sa commande. Après 3 commandes, il crée son compte et retrouve ses prix et son historique.
+Oui. Dans Clients, onglet « Commandes sans compte », envoyez-lui son lien : il voit votre catalogue avec ses prix, choisit sa date de livraison et envoie sa commande. Il répond aussi par ce lien à vos propositions, un remplacement par exemple. Après 3 commandes, il crée son compte et retrouve ses prix et son historique.
 
 ### À quoi sert le QR code de mes bons de livraison ?
 
