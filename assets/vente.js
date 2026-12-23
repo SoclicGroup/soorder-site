@@ -105,9 +105,10 @@
   var rl = d.querySelector('.v-rl');
   if (rl && !still && 'IntersectionObserver' in window) (function () {
     var n = 0, tot = all('li', rl).length, nb = rl.querySelector('.v-rl-h b'), parti = false;
-    rl.classList.add('va'); nb.textContent = '0';
+    rl.classList.add('va');
     function suite() { n++; rl.style.setProperty('--n', n); nb.textContent = n; if (n < tot) setTimeout(suite, 850); }
-    seen(rl, function (v) { if (v && !parti) { parti = true; setTimeout(suite, 700); } }, { threshold: 0.35 });
+    n = 1; rl.style.setProperty('--n', 1); nb.textContent = '1'; // jamais « 0 commande », même avant le défilement
+    seen(rl, function (v) { if (v && !parti) { parti = true; setTimeout(suite, 900); } }, { threshold: 0.1 });
   })();
 
   /* 3. L'e-mail au fournisseur sans SoOrder, dans sa langue (mêmes phrases que l'envoi réel) */
