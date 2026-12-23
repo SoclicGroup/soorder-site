@@ -439,6 +439,10 @@ Ils utilisent l’application SoOrder pour leur tournée : ordre des arrêts, pr
 
 La QR-facture suisse est créée à la livraison, avec la TVA par taux. Les relances partent automatiquement si vous le souhaitez, et les écritures peuvent être exportées pour votre fiduciaire ou vers Bexio.
 
+### J’ai oublié mon mot de passe. Comment me connecter ?
+
+Sur pro.soorder.ch, entrez votre e-mail et cliquez sur « Recevoir un code par e-mail » : vous recopiez 6 chiffres et votre espace s’ouvre. Pour choisir un nouveau mot de passe, cliquez sur « Mot de passe oublié ? ».
+
 ### Puis-je garder des clients privés ?
 
 Oui. Vous pouvez rendre votre catalogue visible uniquement par les restaurants que vous choisissez. Les autres ne vous voient pas.
@@ -606,7 +610,7 @@ La position d’un livreur n’est partagée qu’à des moments précis : quand
 
 ## Vos comptes
 
-La double authentification est disponible pour les comptes fournisseur et restaurant. Chaque employé a ses propres accès et peut être limité à ce dont il a besoin : commandes, catalogue, factures, livreurs.
+On entre avec son mot de passe, ou avec un code reçu par e-mail, valable 10 minutes et une seule fois. La double authentification est disponible pour les comptes fournisseur et restaurant. Chaque employé a ses propres accès et peut être limité à ce dont il a besoin : commandes, catalogue, factures, livreurs.
 
 ## Vos données vous appartiennent
 

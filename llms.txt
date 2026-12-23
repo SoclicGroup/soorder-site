@@ -133,6 +133,7 @@ SoOrder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genè
 - [Préparer les commandes et imprimer les étiquettes | Centre d’aide](https://soorder.ch/aide/preparation-etiquettes): La page Préparation regroupe les commandes du jour, avec la liste de prélèvement et une étiquette par colis.
 - [Le QR code du bon de livraison | Centre d’aide](https://soorder.ch/aide/qr-bon-de-livraison): Votre client scanne le bon et la même commande s’ouvre déjà remplie. Il peut aussi vous signaler un problème sur la livraison.
 - [Recevoir et confirmer une commande | Centre d’aide](https://soorder.ch/aide/recevoir-commandes): Les commandes arrivent dans Commandes, en direct. Confirmez-les avant l’heure limite.
+- [Se connecter, avec ou sans mot de passe | Centre d’aide](https://soorder.ch/aide/se-connecter): Un code reçu par e-mail suffit pour ouvrir votre espace. Votre mot de passe fonctionne toujours.
 - [Suivre une commande et sa livraison | Centre d’aide](https://soorder.ch/aide/suivre-commande): De l’envoi à la livraison, chaque étape de la commande est visible dans l’application.
 
 ### Glossaire

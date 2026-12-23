@@ -1,6 +1,7 @@
 /* Centre d'aide : recherche dans les guides (titres, résumés et étapes), sans rien envoyer. */
 (function () {
-  var input = document.getElementById('aide-q');
+  // Pas « aide-q » : c'est le champ de la bulle « Une question ? » (aide.js), présente sur la même page
+  var input = document.getElementById('guide-q');
   if (!input) return;
   var norm = function (s) { return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); };
   var cards = [].slice.call(document.querySelectorAll('.aide-card'));

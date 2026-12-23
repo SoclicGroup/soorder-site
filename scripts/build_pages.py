@@ -615,7 +615,7 @@ os.makedirs(os.path.join(ROOT, 'assets'), exist_ok=True)
 for l in ('fr', 'de', 'it', 'en'):
   ui = {k: U[l][k] for k in ('help_btn', 'help_h', 'help_ph', 'help_none', 'help_all', 'help_mail', 'help_close')}
   ui.update({k: U3[l][k] for k in ('help_ask', 'help_ai', 'help_wait', 'help_err', 'help_limit')})
-  qa = [list(x) for x in U[l]['resto_faq']] + [list(x) for x in SUP_FAQ[l]]
+  qa = [list(x) for x in U[l]['resto_faq']]; qa += [list(x) for x in SUP_FAQ[l] if x[0] not in {y[0] for y in qa}]
   links = [[a, LP(l, b)] for a, b in U[l]['help_links']] + [[U3[l]['help_status'], LP(l, '/statut')]]
   json.dump({'ui': ui, 'qa': qa, 'links': links, 'all': LP(l, '/questions-fournisseurs')}, open(os.path.join(ROOT, 'assets', f'aide-{l}.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 gen.append('|'.join(U[l]['foot_trades'] for l in ('fr', 'de', 'it', 'en')))
@@ -931,17 +931,17 @@ for slug, side, shots, c in AIDE:
   title, intro = T(0), T(1)
   steps = ''.join(f'<li><p>{tr(lambda l, c=c, i=i: c[l][2][i])}</p></li>' for i in range(len(c['fr'][2])))
   figs = ''.join(f'<figure><img src="/assets/aide/{sh}_fr.webp" alt="{tr(lambda l, c=c, i=i: c[l][3][i])}" loading="lazy"><figcaption>{tr(lambda l, c=c, i=i: c[l][3][i])}</figcaption></figure>' for i, sh in enumerate(shots))
-  others = ''.join(f'<a href="/aide/{s2}">{tr(lambda l, c2=c2: c2[l][0])}</a>' for s2, sd2, _, c2 in AIDE if s2 != slug and sd2 == side)
+  others = ''.join(f'<a href="/aide/{s2}">{tr(lambda l, c2=c2: c2[l][0])}</a>' for s2, sd2, _, c2 in AIDE if s2 != slug and (s2 in ('demarrer-fournisseur', 'recevoir-commandes', 'passer-commande', 'commander-ordinateur') if side == 'tous' else sd2 in (side, 'tous')))
   page(f'/aide/{slug}', title + ' | ' + au('h1') + ' | SoOrder', intro,
-       f'<div class="pg-head"><h1>{title}</h1><p>{intro}</p></div>\n<p class="aide-where">{au("where_web" if side == "resto" and shots[0].startswith("pro_") else "where_" + side)}</p>\n'
+       f'<div class="pg-head"><h1>{title}</h1><p>{intro}</p></div>\n<p class="aide-where">{au("where_web" if side == "tous" or side == "resto" and shots[0].startswith("pro_") else "where_" + side)}</p>\n'
        f'<h2 class="ty-sub" style="margin-top:22px">{au("steps")}</h2><ol class="hiw-steps aide-steps" style="margin-top:16px;max-width:760px">{steps}</ol>\n'
        f'<div class="aide-figs {"aide-app" if shots[0].startswith(("app_", "pro_qr")) else "aide-pro"}">{figs}</div><p class="aide-note">{au("note")}</p>\n'
        f'<h2 class="ty-sub">{au("others")}</h2><div class="ty-links">{others}<a href="/aide">{au("all")}</a></div>\n' + (SUPCTA() if side == 'sup' else CTA2()))
   kw = ''.join(f'<span>{tr(lambda l, c=c, i=i: c[l][2][i])}</span>' for i in range(len(c['fr'][2])))
-  cards[side] += f'<a class="ty-card aide-card" href="/aide/{slug}"><h3 style="margin:0 0 8px;font-size:21px;font-weight:800">{title}</h3><p>{intro}</p><span hidden>{kw}</span></a>'
+  for g in (('sup', 'resto') if side == 'tous' else (side,)): cards[g] += f'<a class="ty-card aide-card" href="/aide/{slug}"><h3 style="margin:0 0 8px;font-size:21px;font-weight:800">{title}</h3><p>{intro}</p><span hidden>{kw}</span></a>'
 page('/aide', au('title') + ' | SoOrder', au('desc'),
      f'<div class="pg-head"><h1>{au("h1")}</h1><p>{au("intro")}</p></div>\n'
-     f'<div class="aide-search" role="search"><label for="aide-q">{au("search")}</label><input id="aide-q" type="search" placeholder="{au("ph")}" autocomplete="off"></div>\n'
+     f'<div class="aide-search" role="search"><label for="guide-q">{au("search")}</label><input id="guide-q" type="search" placeholder="{au("ph")}" autocomplete="off"></div>\n'
      f'<section class="aide-group"><h2 class="ty-sub">{au("sup")}</h2><div class="ty-grid">{cards["sup"]}</div></section>\n'
      f'<section class="aide-group"><h2 class="ty-sub">{au("resto")}</h2><div class="ty-grid">{cards["resto"]}</div></section>\n'
      f'<p class="ca-none" aria-live="polite" hidden>{au("none")}</p>\n'
