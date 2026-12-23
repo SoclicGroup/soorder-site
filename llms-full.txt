@@ -95,9 +95,40 @@ Reprenez une commande passée en un geste, ou laissez votre liste habituelle par
 
 L’application sur Android, le navigateur sur iPhone et sur ordinateur. Un seul panier pour toute votre équipe. Dans le navigateur, collez votre liste WhatsApp ou Excel : SoOrder retrouve les articles.
 
+## Votre boucher n’est pas sur SoOrder ? Il reçoit quand même votre commande.
+
+Elle part par e-mail, dans sa langue. Il confirme d’un clic, sans compte et sans rien installer.
+
+Changez la langue de l’e-mail
+Français Deutsch Italiano English
+
+CO Commande de Café Ondeline Café Ondeline, commandes@soorder.ch
+
+Bonjour,
+
+Café Ondeline vous passe la commande suivante.
+
+Quantité
+
+Article
+
+4 kg
+
+Entrecôte
+
+3 kg
+
+Bœuf haché
+
+2 kg
+
+Blanc de poulet
+Confirmer la réception
+Boucherie Ferlan a confirmé Livraison demain, 6h-8h
+
 ## Combien d’heures récupérez-vous ?
 
-### Votre mois
+6 heures retrouvées chaque mois
 
 ### Commandes passées
 
@@ -110,8 +141,6 @@ L’application sur Android, le navigateur sur iPhone et sur ordinateur. Un seul
 ### Avec SoOrder
 
 2.6 h
-
-6.1 heures retrouvées chaque mois
 
 pour CHF 29 par mois
 
@@ -135,13 +164,13 @@ Ajoutez ceux avec qui vous travaillez déjà ou découvrez-en de nouveaux.
 
 Passez commande en 3 clics et suivez chaque livraison jusqu’à votre porte.
 
-Tarif
 ## Un seul abonnement. Tout l’essentiel est inclus.
 
 Un prix fixe chaque mois, quel que soit le nombre de fournisseurs et de commandes. Sans engagement.
-Restaurateurs
+
 ### Commandez plus vite
-CHF 29 / mois 14 jours gratuits, aucun débit avant la fin de l’essai Essayer 14 jours gratuits Inclus
+
+Restaurants Bars Hôtels Traiteurs
 
 - Tous vos fournisseurs dans une seule app
 
@@ -163,7 +192,33 @@ CHF 29 / mois 14 jours gratuits, aucun débit avant la fin de l’essai Essayer 
 
 - Messages traduits entre vous et vos fournisseurs
 
-Sans engagement. Ou CHF 290 / an, 2 mois offerts Option Pro+ pour mieux maîtriser vos achats : CHF 19 / mois. Deux options à CHF 9 / mois chacune, incluses dans Pro+ : tablette de cuisine, lecture illimitée des factures par l’IA.
+### Commission sur vos commandes
+
+0.00
+
+### Chaque fournisseur en plus
+
+0.00
+
+### Mise en service
+
+0.00
+
+### Abonnement
+
+29.00
+
+CHF 29 / mois
+
+14 jours gratuits, aucun débit avant la fin de l’essai
+Essayer 14 jours gratuits
+Sans engagement. Ou CHF 290 / an, 2 mois offerts
+
+### Options et conditions
+
+Option Pro+ pour mieux maîtriser vos achats : CHF 19 / mois.
+
+Deux options à CHF 9 / mois chacune, incluses dans Pro+ : tablette de cuisine, lecture illimitée des factures par l’IA.
 
 Questions fréquentes
 ## Questions de restaurateurs.
@@ -194,6 +249,7 @@ Oui, à tout moment. Résiliez avant la fin du mois en cours et le mois suivant 
 ## Prêt à commander autrement ?
 
 Créez votre compte en quelques minutes et passez votre première commande aujourd’hui.
+
 Créer mon compte Nous contacter
 
 ## La lettre du mois pour les restaurateurs
@@ -216,15 +272,29 @@ Adresse : https://soorder.ch/fournisseurs
 
 Pour les fournisseurs
 
-# Développez votre réseau de clients.
+# Vous dormez. Vos commandes arrivent, déjà écrites.
 
-Recevez les commandes des restaurateurs en temps réel, gérez vos clients, vos livreurs et vos ventes depuis un seul tableau de bord.
+Fini les messages vocaux à réécouter au petit matin. Chaque restaurant commande dans votre catalogue, à vos prix, et vous préparez.
 
 Essayer 14 jours gratuits Voir la démo, sans compte
 
 Aucun débit avant la fin de l’essai. Sans engagement.
 
-Nouvelle commande Hôtel Belvane, SO-2612-1047
+6 commandes reçues cette nuit
+
+- 04:36 Café Solenne 9 articles
+
+- 00:12 Auberge Ferlune 6 articles
+
+- 23:40 Pizzeria Nardello 8 articles
+
+- 23:18 Hôtel Belvane 23 articles
+
+- 22:51 Brasserie Orvane 11 articles
+
+- 22:43 Café Ondeline 4 articles
+
+Exemple
 
 - 0 % de commission Vous payez un abonnement, jamais un pourcentage.
 
@@ -369,13 +439,20 @@ Ajoutez vos produits, vos prix et vos disponibilités.
 
 Les commandes arrivent en temps réel : préparez, livrez, c’est suivi.
 
-Tarif
 ## Un prix selon votre taille. Tout l’essentiel est inclus.
 
 Votre formule dépend du nombre de restaurants qui commandent chez vous et s’ajuste toute seule. Sans engagement au mois, ou 2 mois offerts à l’année.
-Fournisseurs
+
 ### Développez votre réseau
-dès CHF 99 / mois payé à l’année, ou dès CHF 119 au mois 14 jours gratuits, aucun débit avant la fin de l’essai Essayer 14 jours gratuits Inclus
+
+Grossistes Primeurs Boissons Boucheries
+Combien de restaurants vous commandent chaque mois ? 20
+- Essentiel CHF 99
+
+- Pro CHF 229
+
+- Entreprise CHF 599
+À l’année Au mois
 - Commandes reçues en temps réel
 
 - Catalogue produits en ligne
@@ -385,6 +462,30 @@ dès CHF 99 / mois payé à l’année, ou dès CHF 119 au mois 14 jours gratuit
 - Nouveaux clients restaurateurs
 
 - Factures avec QR-facture et bons de livraison
+
+### Commission sur vos ventes
+
+0.00
+
+### Chaque commande reçue
+
+0.00
+
+### Mise en service
+
+0.00
+
+### Abonnement Essentiel
+
+99.00
+
+CHF 99 / mois
+
+14 jours gratuits, aucun débit avant la fin de l’essai
+Essayer 14 jours gratuits
+Prix par mois. Client actif : un restaurant qui a commandé chez vous au cours des 30 derniers jours. Votre formule s’ajuste toute seule. Sans engagement au mois.
+
+### Options et conditions
 
 Formule
 
@@ -409,7 +510,10 @@ Entreprise plus de 100 clients actifs, Pro+ et CRM inclus
 CHF 599
 
 CHF 719
-Prix par mois. Client actif : un restaurant qui a commandé chez vous au cours des 30 derniers jours. Votre formule s’ajuste toute seule. Sans engagement au mois. Application livreur : CHF 15 / mois par livreur. Accès d’équipe : 3 en Essentiel, 10 en Pro, illimités en Entreprise, puis CHF 9 / mois par personne. Abonnement offert à un restaurant : CHF 19 / mois. Options Pro+ (CHF 39), CRM (CHF 49) et Tendances du marché (CHF 29). Top Rank et outils marketing : à la carte, payés en crédits. Pro+ comprend le plan du dépôt en 3D, l’écran et l’app du dépôt, plusieurs dépôts et les analyses avancées.
+
+Application livreur : CHF 15 / mois par livreur. Accès d’équipe : 3 en Essentiel, 10 en Pro, illimités en Entreprise, puis CHF 9 / mois par personne. Abonnement offert à un restaurant : CHF 19 / mois. Options Pro+ (CHF 39), CRM (CHF 49) et Tendances du marché (CHF 29). Top Rank et outils marketing : à la carte, payés en crédits.
+
+Pro+ comprend le plan du dépôt en 3D, l’écran et l’app du dépôt, plusieurs dépôts et les analyses avancées.
 
 Questions fréquentes
 ## Questions de fournisseurs.
@@ -437,6 +541,7 @@ Oui, à tout moment. Résiliez avant la fin du mois en cours et le mois suivant 
 ## Prêt à développer vos ventes ?
 
 Rejoignez SoOrder et recevez vos premières commandes de restaurateurs.
+
 Devenir partenaire Nous contacter
 
 Essayer 14 jours gratuits

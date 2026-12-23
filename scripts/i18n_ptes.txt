@@ -2853,3 +2853,58 @@ Commander la même chose|Encomendar o mesmo|Pedir lo mismo
 0 % de commission.|0 % de comissão.|0 % de comisión.
 Vos ventes restent vos ventes.|As suas vendas continuam a ser suas.|Sus ventas siguen siendo suyas.
 Vous gardez vos clients, vos prix et votre marge. SoOrder coûte un abonnement, pas un pourcentage.|Fica com os seus clientes, os seus preços e a sua margem. A SoOrder custa uma assinatura, não uma percentagem.|Conserva sus clientes, sus precios y su margen. SoOrder cuesta una suscripción, no un porcentaje.
+Votre livraison arrive|A sua entrega está a chegar|Su entrega está llegando
+Primeurs Valdor, vers 07:10|Primeurs Valdor, por volta das 07:10|Primeurs Valdor, hacia las 07:10
+Entrecôte|Entrecôte|Entrecot
+Filet de saumon|Filete de salmão|Filete de salmón
+Baguettes|Baguetes|Baguettes
+Chez vos fournisseurs|Nos seus fornecedores|En sus proveedores
+Dépôt|Armazém|Almacén
+Abonnement|Assinatura|Suscripción
+Commission sur vos commandes|Comissão sobre as encomendas|Comisión sobre sus pedidos
+Chaque fournisseur en plus|Cada fornecedor a mais|Cada proveedor más
+Mise en service|Ativação|Puesta en marcha
+Options et conditions|Opções e condições|Opciones y condiciones
+Combien de restaurants vous commandent chaque mois ?|Quantos restaurantes lhe encomendam por mês?|¿Cuántos restaurantes le piden cada mes?
+Chaque commande reçue|Cada encomenda recebida|Cada pedido recibido
+Commission sur vos ventes|Comissão sobre as vendas|Comisión sobre sus ventas
+Un seul panier pour le primeur, le boucher et le poissonnier.|Um só carrinho para legumes, carne e peixe.|Un solo carrito para la verdura, la carne y el pescado.
+Chacun reçoit sa commande aussitôt, sans appel ni papier.|Cada fornecedor recebe logo a sua encomenda, sem telefonemas nem papel.|Cada proveedor recibe su pedido al momento, sin llamadas ni papel.
+Le service est fini.|O serviço acabou.|El servicio ha terminado.
+Il reste les commandes.|Faltam as encomendas.|Faltan los pedidos.
+Le primeur ne répond plus, le boucher est sur messagerie, et votre liste est encore dans votre tête.|A frutaria já não atende, no talho responde o gravador, e a sua lista ainda está na cabeça.|El frutero ya no contesta, en la carnicería salta el contestador, y su lista sigue en la cabeza.
+C’est envoyé.|Está enviado.|Enviado.
+Vous rentrez.|Vai para casa.|Se va a casa.
+Un panier, un bouton. Chaque fournisseur reçoit sa commande, par écrit.|Um carrinho, um botão. Cada fornecedor recebe a sua encomenda, por escrito.|Un carrito, un botón. Cada proveedor recibe su pedido, por escrito.
+Le primeur prépare.|A frutaria prepara.|El frutero prepara.
+Vos articles, vos quantités, vos remarques : tout est déjà écrit sur la commande.|Os seus artigos, as suas quantidades, as suas notas: já está tudo escrito na encomenda.|Sus artículos, sus cantidades, sus notas: todo está ya escrito en el pedido.
+C’est en route.|Está a caminho.|Está en camino.
+Vous êtes prévenu.|Recebe um aviso.|Recibe un aviso.
+Quand le livreur part vers vous, une notification vous donne l’heure d’arrivée.|Quando o estafeta parte ao seu encontro, uma notificação indica a hora de chegada.|Cuando el repartidor sale hacia usted, una notificación le da la hora de llegada.
+C’est livré, signé.|Entregue, assinado.|Entregado, firmado.
+La cuisine commence.|A cozinha começa.|La cocina empieza.
+Vous contrôlez, vous signez. Il manque un colis ? Une photo suffit pour le signaler.|Verifica, assina. Falta um volume? Basta uma fotografia para o comunicar.|Comprueba, firma. ¿Falta un bulto? Basta una foto para avisar.
+À faire avant de rentrer|A fazer antes de ir para casa|Antes de volver a casa
+Appeler le primeur|Ligar para a frutaria|Llamar al frutero
+Relancer le boucher|Insistir com o talho|Insistir al carnicero
+Trouver le prix du saumon|Procurar o preço do salmão|Buscar el precio del salmón
+Recopier la liste de lundi|Copiar a lista de segunda|Copiar la lista del lunes
+CHF 2.10 / pièce|CHF 2.10 / unidade|CHF 2.10 / pieza
+Envoyée à 22:43|Enviada às 22:43|Enviado a las 22:43
+En préparation|Em preparação|En preparación
+En route|A caminho|En camino
+Livrée à 07:10|Entregue às 07:10|Entregado a las 07:10
+Votre boucher n’est pas sur SoOrder ?|O seu talho não está na SoOrder?|¿Su carnicero no está en SoOrder?
+Il reçoit quand même votre commande.|Recebe a encomenda na mesma.|Recibe su pedido igualmente.
+Changez la langue de l’e-mail|Mude a língua do e-mail|Cambie el idioma del correo
+Boucherie Ferlan a confirmé|Boucherie Ferlan confirmou|Boucherie Ferlan ha confirmado
+Elle part par e-mail, dans sa langue. Il confirme d’un clic, sans compte et sans rien installer.|Segue por e-mail, na língua dele. Confirma com um clique, sem conta e sem instalar nada.|Sale por correo, en su idioma. Confirma con un clic, sin cuenta y sin instalar nada.
+Blanc de poulet|Peito de frango|Pechuga de pollo
+articles|artigos|artículos
+Vous dormez.|Está a dormir.|Usted duerme.
+Vos commandes arrivent,|As encomendas chegam,|Sus pedidos llegan,
+déjà écrites.|já escritas.|ya escritos.
+Fini les messages vocaux à réécouter au petit matin. Chaque restaurant commande dans votre catalogue, à vos prix, et vous préparez.|Acabaram as mensagens de voz para ouvir de madrugada. Cada restaurante encomenda no seu catálogo, aos seus preços, e só tem de preparar.|Se acabaron los mensajes de voz al amanecer. Cada restaurante pide en su catálogo, a sus precios, y usted prepara.
+commandes reçues cette nuit|encomendas recebidas esta noite|pedidos recibidos esta noche
+Envoyer les %n commandes|Enviar as %n encomendas|Enviar los %n pedidos
+%n commandes envoyées|%n encomendas enviadas|%n pedidos enviados

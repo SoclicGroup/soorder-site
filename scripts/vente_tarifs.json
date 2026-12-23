@@ -1,0 +1,546 @@
+{
+ "fr": {
+  "r": {
+   "tag": "Restaurateurs",
+   "h3": "Commandez plus vite",
+   "mois": "/ mois",
+   "essai": "14 jours gratuits, aucun débit avant la fin de l’essai",
+   "pour": [
+    "Restaurants",
+    "Bars",
+    "Hôtels",
+    "Traiteurs"
+   ],
+   "cta": "Essayer 14 jours gratuits",
+   "inclus": "Inclus",
+   "liste": [
+    "Tous vos fournisseurs dans une seule app",
+    "Commande en 3 clics",
+    "Suivi des livraisons en temps réel",
+    "Historique complet de vos achats",
+    "Sur Android, iPhone et ordinateur",
+    "Listes habituelles envoyées toutes seules",
+    "Liste WhatsApp ou Excel collée, articles retrouvés",
+    "Remplacement choisi d’avance si un article manque",
+    "Fournisseurs hors SoOrder : commande par e-mail",
+    "Messages traduits entre vous et vos fournisseurs"
+   ],
+   "notes": [
+    "Sans engagement. Ou CHF 290 / an, 2 mois offerts",
+    "Option Pro+ pour mieux maîtriser vos achats : CHF 19 / mois.",
+    "Deux options à CHF 9 / mois chacune, incluses dans Pro+ : tablette de cuisine, lecture illimitée des factures par l’IA."
+   ],
+   "solo": [
+    "Un seul abonnement.<br><span class=\"light\">Tout l’essentiel est inclus.</span>",
+    "Un prix fixe chaque mois, quel que soit le nombre de fournisseurs et de commandes. Sans engagement."
+   ],
+   "notes_page": [
+    "Sans engagement. Ou CHF 290 / an, 2 mois offerts",
+    "Option Pro+ pour mieux maîtriser vos achats : CHF 19 / mois.",
+    "Deux options à CHF 9 / mois chacune, incluses dans Pro+ : tablette de cuisine, lecture illimitée des factures par l’IA."
+   ],
+   "fin": [
+    "Prêt à commander<br><span class=\"light\">autrement ?</span>",
+    "Créez votre compte en quelques minutes et passez votre première commande aujourd’hui.",
+    [
+     "https://pro.soorder.ch/#/inscription?type=restaurant",
+     "Créer mon compte"
+    ],
+    [
+     "/#contact",
+     "Nous contacter"
+    ]
+   ]
+  },
+  "f": {
+   "tag": "Fournisseurs",
+   "h3": "Développez votre réseau",
+   "mois": "/ mois",
+   "essai": "14 jours gratuits, aucun débit avant la fin de l’essai",
+   "pour": [
+    "Grossistes",
+    "Primeurs",
+    "Boissons",
+    "Boucheries"
+   ],
+   "cta": "Essayer 14 jours gratuits",
+   "inclus": "Inclus",
+   "liste": [
+    "Commandes reçues en temps réel",
+    "Catalogue produits en ligne",
+    "Gestion des clients, livreurs et ventes",
+    "Nouveaux clients restaurateurs",
+    "Factures avec QR-facture et bons de livraison"
+   ],
+   "notes": [
+    "Prix par mois. Client actif : un restaurant qui a commandé chez vous au cours des 30 derniers jours. Votre formule s’ajuste toute seule. Sans engagement au mois.",
+    "Application livreur : CHF 15 / mois par livreur. Accès d’équipe : 3 en Essentiel, 10 en Pro, illimités en Entreprise, puis CHF 9 / mois par personne. Abonnement offert à un restaurant : CHF 19 / mois. Options Pro+ (CHF 39), CRM (CHF 49) et Tendances du marché (CHF 29). Top Rank et outils marketing : à la carte, payés en crédits."
+   ],
+   "des": "dès<br>CHF",
+   "base": "payé à l’année, ou dès CHF 119 au mois",
+   "tete": [
+    "Formule",
+    "À l’année",
+    "Au mois"
+   ],
+   "formules": [
+    [
+     "Essentiel",
+     "jusqu’à 30 clients actifs",
+     "CHF 99",
+     "CHF 119"
+    ],
+    [
+     "Pro",
+     "jusqu’à 100 clients actifs, Pro+ inclus",
+     "CHF 229",
+     "CHF 275"
+    ],
+    [
+     "Entreprise",
+     "plus de 100 clients actifs, Pro+ et CRM inclus",
+     "CHF 599",
+     "CHF 719"
+    ]
+   ],
+   "solo": [
+    "Un prix selon votre taille.<br><span class=\"light\">Tout l’essentiel est inclus.</span>",
+    "Votre formule dépend du nombre de restaurants qui commandent chez vous et s’ajuste toute seule. Sans engagement au mois, ou 2 mois offerts à l’année."
+   ],
+   "notes_page": [
+    "Prix par mois. Client actif : un restaurant qui a commandé chez vous au cours des 30 derniers jours. Votre formule s’ajuste toute seule. Sans engagement au mois.",
+    "Application livreur : CHF 15 / mois par livreur. Accès d’équipe : 3 en Essentiel, 10 en Pro, illimités en Entreprise, puis CHF 9 / mois par personne. Abonnement offert à un restaurant : CHF 19 / mois. Options Pro+ (CHF 39), CRM (CHF 49) et Tendances du marché (CHF 29). Top Rank et outils marketing : à la carte, payés en crédits.",
+    "Pro+ comprend le plan du dépôt en 3D, l’écran et l’app du dépôt, plusieurs dépôts et les analyses avancées."
+   ],
+   "fin": [
+    "Prêt à développer<br><span class=\"light\">vos ventes ?</span>",
+    "Rejoignez SoOrder et recevez vos premières commandes de restaurateurs.",
+    [
+     "https://pro.soorder.ch/#/inscription?type=fournisseur",
+     "Devenir partenaire"
+    ],
+    [
+     "/#contact",
+     "Nous contacter"
+    ]
+   ]
+  },
+  "confiance": [
+   "Sans engagement",
+   "Inscription en quelques minutes",
+   "Disponible sur Android, bientôt sur iPhone"
+  ],
+  "tete": {
+   "e": "Tarifs",
+   "h": "Un prix clair.<br><span class=\"light\">Sans surprise.</span>"
+  }
+ },
+ "de": {
+  "r": {
+   "tag": "Restaurants",
+   "h3": "Schneller bestellen",
+   "mois": "/ Monat",
+   "essai": "14 Tage gratis, keine Belastung vor Ende des Tests",
+   "pour": [
+    "Restaurants",
+    "Bars",
+    "Hotels",
+    "Caterer"
+   ],
+   "cta": "14 Tage gratis testen",
+   "inclus": "Inklusive",
+   "liste": [
+    "Alle Ihre Lieferanten in einer App",
+    "Bestellung mit 3 Klicks",
+    "Lieferungen in Echtzeit verfolgen",
+    "Vollständiger Bestellverlauf",
+    "Auf Android, iPhone und Computer",
+    "Übliche Listen, die von selbst rausgehen",
+    "WhatsApp- oder Excel-Liste eingefügt, Artikel erkannt",
+    "Ersatz im Voraus gewählt, falls ein Artikel fehlt",
+    "Lieferanten ohne SoOrder: Bestellung per E-Mail",
+    "Übersetzte Nachrichten zwischen Ihnen und Ihren Lieferanten"
+   ],
+   "notes": [
+    "Ohne Vertragsbindung. Oder CHF 290 / Jahr, 2 Monate geschenkt",
+    "Option Pro+ für mehr Kontrolle über Ihre Einkäufe: CHF 19 / Monat.",
+    "Zwei Optionen für je CHF 9 / Monat, in Pro+ enthalten: Küchen-Tablet, unbegrenztes Lesen von Rechnungen mit KI."
+   ],
+   "solo": [
+    "Ein einziges Abo.<br><span class=\"light\">Alles Wesentliche inklusive.</span>",
+    "Ein fester Monatspreis, unabhängig von der Anzahl Lieferanten und Bestellungen. Ohne Vertragsbindung."
+   ],
+   "notes_page": [
+    "Ohne Vertragsbindung. Oder CHF 290 / Jahr, 2 Monate geschenkt",
+    "Option Pro+ für mehr Kontrolle über Ihre Einkäufe: CHF 19 / Monat.",
+    "Zwei Optionen für je CHF 9 / Monat, in Pro+ enthalten: Küchen-Tablet, unbegrenztes Lesen von Rechnungen mit KI."
+   ],
+   "fin": [
+    "Bereit, anders<br><span class=\"light\">zu bestellen?</span>",
+    "Erstellen Sie Ihr Konto in wenigen Minuten und geben Sie noch heute Ihre erste Bestellung auf.",
+    [
+     "https://pro.soorder.ch/#/inscription?type=restaurant",
+     "Konto erstellen"
+    ],
+    [
+     "/de/#contact",
+     "Kontakt aufnehmen"
+    ]
+   ]
+  },
+  "f": {
+   "tag": "Lieferanten",
+   "h3": "Erweitern Sie Ihr Netzwerk",
+   "mois": "/ Monat",
+   "essai": "14 Tage gratis, keine Belastung vor Ende des Tests",
+   "pour": [
+    "Grosshändler",
+    "Gemüsehändler",
+    "Getränke",
+    "Metzgereien"
+   ],
+   "cta": "14 Tage gratis testen",
+   "inclus": "Inklusive",
+   "liste": [
+    "Bestellungen in Echtzeit",
+    "Online-Produktkatalog",
+    "Verwaltung von Kunden, Fahrern und Verkäufen",
+    "Neue Gastronomie-Kunden",
+    "Rechnungen mit QR-Rechnung und Lieferscheine"
+   ],
+   "notes": [
+    "Preise pro Monat. Aktiver Kunde: ein Restaurant, das in den letzten 30 Tagen bei Ihnen bestellt hat. Ihr Paket passt sich von selbst an. Monatlich ohne Vertragsbindung.",
+    "Fahrer-App: CHF 15 / Monat pro Fahrer. Team-Zugänge: 3 in Essential, 10 in Pro, unbegrenzt in Enterprise, danach CHF 9 / Monat pro Person. Einem Restaurant geschenktes Abo: CHF 19 / Monat. Optionen Pro+ (CHF 39), CRM (CHF 49) und Markttrends (CHF 29). Top Rank und Marketing-Tools: nach Bedarf, mit Guthaben bezahlt."
+   ],
+   "des": "ab<br>CHF",
+   "base": "bei jährlicher Zahlung, oder ab CHF 119 monatlich",
+   "tete": [
+    "Paket",
+    "Jährlich",
+    "Monatlich"
+   ],
+   "formules": [
+    [
+     "Essential",
+     "bis 30 aktive Kunden",
+     "CHF 99",
+     "CHF 119"
+    ],
+    [
+     "Pro",
+     "bis 100 aktive Kunden, Pro+ inklusive",
+     "CHF 229",
+     "CHF 275"
+    ],
+    [
+     "Enterprise",
+     "über 100 aktive Kunden, Pro+ und CRM inklusive",
+     "CHF 599",
+     "CHF 719"
+    ]
+   ],
+   "solo": [
+    "Ein Preis nach Ihrer Grösse.<br><span class=\"light\">Alles Wesentliche inklusive.</span>",
+    "Ihr Paket richtet sich nach der Zahl der Restaurants, die bei Ihnen bestellen, und passt sich von selbst an. Monatlich ohne Vertragsbindung, oder 2 Monate geschenkt bei jährlicher Zahlung."
+   ],
+   "notes_page": [
+    "Preise pro Monat. Aktiver Kunde: ein Restaurant, das in den letzten 30 Tagen bei Ihnen bestellt hat. Ihr Paket passt sich von selbst an. Monatlich ohne Vertragsbindung.",
+    "Fahrer-App: CHF 15 / Monat pro Fahrer. Team-Zugänge: 3 in Essential, 10 in Pro, unbegrenzt in Enterprise, danach CHF 9 / Monat pro Person. Einem Restaurant geschenktes Abo: CHF 19 / Monat. Optionen Pro+ (CHF 39), CRM (CHF 49) und Markttrends (CHF 29). Top Rank und Marketing-Tools: nach Bedarf, mit Guthaben bezahlt.",
+    "Pro+ umfasst den Lagerplan in 3D, Bildschirm und App für das Lager, mehrere Lager und erweiterte Analysen."
+   ],
+   "fin": [
+    "Bereit, Ihren Umsatz<br><span class=\"light\">zu steigern?</span>",
+    "Treten Sie SoOrder bei und erhalten Sie Ihre ersten Bestellungen von Gastronomen.",
+    [
+     "https://pro.soorder.ch/#/inscription?type=fournisseur",
+     "Partner werden"
+    ],
+    [
+     "/de/#contact",
+     "Kontakt aufnehmen"
+    ]
+   ]
+  },
+  "confiance": [
+   "Ohne Vertragsbindung",
+   "Anmeldung in wenigen Minuten",
+   "Für Android verfügbar, bald für iPhone"
+  ],
+  "tete": {
+   "e": "Preise",
+   "h": "Ein klarer Preis.<br><span class=\"light\">Ohne Überraschungen.</span>"
+  }
+ },
+ "it": {
+  "r": {
+   "tag": "Ristoratori",
+   "h3": "Ordinate più velocemente",
+   "mois": "/ mese",
+   "essai": "14 giorni gratis, nessun addebito prima della fine della prova",
+   "pour": [
+    "Ristoranti",
+    "Bar",
+    "Hotel",
+    "Catering"
+   ],
+   "cta": "Prova 14 giorni gratis",
+   "inclus": "Incluso",
+   "liste": [
+    "Tutti i vostri fornitori in un’unica app",
+    "Ordine in 3 clic",
+    "Consegne tracciate in tempo reale",
+    "Storico completo dei vostri acquisti",
+    "Su Android, iPhone e computer",
+    "Liste abituali inviate da sole",
+    "Lista WhatsApp o Excel incollata, articoli ritrovati",
+    "Sostituzione scelta in anticipo se manca un articolo",
+    "Fornitori fuori da SoOrder: ordine per e-mail",
+    "Messaggi tradotti tra voi e i vostri fornitori"
+   ],
+   "notes": [
+    "Senza vincoli. Oppure CHF 290 / anno, 2 mesi gratis",
+    "Opzione Pro+ per gestire meglio i vostri acquisti: CHF 19 / mese.",
+    "Due opzioni a CHF 9 / mese ciascuna, incluse in Pro+: tablet di cucina, lettura illimitata delle fatture con l’IA."
+   ],
+   "solo": [
+    "Un solo abbonamento.<br><span class=\"light\">Tutto l’essenziale è incluso.</span>",
+    "Un prezzo fisso ogni mese, indipendentemente dal numero di fornitori e di ordini. Senza vincoli."
+   ],
+   "notes_page": [
+    "Senza vincoli. Oppure CHF 290 / anno, 2 mesi gratis",
+    "Opzione Pro+ per gestire meglio i vostri acquisti: CHF 19 / mese.",
+    "Due opzioni a CHF 9 / mese ciascuna, incluse in Pro+: tablet di cucina, lettura illimitata delle fatture con l’IA."
+   ],
+   "fin": [
+    "Pronti a ordinare<br><span class=\"light\">in modo diverso?</span>",
+    "Create il vostro account in pochi minuti e fate oggi stesso il vostro primo ordine.",
+    [
+     "https://pro.soorder.ch/#/inscription?type=restaurant",
+     "Crea il mio account"
+    ],
+    [
+     "/it/#contact",
+     "Contattateci"
+    ]
+   ]
+  },
+  "f": {
+   "tag": "Fornitori",
+   "h3": "Ampliate la vostra rete",
+   "mois": "/ mese",
+   "essai": "14 giorni gratis, nessun addebito prima della fine della prova",
+   "pour": [
+    "Grossisti",
+    "Ortofrutta",
+    "Bevande",
+    "Macellerie"
+   ],
+   "cta": "Prova 14 giorni gratis",
+   "inclus": "Incluso",
+   "liste": [
+    "Ordini ricevuti in tempo reale",
+    "Catalogo prodotti online",
+    "Gestione di clienti, fattorini e vendite",
+    "Nuovi clienti ristoratori",
+    "Fatture con QR-fattura e bolle di consegna"
+   ],
+   "notes": [
+    "Prezzi al mese. Cliente attivo: un ristorante che ha ordinato da voi negli ultimi 30 giorni. La vostra formula si adegua da sola. Senza vincoli al mese.",
+    "App fattorino: CHF 15 / mese per fattorino. Accessi del team: 3 in Essenziale, 10 in Pro, illimitati in Impresa, poi CHF 9 / mese per persona. Abbonamento offerto a un ristorante: CHF 19 / mese. Opzioni Pro+ (CHF 39), CRM (CHF 49) e Tendenze di mercato (CHF 29). Top Rank e strumenti di marketing: a consumo, pagati con crediti."
+   ],
+   "des": "da<br>CHF",
+   "base": "con pagamento annuale, oppure da CHF 119 al mese",
+   "tete": [
+    "Formula",
+    "All’anno",
+    "Al mese"
+   ],
+   "formules": [
+    [
+     "Essenziale",
+     "fino a 30 clienti attivi",
+     "CHF 99",
+     "CHF 119"
+    ],
+    [
+     "Pro",
+     "fino a 100 clienti attivi, Pro+ incluso",
+     "CHF 229",
+     "CHF 275"
+    ],
+    [
+     "Impresa",
+     "oltre 100 clienti attivi, Pro+ e CRM inclusi",
+     "CHF 599",
+     "CHF 719"
+    ]
+   ],
+   "solo": [
+    "Un prezzo secondo la vostra dimensione.<br><span class=\"light\">Tutto l’essenziale è incluso.</span>",
+    "La vostra formula dipende dal numero di ristoranti che ordinano da voi e si adegua da sola. Senza vincoli al mese, oppure 2 mesi gratis all’anno."
+   ],
+   "notes_page": [
+    "Prezzi al mese. Cliente attivo: un ristorante che ha ordinato da voi negli ultimi 30 giorni. La vostra formula si adegua da sola. Senza vincoli al mese.",
+    "App fattorino: CHF 15 / mese per fattorino. Accessi del team: 3 in Essenziale, 10 in Pro, illimitati in Impresa, poi CHF 9 / mese per persona. Abbonamento offerto a un ristorante: CHF 19 / mese. Opzioni Pro+ (CHF 39), CRM (CHF 49) e Tendenze di mercato (CHF 29). Top Rank e strumenti di marketing: a consumo, pagati con crediti.",
+    "Pro+ comprende la pianta del deposito in 3D, lo schermo e l’app del deposito, più depositi e le analisi avanzate."
+   ],
+   "fin": [
+    "Pronti a far crescere<br><span class=\"light\">le vostre vendite?</span>",
+    "Unitevi a SoOrder e ricevete i vostri primi ordini dai ristoratori.",
+    [
+     "https://pro.soorder.ch/#/inscription?type=fournisseur",
+     "Diventa partner"
+    ],
+    [
+     "/it/#contact",
+     "Contattateci"
+    ]
+   ]
+  },
+  "confiance": [
+   "Senza vincoli",
+   "Iscrizione in pochi minuti",
+   "Disponibile su Android, presto su iPhone"
+  ],
+  "tete": {
+   "e": "Prezzi",
+   "h": "Un prezzo chiaro.<br><span class=\"light\">Senza sorprese.</span>"
+  }
+ },
+ "en": {
+  "r": {
+   "tag": "Restaurants",
+   "h3": "Order faster",
+   "mois": "/ month",
+   "essai": "14 days free, no charge until the trial ends",
+   "pour": [
+    "Restaurants",
+    "Bars",
+    "Hotels",
+    "Caterers"
+   ],
+   "cta": "Try 14 days free",
+   "inclus": "Included",
+   "liste": [
+    "All your suppliers in one app",
+    "Order in 3 clicks",
+    "Real-time delivery tracking",
+    "Full purchase history",
+    "On Android, iPhone and computer",
+    "Usual lists that go out by themselves",
+    "WhatsApp or Excel list pasted, items found",
+    "Replacement chosen in advance if an item is missing",
+    "Suppliers not on SoOrder: order by email",
+    "Translated messages between you and your suppliers"
+   ],
+   "notes": [
+    "No commitment. Or CHF 290 / year, 2 months free",
+    "Pro+ option for better control of your purchasing: CHF 19 / month.",
+    "Two options at CHF 9 / month each, included in Pro+: kitchen tablet, unlimited AI invoice reading."
+   ],
+   "solo": [
+    "One subscription.<br><span class=\"light\">All the essentials included.</span>",
+    "A fixed monthly price, whatever the number of suppliers and orders. No commitment."
+   ],
+   "notes_page": [
+    "No commitment. Or CHF 290 / year, 2 months free",
+    "Pro+ option for better control of your purchasing: CHF 19 / month.",
+    "Two options at CHF 9 / month each, included in Pro+: kitchen tablet, unlimited AI invoice reading."
+   ],
+   "fin": [
+    "Ready to order<br><span class=\"light\">differently?</span>",
+    "Create your account in minutes and place your first order today.",
+    [
+     "https://pro.soorder.ch/#/inscription?type=restaurant",
+     "Create my account"
+    ],
+    [
+     "/en/#contact",
+     "Contact us"
+    ]
+   ]
+  },
+  "f": {
+   "tag": "Suppliers",
+   "h3": "Grow your network",
+   "mois": "/ month",
+   "essai": "14 days free, no charge until the trial ends",
+   "pour": [
+    "Wholesalers",
+    "Greengrocers",
+    "Drinks",
+    "Butchers"
+   ],
+   "cta": "Try 14 days free",
+   "inclus": "Included",
+   "liste": [
+    "Orders received in real time",
+    "Online product catalogue",
+    "Manage customers, drivers and sales",
+    "New restaurant customers",
+    "Invoices with Swiss QR-bill and delivery notes"
+   ],
+   "notes": [
+    "Prices per month. Active customer: a restaurant that ordered from you in the last 30 days. Your plan adjusts by itself. No commitment when paying monthly.",
+    "Driver app: CHF 15 / month per driver. Team access: 3 in Essential, 10 in Pro, unlimited in Enterprise, then CHF 9 / month per person. Subscription gifted to a restaurant: CHF 19 / month. Pro+ (CHF 39), CRM (CHF 49) and Market trends (CHF 29) options. Top Rank and marketing tools: pay as you go, with credits."
+   ],
+   "des": "from<br>CHF",
+   "base": "billed yearly, or from CHF 119 billed monthly",
+   "tete": [
+    "Plan",
+    "Yearly",
+    "Monthly"
+   ],
+   "formules": [
+    [
+     "Essential",
+     "up to 30 active customers",
+     "CHF 99",
+     "CHF 119"
+    ],
+    [
+     "Pro",
+     "up to 100 active customers, Pro+ included",
+     "CHF 229",
+     "CHF 275"
+    ],
+    [
+     "Enterprise",
+     "over 100 active customers, Pro+ and CRM included",
+     "CHF 599",
+     "CHF 719"
+    ]
+   ],
+   "solo": [
+    "A price that fits your size.<br><span class=\"light\">All the essentials included.</span>",
+    "Your plan depends on the number of restaurants that order from you, and adjusts by itself. No commitment when paying monthly, or 2 months free when paying yearly."
+   ],
+   "notes_page": [
+    "Prices per month. Active customer: a restaurant that ordered from you in the last 30 days. Your plan adjusts by itself. No commitment when paying monthly.",
+    "Driver app: CHF 15 / month per driver. Team access: 3 in Essential, 10 in Pro, unlimited in Enterprise, then CHF 9 / month per person. Subscription gifted to a restaurant: CHF 19 / month. Pro+ (CHF 39), CRM (CHF 49) and Market trends (CHF 29) options. Top Rank and marketing tools: pay as you go, with credits.",
+    "Pro+ includes the 3D warehouse plan, the warehouse screen and app, several warehouses and advanced analytics."
+   ],
+   "fin": [
+    "Ready to grow<br><span class=\"light\">your sales?</span>",
+    "Join SoOrder and receive your first orders from restaurants.",
+    [
+     "https://pro.soorder.ch/#/inscription?type=fournisseur",
+     "Become a partner"
+    ],
+    [
+     "/en/#contact",
+     "Contact us"
+    ]
+   ]
+  },
+  "confiance": [
+   "No commitment",
+   "Sign up in minutes",
+   "Available on Android, coming soon to iPhone"
+  ],
+  "tete": {
+   "e": "Pricing",
+   "h": "Clear pricing.<br><span class=\"light\">No surprises.</span>"
+  }
+ }
+}
