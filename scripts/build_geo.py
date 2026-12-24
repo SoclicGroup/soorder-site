@@ -343,7 +343,7 @@ urls = {}; pages = {}
 for f in sorted(PAGES):
   if SKIP.search(f.replace(os.sep, '/')): continue
   s = rd(f)
-  if re.search(r'<meta name="robots" content="[^"]*noindex', s[:6000]): continue
+  if re.search(r'<meta name="robots" content="[^"]*noindex', s[:6000]) or 'location.replace(' in s[:1200]: continue  # hors de Google, ou ancienne adresse redirigée
   u = url_of(f); e = empreinte(s); h, d = connu.get(u, ('', ''))
   urls[u] = d if h == e else TODAY; pages[u] = [e, urls[u]]
 wr(PJ, json.dumps(pages, ensure_ascii=False, indent=0, sort_keys=True))

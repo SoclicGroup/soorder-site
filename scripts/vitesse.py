@@ -67,6 +67,8 @@ def fin():
     s = s.replace('</body>', f'<script type="speculationrules">{REGLES}</script>\n</body>', 1)
     # Contenu principal balisé : les robots et les lecteurs d'écran vont droit au texte
     i, j = s.find('<section class="pg'), s.find('<footer class="foot"')
+    if i < 0:  # accueil, pages de vente, textes légaux : le menu fait partie du premier écran, il est donc compris
+      m = re.search(r'<div class="s">\n(?:<div class="progress"[^>]*></div>\n)?', s); i = m.end() if m else -1
     if 0 < i < j and '<main' not in s: s = s[:i] + '<main>' + s[i:j] + '</main>' + s[j:]
     # Empreinte des fichiers
     s = VER.sub(r'\1"', s)

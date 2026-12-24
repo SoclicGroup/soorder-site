@@ -28,7 +28,7 @@ def appliquer():
   for f in glob.glob(os.path.join(ROOT, '**', '*.html'), recursive=True):
     if '/scripts/' in f.replace(os.sep, '/') or '/node_modules/' in f: continue
     s = open(f, encoding='utf-8').read()
-    if '</head>' not in s: continue
+    if '</head>' not in s or 'location.replace(' in s[:1200]: continue  # ancienne adresse redirigée : rien à indexer
     P[f] = (s, *lang_path(f))
   idx = set(); n = 0
   for f, (s, l, p) in P.items():
