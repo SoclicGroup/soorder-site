@@ -193,6 +193,8 @@
 .v-rayons li:hover img{transform:translate(-50%,-10px) rotate(calc(var(--r,0deg) - 4deg))}
 .fd-g{background:var(--v-green)}.fd-f{background:var(--v-forest)}.fd-m{background:#dcf7ea}.fd-n{background:#000}
 .v-rayons .fd-f,.v-rayons .fd-n{color:#fff}
+.v-rayons a{position:absolute;inset:0;display:flex;align-items:flex-end;padding:inherit;border-radius:inherit;color:inherit;text-decoration:none}
+.v-aussi a{color:inherit;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px}.v-aussi a:hover{text-decoration-color:#00d782}
 .r-salade img{width:100%}.r-citron img{width:80%;--r:-6deg}.r-steak img{width:89%;--r:8deg}.r-saumon img{width:96%;--r:-4deg;bottom:74px}.r-pain img{width:88%;--r:-14deg;bottom:70px}.r-piments img{width:56%;--r:12deg}
 .v-aussi{margin:34px 0 0;font-size:18px;font-weight:600;color:#4d5651}
 

@@ -6,7 +6,20 @@ Site vitrine SoOrder (GitHub Pages). FR à la racine, /de/, /it/, /en/.
 
 Le français est la source. Les pages allemandes et italiennes de l’annuaire, de la vitrine, du statut, du paiement, de la page 404 et des pages par ville et catégorie sont générées :
 
-    python3 scripts/build_vente.py && python3 scripts/build_seo.py && python3 scripts/build_pages.py && python3 scripts/build_i18n.py && python3 scripts/build_native.py && python3 scripts/build_ptes.py && python3 scripts/selfhost_fonts.py && python3 scripts/build_ld.py && python3 scripts/build_geo.py && python3 scripts/build_a11y.py && python3 scripts/build_coherence.py && python3 scripts/fix_meta.py && python3 scripts/fix_small_screens.py && python3 scripts/check_csp.py --fix
+    bash scripts/chaine.sh
+
+La chaîne donne toujours le même résultat : la relancer sans changement ne modifie aucun fichier.
+
+## Référencement et vitesse (décembre 2026)
+
+- Guides de fond (fournisseurs par catégorie, conseils, réponses, 25 termes du glossaire, À propos) : un texte par langue dans scripts/guides/<langue>/*.md, mis en page par scripts/build_guides.py. Ajouter une page = ajouter un fichier. Les deux calculateurs (escompte, coût matière) : scripts/guides/calculs.json et assets/guides.js.
+- Aucun nom de grossiste ni de concurrent dans les guides (décision du 24 décembre 2026).
+- Questions fréquentes des pages courtes (métiers, institutions, application…) : scripts/guides/questions.txt, posées par scripts/build_questions.py.
+- Titres et descriptions Google des pages principales, en six langues : scripts/titres.py.
+- Pages gardées par Google, langue par langue : scripts/indexation.py. Les autres restent en ligne avec « noindex, follow ».
+- Vitesse (scripts/vitesse.py) : « debut » remet les pages en forme avant la construction, « fin » pose la police woff2, les styles dans la page, l’empreinte des fichiers (?v=…), la page suivante préparée d’avance (speculationrules, assets/rapide.js) et le nom du cache de sw.js.
+- L’annuaire d’origine, qui sert de modèle aux pages générées, est dans scripts/modeles/annuaire.html : /annuaire est maintenant un guide.
+- Date de chaque page dans le plan du site : dernier vrai changement de texte (scripts/data/pages.json).
 
 Modèles PDF (/modeles/) : python3 scripts/build_templates.py
 

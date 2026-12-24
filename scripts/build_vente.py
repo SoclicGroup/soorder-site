@@ -58,7 +58,7 @@ class Page:
     bons = ''.join(f'<li hidden><p class="v-qui"><i style="background:{c}">{a}</i>{f}</p><div class="v-fente"></div><div class="v-rouleau"><div class="v-feuille"><b class="v-l"></b><span>{self.t("recue")} <time>22:43</time></span></div></div></li>' for (k, im, p, n, pr, q, a, f, c) in it)
     return f'''<div class="v-stage">
 <div class="hero-disc" aria-hidden="true"></div>
-<img class="v-f v-f2" width="495" height="560" decoding="async" src="/assets/citron.webp" alt="" aria-hidden="true">
+<img class="v-f v-f2" width="240" height="272" decoding="async" src="/assets/citron-240.webp" alt="" aria-hidden="true">
 <div class="v-phone"><div class="v-scr"><span id="v-aj" hidden>{self.t("ajouter")}</span>
 <div class="v-top"><span><b>Café Ondeline</b><small>{self.t("liv")}</small></span><i class="v-sac" aria-hidden="true">{SAC}<em hidden>0</em></i></div>
 <ul class="v-items">{rows}</ul>
@@ -67,7 +67,7 @@ class Page:
 </div></div>
 <div class="v-print"><p class="v-print-t"><i>{ICON["bell"]}</i><span>{self.t("chez_n")}</span></p><ol class="v-bons" aria-live="polite">{bons}</ol></div>
 <div class="v-clics"><div class="v-pts"><ol aria-hidden="true"><li>1</li><li>2</li><li>3</li></ol><button type="button" class="v-again" hidden>{self.t("encore")}</button></div><p class="v-hint">{self.t("avous")}</p><p class="v-ok" hidden><b>3</b> <span>{self.t("clics")}</span></p></div>
-<img class="v-f v-f1" width="560" height="519" decoding="async" src="/assets/salade.webp" alt="" aria-hidden="true">
+<img class="v-f v-f1" width="560" height="519" decoding="async" src="/assets/salade-340.webp" srcset="/assets/salade-340.webp 340w, /assets/salade.webp 560w" sizes="(max-width:760px) 112px, 270px" alt="" aria-hidden="true">
 <span class="v-finger" aria-hidden="true"></span>
 </div>'''
 
@@ -101,7 +101,7 @@ class Page:
 {dos}
 <div class="n-bon"><p class="n-de"><i style="background:#1f6b45">PV</i><span><b>Primeurs Valdor</b><small>Café Ondeline</small></span></p><ul>{lg}</ul><p class="n-etat">{st}</p></div>
 <div class="n-route"><i></i><span>{self.t("depot")}</span><span>Café Ondeline</span></div>
-<div class="n-camion"><img class="n-caisse" width="1200" height="1070" loading="lazy" decoding="async" src="/assets/vente/caisse-1200.webp" srcset="/assets/vente/caisse-720.webp 720w, /assets/vente/caisse-1200.webp 1200w" sizes="(max-width:760px) 340px, 620px" alt="">
+<div class="n-camion"><img class="n-caisse" width="1200" height="1070" loading="lazy" decoding="async" src="/assets/vente/caisse-1200.webp" srcset="/assets/vente/caisse-720.webp 720w, /assets/vente/caisse-1200.webp 1200w" sizes="(max-width:760px) 240px, 620px" alt="">
 <div class="n-etiq"><b>Café Ondeline</b><span class="e4">{self.t("st4")}</span><span class="e5">{self.t("st5")}</span><svg viewBox="0 0 150 46" width="150" height="46" fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path pathLength="100" d="M6 33c9-20 17-29 21-25 5 5-12 26-8 29 5 3 13-19 19-18 5 1-3 14 2 14 6 0 8-13 13-12 4 1-1 11 4 11 6 0 9-21 16-27 5-4 7 1 3 9-4 9-11 17-7 19 5 2 11-14 17-13 5 1-2 12 3 12 7 0 16-7 25-12 9-5 18-6 30-5"/></svg></div></div>
 <div class="n-avis"><i>{ICON["bell"]}</i><span><strong>{self.t("av1")}</strong><small>{self.t("av2")}</small></span></div>
 </div>
@@ -109,14 +109,27 @@ class Page:
 </div></div></section>'''
 
   # --- Le marché : six rayons, un produit détouré par carte (même style que la caisse) ---
+  # Chaque carte mène au guide de sa catégorie quand il existe dans la langue (scripts/guides/<langue>/).
+  AUSSI = {'fr': (('boissons', 'boissons'), ('produits laitiers', 'produits-laitiers'), ('emballages', 'emballages')), 'de': (('Getränke', 'boissons'), ('Milchprodukte', 'produits-laitiers'), ('Verpackungen', 'emballages'))}
+  def guide(self, n):
+    import glob
+    if not hasattr(self, '_g'): self._g = {m for f in glob.glob(os.path.join(ROOT, 'scripts', 'guides', self.l, '*.md')) for m in re.findall(r'^path: (.+)$', open(f, encoding='utf-8').read(), re.M)}
+    p = 'fournisseurs-restaurants/' + n
+    return ('' if self.l == 'fr' else '/' + self.l) + '/' + p if p in self._g else ''
   def etal(self):
     from PIL import Image
     li = ''
-    for n, k, c in (('salade', 'ra1', 'g'), ('citron', 'ra2', 'f'), ('steak', 'ra3', 'm'), ('saumon', 'ra4', 'n'), ('pain', 'ra5', 'g'), ('piments', 'ra6', 'm')):
+    for n, k, c, cat in (('salade', 'ra1', 'g', 'fruits-et-legumes'), ('citron', 'ra2', 'f', 'fruits-et-legumes'), ('steak', 'ra3', 'm', 'boucherie'), ('saumon', 'ra4', 'n', 'poissonnerie'), ('pain', 'ra5', 'g', 'boulangerie'), ('piments', 'ra6', 'm', 'epicerie')):
       w, h = Image.open(os.path.join(ROOT, 'assets', 'vente', f'rayon-{n}.webp')).size
-      li += f'<li class="r-{n} fd-{c}"><img width="{w}" height="{h}" loading="lazy" decoding="async" src="/assets/vente/rayon-{n}.webp" alt=""><b>{self.t(k)}</b></li>'
+      p = round(w * 0.62)  # copie pour téléphone : rayon-<nom>-<largeur>.webp ; « sizes » vise deux points par pixel, pas trois
+      g = self.guide(cat); a, z = (f'<a href="{g}">', '</a>') if g else ('', '')
+      li += (f'<li class="r-{n} fd-{c}">{a}<img width="{w}" height="{h}" loading="lazy" decoding="async" src="/assets/vente/rayon-{n}-{p}.webp" srcset="/assets/vente/rayon-{n}-{p}.webp {p}w, /assets/vente/rayon-{n}.webp {w}w" '
+             f'sizes="(max-width:760px) {p // 3}px, {w // 2}px" alt=""><b>{self.t(k)}</b>{z}</li>')
+    aussi = self.t("ra7")
+    for mot, cat in self.AUSSI.get(self.l, ()):
+      if self.guide(cat): aussi = aussi.replace(mot, f'<a href="{self.guide(cat)}">{mot}</a>', 1)
     return f'''<section class="v-etal"><div class="wrap"><div class="v-etal-h"><h2 class="h2">{self.t("mk1")}<br><span class="light">{self.t("mk2")}</span></h2><p>{self.t("mkp")}</p></div>
-<ul class="v-rayons">{li}</ul><p class="v-aussi">{self.t("ra7")}</p></div></section>'''
+<ul class="v-rayons">{li}</ul><p class="v-aussi">{aussi}</p></div></section>'''
 
   # --- Le fournisseur sans SoOrder : l'e-mail réel (fonction ext-order-send), dans sa langue ---
   def courriel(self):
@@ -199,7 +212,7 @@ class Page:
 </div>'''
 
   def fin(self, cote=''):
-    caisse = '<img width="1200" height="1070" loading="lazy" decoding="async" src="/assets/vente/caisse-1200.webp" srcset="/assets/vente/caisse-720.webp 720w, /assets/vente/caisse-1200.webp 1200w" sizes="(max-width:760px) 92vw, 620px" alt="">'
+    caisse = '<img width="1200" height="1070" loading="lazy" decoding="async" src="/assets/vente/caisse-1200.webp" srcset="/assets/vente/caisse-720.webp 720w, /assets/vente/caisse-1200.webp 1200w" sizes="(max-width:760px) 240px, 620px" alt="">'
     if cote:
       F = TARIFS[self.l][cote]['fin']; h, t = F[0], F[1]; liens = f'<a href="{F[2][0]}" class="btn-black">{F[2][1]}</a><a href="{F[3][0]}" class="btn-line">{F[3][1]}</a>'
     else:
@@ -211,7 +224,7 @@ class Page:
   # --- Haut de la page restaurateurs : l'app dans la caisse ---
   def affiche(self):
     return f'''<div class="v-aff rise" style="--d: .3s"><div class="v-aff-d" aria-hidden="true"></div>{self.tel("r1", "r1")}
-<img class="v-aff-c" width="1200" height="1070" decoding="async" src="/assets/vente/caisse-1200.webp" srcset="/assets/vente/caisse-720.webp 720w, /assets/vente/caisse-1200.webp 1200w" sizes="(max-width:760px) 360px, 560px" alt="">
+<img class="v-aff-c" width="1200" height="1070" decoding="async" src="/assets/vente/caisse-1200.webp" srcset="/assets/vente/caisse-720.webp 720w, /assets/vente/caisse-1200.webp 1200w" sizes="(max-width:760px) 240px, 560px" alt="">
 <div class="v-avis"><i>{OK}</i><span><strong>{self.t("envoyee")}</strong><small>Primeurs Valdor, SO-2612-1047</small></span></div></div>'''
 
   # --- Haut de la page fournisseurs : le rouleau de la nuit ---

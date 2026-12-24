@@ -54,7 +54,7 @@ T = {
          'cta': 'Order at these prices from all your suppliers, in a single app.', 'start': 'Get started'},
 }
 
-src = open(os.path.join(ROOT, 'annuaire.html'), encoding='utf-8').read()
+src = open(os.path.join(ROOT, 'scripts', 'modeles', 'annuaire.html'), encoding='utf-8').read()
 HEAD = src[:src.index('<body>')]
 body = src[src.index('<body>'):]
 NAV = body[body.index('<header class="nav light">'):body.index('</header>') + len('</header>')]

@@ -4,7 +4,7 @@ Relancer après modification, puis la traduction : python3 scripts/build_pages.p
 import os, re, html
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-src = open(os.path.join(ROOT, 'annuaire.html'), encoding='utf-8').read()
+src = open(os.path.join(ROOT, 'scripts', 'modeles', 'annuaire.html'), encoding='utf-8').read()  # modèle : en-tête, styles et pied de page
 def _style_end(h):
   """Où ajouter les styles propres à la page : après les styles communs (ils doivent pouvoir les préciser),
   avant le bloc des petits écrans qui garde le dernier mot. Le premier <style> de la page ne contient que la police."""

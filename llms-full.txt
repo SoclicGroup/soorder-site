@@ -2,8 +2,78 @@
 
 > SoOrder est une application B2B suisse qui connecte les restaurateurs à leurs fournisseurs du secteur food & drink. Les restaurateurs commandent auprès de tous leurs fournisseurs depuis une seule application ; les fournisseurs reçoivent et gèrent ces commandes en temps réel.
 
-Source : https://soorder.ch, mis à jour le 2026-12-23.
+Source : https://soorder.ch, mis à jour le 2026-12-24.
 
+
+---
+
+Adresse : https://soorder.ch/a-propos
+
+# SoOrder, l’application suisse qui relie les restaurants à leurs fournisseurs
+
+Une cuisine commande chez cinq, huit, parfois douze fournisseurs. Nous avons créé SoOrder pour que cela tienne dans une seule application.
+
+En bref
+
+SoOrder est une application suisse de commande professionnelle, éditée par Soclic Group Sàrl à Genève. Les restaurants commandent chez tous leurs fournisseurs au même endroit. Les fournisseurs reçoivent, préparent, livrent et facturent ces commandes. Sans commission.
+
+## SoOrder en bref
+
+Sujet | Réponse
+
+Éditeur | Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genève, IDE CHE-430.016.769
+
+Pour qui | Restaurants, bars, hôtels, traiteurs, institutions, et leurs fournisseurs
+
+Pays | Suisse
+
+Langues | Français, allemand, italien, anglais, portugais, espagnol
+
+Appareils | iPhone, Android, ordinateur et tablette (pro.soorder.ch)
+
+Prix restaurant | CHF 29 par mois, 14 jours gratuits, sans engagement
+
+Prix fournisseur | Dès CHF 99 par mois, 14 jours gratuits, sans commission
+
+Données | Hébergées dans l’Union européenne
+
+Contact | contact@soorder.ch
+
+## Ce que SoOrder fait
+
+- Pour un restaurant : un seul panier pour tous les fournisseurs, les prix négociés, l’heure limite et le minimum affichés, les livraisons suivies, les factures rangées.
+
+- Pour un fournisseur : les commandes reçues déjà écrites, le bon de préparation, l’application du livreur, la preuve de livraison, la QR-facture et les relances.
+
+- Pour un fournisseur qui n’est pas inscrit : la commande arrive par e-mail, il confirme d’un clic.
+
+## Ce que SoOrder ne fait pas
+
+- SoOrder n’achète et ne vend pas de marchandises : le contrat est entre le restaurant et son fournisseur.
+
+- SoOrder ne prend pas de pourcentage sur les commandes.
+
+- SoOrder ne gère pas les commandes des clients à table ni la livraison de repas à domicile.
+
+## Vos prix restent chez vous
+
+Un fournisseur ne voit que ses propres commandes, jamais ce que vous achetez ailleurs. Un restaurant ne voit que ses prix. Le détail est sur la page Sécurité et données.
+
+## Questions fréquentes
+
+### Qui est derrière SoOrder ?
+
+Soclic Group Sàrl, une société suisse inscrite au registre du commerce de Genève sous le numéro CHE-430.016.769.
+
+### Où télécharger l’application SoOrder ?
+
+Sur l’ App Store pour iPhone et sur Google Play pour Android. Sur ordinateur, tout se passe sur pro.soorder.ch.
+
+### SoOrder existe-t-il hors de Suisse ?
+
+Non. Le service est prévu pour la Suisse : prix en francs, TVA suisse, QR-facture et fournisseurs qui livrent ici.
+
+Mis à jour le 24 décembre 2026, SoOrder
 
 ---
 
@@ -93,7 +163,7 @@ Reprenez une commande passée en un geste, ou laissez votre liste habituelle par
 
 ### Téléphone et ordinateur
 
-L’application sur iPhone et Android , le navigateur sur ordinateur. Un seul panier pour toute votre équipe. Dans le navigateur, collez votre liste WhatsApp ou Excel : SoOrder retrouve les articles.
+L’application sur iPhone et Android, le navigateur sur ordinateur. Un seul panier pour toute votre équipe. Dans le navigateur, collez votre liste WhatsApp ou Excel : SoOrder retrouve les articles.
 
 ## Votre boucher n’est pas sur SoOrder ? Il reçoit quand même votre commande.
 
@@ -108,21 +178,13 @@ Bonjour,
 
 Café Ondeline vous passe la commande suivante.
 
-Quantité
+Quantité | Article
 
-Article
+4 kg | Entrecôte
 
-4 kg
+3 kg | Bœuf haché
 
-Entrecôte
-
-3 kg
-
-Bœuf haché
-
-2 kg
-
-Blanc de poulet
+2 kg | Blanc de poulet
 Confirmer la réception
 Boucherie Ferlan a confirmé Livraison demain, 6h-8h
 
@@ -265,6 +327,119 @@ L’inscription n’a pas fonctionné. Réessayez dans un moment.
 Une lettre par mois au plus. Désinscription en un clic depuis chaque e-mail. Votre adresse sert uniquement à cette lettre. Protection des données
 
 Essayer 14 jours gratuits
+
+---
+
+Adresse : https://soorder.ch/questions-restaurateurs
+
+# Questions des restaurateurs
+
+Les questions que nous posent les restaurants, bars, hôtels et cantines avant de commencer.
+
+### Combien coûte SoOrder pour un restaurant ?
+
+Les tarifs sont sur la page d’accueil, rubrique Tarifs. L’inscription prend quelques minutes, sans engagement.
+
+### Mes fournisseurs doivent-ils être sur SoOrder ?
+
+Non. Ceux qui y sont ont leur catalogue dans l’app. Aux autres, vous commandez par e-mail depuis votre espace sur pro.soorder.ch, et ils confirment la réception d’un clic. Vous pouvez aussi les inviter : nous les contactons de votre part.
+
+### Puis-je commander sans créer de compte ?
+
+Oui, avec le lien de commande de votre fournisseur : vous voyez son catalogue avec vos prix et vous passez 3 commandes sans compte. Demandez-lui ce lien.
+
+### Mon fournisseur peut-il m’offrir l’abonnement ?
+
+Oui. S’il vous l’offre, vous n’avez rien à payer et vous commandez chez tous vos fournisseurs. Il ne voit que les commandes que vous passez chez lui.
+
+### Est-ce que je garde mes prix ?
+
+Oui. Chaque fournisseur vous montre vos prix négociés.
+
+### Puis-je commander sur téléphone et sur ordinateur ?
+
+Oui. Sur iPhone et Android avec l’application SoOrder, et sur ordinateur ou tablette dans votre navigateur, sur pro.soorder.ch. Le panier et les prix sont les mêmes partout.
+
+### Puis-je coller ma liste WhatsApp ou Excel ?
+
+Oui, sur pro.soorder.ch : cliquez sur « Coller une liste ». SoOrder reconnaît les articles et les quantités, vous vérifiez, puis vous les ajoutez à votre commande.
+
+### Comment écrire à un fournisseur ?
+
+Dans Messages, sur téléphone ou sur ordinateur : la conversation est la même partout. Vous pouvez aussi envoyer une photo.
+
+### Comment commander à nouveau la même chose ?
+
+Depuis « Mes commandes », en un clic. Ou scannez avec votre téléphone le QR code du bon de livraison : la même commande s’ouvre déjà remplie, avec ou sans compte.
+
+### Puis-je envoyer la même commande chaque semaine ?
+
+Oui. Enregistrez-la comme liste, sur pro.soorder.ch ou dans l’application : elle part seule la veille de la livraison. Vous êtes prévenu le matin, et vous pouvez la modifier ou sauter une semaine.
+
+### Et si un article est en rupture ?
+
+Vous choisissez d’avance, sur pro.soorder.ch : un autre article, ou pas de remplacement. Sans choix de votre part, le fournisseur vous propose un remplaçant, et vous acceptez ou refusez.
+
+### Mon fournisseur parle une autre langue. Comment faire ?
+
+Dans Messages, sur pro.soorder.ch, « Traduire » affiche son message dans votre langue, grâce à l’IA.
+
+### J’ai oublié mon mot de passe. Comment me connecter ?
+
+Sur pro.soorder.ch, entrez votre e-mail et cliquez sur « Recevoir un code par e-mail » : vous recopiez 6 chiffres et votre espace s’ouvre. Pour choisir un nouveau mot de passe, cliquez sur « Mot de passe oublié ? ».
+
+### Comment se passe la livraison ?
+
+Chaque fournisseur livre lui-même, selon ses jours et ses heures limites, affichés avant la commande.
+
+### Et si un produit manque ou arrive abîmé ?
+
+Signalez-le depuis la commande avec une photo. Le fournisseur répond dans l’app et peut créer un avoir.
+
+### Mon équipe peut-elle commander ?
+
+Oui. Vous invitez vos responsables, avec ou sans les prix visibles, et vous pouvez demander une validation avant l’envoi.
+
+### Comment payer mes fournisseurs ?
+
+Selon le fournisseur : facture QR suisse, carte ou paiement à la livraison. Vos factures sont rangées dans l’app.
+
+### Puis-je commander chez un fournisseur qui n’est pas encore sur SoOrder ?
+
+Oui. Dans votre espace sur pro.soorder.ch, ouvrez « Autres fournisseurs » et ajoutez-le avec son adresse e-mail et la liste de ses articles. Vos commandes lui partent par e-mail, à votre nom, et il confirme la réception d’un clic. Vous pouvez aussi l’inviter à mettre son catalogue en ligne.
+
+### Que sont le minimum de commande et l’heure limite ?
+
+Chaque fournisseur fixe un montant minimum et une heure limite pour être livré au prochain jour de passage. Les deux s’affichent dans votre panier avant l’envoi.
+
+### Puis-je préparer une commande à l’avance ?
+
+Oui. Vous pouvez préparer une commande pour une date à venir, et recommander vos listes habituelles en un geste.
+
+### J’ai plusieurs établissements, comment faire ?
+
+Chaque établissement a son adresse et ses commandes. Vous pouvez envoyer les paniers de plusieurs établissements en une fois, et demander une validation avant l’envoi.
+
+### Où sont mes factures ?
+
+Dans l’app, avec chaque commande. Vous pouvez les transmettre à votre fiduciaire, qui peut aussi recevoir son propre accès.
+
+### Mes prix et mes commandes sont-ils privés ?
+
+Oui. Vos prix négociés ne sont visibles que par vous et votre fournisseur, et un fournisseur ne voit jamais ce que vous achetez ailleurs.
+
+### Comment arrêter mon abonnement ?
+
+L’abonnement est mensuel et sans engagement : il suffit de le résilier avant la fin du mois en cours pour ne pas payer le mois suivant.
+
+### Dans quelles langues est l’application ?
+
+En français, allemand, italien, anglais, portugais et espagnol, dans l’application comme dans l’espace pro.
+
+Vous êtes fournisseur ? Voir les questions des fournisseurs Réponses courtes
+
+Commandez chez tous vos fournisseurs depuis une seule application.
+Commencer
 
 ---
 
@@ -487,29 +662,13 @@ Prix par mois. Client actif : un restaurant qui a commandé chez vous au cours d
 
 ### Options et conditions
 
-Formule
+Formule | À l’année | Au mois
 
-À l’année
+Essentiel jusqu’à 30 clients actifs | CHF 99 | CHF 119
 
-Au mois
+Pro jusqu’à 100 clients actifs, Pro+ inclus | CHF 229 | CHF 275
 
-Essentiel jusqu’à 30 clients actifs
-
-CHF 99
-
-CHF 119
-
-Pro jusqu’à 100 clients actifs, Pro+ inclus
-
-CHF 229
-
-CHF 275
-
-Entreprise plus de 100 clients actifs, Pro+ et CRM inclus
-
-CHF 599
-
-CHF 719
+Entreprise plus de 100 clients actifs, Pro+ et CRM inclus | CHF 599 | CHF 719
 
 Application livreur : CHF 15 / mois par livreur. Accès d’équipe : 3 en Essentiel, 10 en Pro, illimités en Entreprise, puis CHF 9 / mois par personne. Abonnement offert à un restaurant : CHF 19 / mois. Options Pro+ (CHF 39), CRM (CHF 49) et Tendances du marché (CHF 29). Top Rank et outils marketing : à la carte, payés en crédits.
 
@@ -570,6 +729,24 @@ Exemple Exemple
 
 - ### Livraison et paiement Vos livreurs suivent leur tournée dans l’app, la facture QR part à la livraison, les relances sont automatiques.
 Exemple
+
+## Questions fréquentes
+
+### Combien de temps faut-il pour commencer ?
+
+Quelques minutes pour créer le compte. Un restaurant ajoute ses fournisseurs et peut commander le jour même. Un fournisseur qui a une liste Excel importe en général son catalogue en moins d’une heure.
+
+### Mes fournisseurs doivent-ils être inscrits ?
+
+Non. Ajoutez leur adresse e-mail : la commande leur arrive à votre nom, et ils la confirment d’un clic.
+
+### Qui livre et qui facture ?
+
+Votre fournisseur, comme aujourd’hui. SoOrder transmet la commande et en garde la trace, sans commission.
+
+### Et si un article manque ou arrive abîmé ?
+
+Vous choisissez d’avance un article de remplacement, ou le fournisseur vous en propose un. À la réception, un problème se signale avec une photo, et le fournisseur peut créer un avoir.
 
 Commandez chez tous vos fournisseurs depuis une seule application.
 Commencer
@@ -829,35 +1006,15 @@ L’état du service est publié sur la page Statut. Pour signaler un problème 
 
 ## Qui voit quoi
 
-Personne
+Personne | Voit | Ne voit pas
 
-Voit
+Restaurant | Ses commandes, ses factures, les catalogues et ses prix chez ses fournisseurs | Les prix d’achat des fournisseurs, les prix des autres restaurants, les fournisseurs privés qui ne l’ont pas choisi
 
-Ne voit pas
+Fournisseur | Ses clients, ses commandes, son catalogue, ses prix d’achat et ses marges | Les commandes de ses clients chez d’autres fournisseurs, leurs listes et leur budget
 
-Restaurant
+Livreur | Les livraisons qui lui sont attribuées et les consignes d’accès | Les prix, les factures, les autres fournisseurs
 
-Ses commandes, ses factures, les catalogues et ses prix chez ses fournisseurs
-
-Les prix d’achat des fournisseurs, les prix des autres restaurants, les fournisseurs privés qui ne l’ont pas choisi
-
-Fournisseur
-
-Ses clients, ses commandes, son catalogue, ses prix d’achat et ses marges
-
-Les commandes de ses clients chez d’autres fournisseurs, leurs listes et leur budget
-
-Livreur
-
-Les livraisons qui lui sont attribuées et les consignes d’accès
-
-Les prix, les factures, les autres fournisseurs
-
-Équipe SoOrder
-
-Les messages envoyés au support, et ce qui est nécessaire pour aider ou corriger une erreur
-
-Les numéros de carte et les mots de passe
+Équipe SoOrder | Les messages envoyés au support, et ce qui est nécessaire pour aider ou corriger une erreur | Les numéros de carte et les mots de passe
 
 Le détail juridique est dans notre politique de confidentialité.
 
@@ -943,6 +1100,20 @@ Envoyez en une fois les paniers de plusieurs établissements, chacun livré à s
 ## Factures et comptabilité
 
 Factures QR par site, paiement groupé chez un fournisseur, export pour la fiduciaire et accès en lecture pour elle.
+
+## Questions fréquentes
+
+### Une cuisine centrale peut-elle livrer nos sites avec SoOrder ?
+
+Oui. Elle ouvre un compte fournisseur dont le catalogue n’est visible que par vos sites. Chaque site y commande comme chez un autre fournisseur.
+
+### Qui voit quoi dans un groupe ?
+
+Chaque site voit ses commandes et ses factures. Le groupe voit les achats de tous les sites. Un fournisseur ne voit que les commandes passées chez lui.
+
+### Les prix négociés par le groupe valent-ils pour tous les sites ?
+
+Le fournisseur règle ses prix client par client : il peut donner les mêmes conditions à tous vos sites, et chacun les voit dans le catalogue. Plus de détails : gérer les commandes de plusieurs restaurants.
 
 Parler de votre groupe
 
@@ -1227,6 +1398,54 @@ Commencer
 
 ---
 
+Adresse : https://soorder.ch/reponses/acheter-denrees-sur-facture
+
+# Comment acheter des denrées alimentaires sur facture quand on est une entreprise ?
+
+En bref
+
+Ouvrez un compte client chez un grossiste ou chez un fournisseur spécialisé : la plupart livrent les entreprises, restaurants, crèches et homes avec une facture à 10 ou 30 jours. Préparez l’extrait du registre du commerce, une adresse de livraison et un contact pour la comptabilité.
+
+## Qui accepte l’achat sur facture ?
+
+- Les grossistes alimentaires et les libres-services de gros, avec une carte client.
+
+- Les spécialistes : primeur, boucher, boulanger, distributeur de boissons.
+
+- Certains producteurs et importateurs, après une première commande payée d’avance.
+
+Les magasins en ligne pour particuliers proposent aussi le paiement sur facture, mais avec des limites basses, des frais et des quantités prévues pour un ménage. Pour une entreprise, un compte chez un fournisseur professionnel coûte moins cher et donne une facture avec la TVA détaillée.
+
+## Ce que le fournisseur va vous demander
+
+- Raison sociale et numéro IDE.
+
+- Adresse de livraison, horaires et accès.
+
+- Personne autorisée à commander et adresse de facturation.
+
+- Volume mensuel prévu, pour fixer la limite de crédit.
+
+Une entreprise récente peut recevoir une limite plus basse au début, ou un paiement d’avance sur les premières commandes. C’est normal, et cela change après quelques mois sans retard.
+
+## Garder la main sur les factures
+
+Demandez une facture mensuelle plutôt qu’une facture par livraison, notez le délai de paiement de chaque fournisseur et profitez de l’ escompte quand il existe. Dans SoOrder, toutes les factures de vos fournisseurs sont au même endroit, avec la date d’échéance et la QR-facture prête à payer.
+
+## Questions fréquentes
+
+### Peut-on commander sur facture sans vérification de solvabilité ?
+
+Rarement. Un fournisseur livre avant d’être payé, il vérifie donc l’entreprise. Le plus simple est de commencer par une commande payée d’avance ou par carte.
+
+### Une crèche ou un bureau peut-il acheter chez un grossiste ?
+
+Oui, à condition d’atteindre le minimum de commande. Pour de petites quantités, un primeur ou un boulanger de la région est souvent plus souple.
+
+Mis à jour le 24 décembre 2026, SoOrder
+
+---
+
 Adresse : https://soorder.ch/reponses/arreter-commandes-whatsapp
 
 # Comment arrêter de prendre les commandes par WhatsApp quand on est fournisseur ?
@@ -1255,6 +1474,56 @@ Comment commander chez plusieurs fournisseurs depuis une seule application ? Que
 
 Commandez chez tous vos fournisseurs depuis une seule application.
 Commencer
+
+---
+
+Adresse : https://soorder.ch/reponses/commander-plusieurs-etablissements
+
+# Comment gérer les commandes fournisseurs de plusieurs restaurants ?
+
+En bref
+
+Gardez une seule liste d’articles et de prix pour tout le groupe, laissez chaque site commander ses quantités, et faites valider par une personne avant l’envoi. Chaque restaurant est livré à son adresse et a sa propre facture : la comptabilité reste claire.
+
+## Les erreurs les plus courantes
+
+- Chaque site négocie seul et paie un prix différent pour le même produit.
+
+- Une personne passe toutes les commandes par téléphone et devient indispensable.
+
+- Les factures arrivent mélangées, il faut deviner quel site a consommé quoi.
+
+- Un site commande trop en fin de mois, personne ne le voit avant la facture.
+
+## Une organisation qui tient
+
+- Fixez une liste commune de produits, avec un seul fournisseur par produit principal.
+
+- Négociez les prix pour le volume total, puis appliquez-les à tous les sites.
+
+- Donnez à chaque responsable le droit de préparer une commande, avec ou sans les prix.
+
+- Demandez une validation au-dessus d’un certain montant.
+
+- Fixez un budget mensuel par site et regardez-le chaque semaine.
+
+Exemple. Quatre restaurants qui achètent chacun 25 kilos de poulet par semaine ne pèsent pas grand-chose. Ensemble, ils achètent 5.2 tonnes par an : ce n’est plus la même discussion avec le grossiste.
+
+## Avec SoOrder
+
+Chaque établissement a son adresse, ses commandes et ses factures. Vous envoyez les paniers de plusieurs sites en une fois, vous demandez une validation avant l’envoi et vous voyez les dépenses par site et par fournisseur. Les prix négociés s’appliquent partout.
+
+## Questions fréquentes
+
+### Faut-il une centrale d’achat pour un petit groupe ?
+
+Pas au début. Une liste commune et des prix négociés ensemble donnent déjà l’essentiel. Une centrale d’achat avec dépôt a du sens quand vous livrez vous-même plusieurs sites chaque jour.
+
+### Peut-on refacturer les achats entre deux sociétés ?
+
+Oui, mais avec une vraie facture et la TVA correcte. Le plus simple est que chaque société soit livrée et facturée directement par le fournisseur.
+
+Mis à jour le 24 décembre 2026, SoOrder
 
 ---
 
@@ -1382,6 +1651,62 @@ Commencer
 
 ---
 
+Adresse : https://soorder.ch/reponses/prix-application-commande
+
+# Combien coûte une application de commande fournisseurs ?
+
+En bref
+
+Pour un restaurant, SoOrder coûte CHF 29 par mois ou CHF 290 par an, sans engagement et sans commission. Pour un fournisseur, l’abonnement commence à CHF 99 par mois en paiement annuel, ou CHF 119 au mois. Les deux offres commencent par 14 jours gratuits.
+
+## Les trois façons de payer un outil de commande
+
+- L’abonnement : un prix fixe, connu d’avance, quel que soit le montant commandé.
+
+- La commission : un pourcentage sur chaque commande, souvent payé par le fournisseur, qui peut l’ajouter à ses prix.
+
+- Le gratuit : la boutique en ligne d’un grossiste ne coûte rien au restaurant, mais elle ne contient que sa gamme.
+
+Demandez toujours qui paie, et sur quelle base. Une commission de 2 % sur CHF 15’000 d’achats mensuels représente CHF 300.
+
+## Les prix de SoOrder
+
+Offre | Prix par mois, hors TVA
+
+Restaurant | CHF 29, ou CHF 290 par an
+
+Fournisseur Essentiel, jusqu’à 30 clients actifs | CHF 99 en paiement annuel, CHF 119 au mois
+
+Fournisseur Pro, jusqu’à 100 clients actifs | CHF 229 en paiement annuel, CHF 275 au mois
+
+Fournisseur Entreprise, plus de 100 clients actifs | CHF 599 en paiement annuel, CHF 719 au mois
+
+Application livreur | CHF 15 par livreur
+
+Un client actif est un restaurant qui a commandé chez le fournisseur au cours des 30 derniers jours. La formule s’ajuste toute seule. Le détail et les options sont sur la page Tarifs.
+
+## Est-ce que cela vaut la peine ?
+
+Comptez le temps passé à commander. Avec cinq fournisseurs, trois commandes par semaine et huit minutes par commande, un restaurant y passe 8.7 heures par mois. Notre calculateur fait le même calcul pour un fournisseur, avec vos propres chiffres.
+
+## Questions fréquentes
+
+### Y a-t-il des frais d’installation ?
+
+Non. Vous créez le compte en ligne, vous ajoutez vos fournisseurs et vous commandez. L’import d’un catalogue fournisseur depuis Excel est compris.
+
+### SoOrder prend-il une commission sur les commandes ?
+
+Non. Les restaurants et les fournisseurs paient un abonnement, jamais un pourcentage. En cas de paiement en ligne par carte ou TWINT, seuls s’appliquent les frais du prestataire de paiement.
+
+### Peut-on arrêter quand on veut ?
+
+Oui, l’abonnement mensuel se résilie avant la fin du mois en cours. Vous pouvez exporter vos données avant de partir.
+
+Mis à jour le 24 décembre 2026, SoOrder
+
+---
+
 Adresse : https://soorder.ch/reponses/prix-par-client
 
 # Comment donner un prix différent à chaque client restaurant ?
@@ -1472,3 +1797,1400 @@ Comment commander chez plusieurs fournisseurs depuis une seule application ? Com
 
 Commandez chez tous vos fournisseurs depuis une seule application.
 Commencer
+
+---
+
+Adresse : https://soorder.ch/annuaire
+
+# Fournisseurs pour restaurants en Suisse
+
+Qui livre quoi, quelles conditions demander et comment comparer deux grossistes : le guide, catégorie par catégorie.
+
+En bref
+
+Beaucoup de restaurants travaillent avec cinq à dix fournisseurs : un grossiste pour le gros du volume, et des spécialistes pour la viande, le poisson, le pain, les légumes et les boissons. Pour chacun, demandez quatre choses : jours de livraison, heure limite, minimum de commande et délai de paiement.
+
+## Choisir une catégorie
+Produits laitiers et fromages Surgelés Emballages et hygiène Café et thé Halal et kebab Bio Locaux et suisses Sans gluten
+## Grossiste, spécialiste ou libre-service ?
+
+Type de fournisseur | Quand le choisir | Le point faible
+
+Grossiste généraliste qui livre | Pour l’essentiel de la carte, avec une seule facture | Moins de choix sur le frais, minimum de commande
+
+Spécialiste d’une catégorie | Quand le produit fait la réputation du plat | Une livraison et une facture de plus
+
+Libre-service de gros | Pour dépanner ou comparer les prix | Votre temps, votre véhicule, le froid à tenir
+
+Producteur ou artisan local | Pour deux ou trois produits forts de la carte | Quantités et saisons limitées
+
+Centrale d’achat ou groupement | Dès plusieurs établissements | Gamme commune, moins de liberté
+
+## Les huit questions à poser à un nouveau fournisseur
+
+- Livrez-vous mon adresse, quels jours et à quelle heure ?
+
+- Jusqu’à quelle heure puis-je commander pour le lendemain ?
+
+- Quel est le minimum de commande, et à partir de quel montant la livraison est-elle offerte ?
+
+- Les prix sont-ils fixes, et pendant combien de temps ?
+
+- Que se passe-t-il quand un article manque ?
+
+- Comment signaler un produit abîmé, et sous quel délai la note de crédit arrive-t-elle ?
+
+- Quel délai de paiement, et y a-t-il un escompte ?
+
+- Qui appeler un samedi matin ?
+
+## Comparer deux fournisseurs sans se tromper
+
+Prenez vos vingt articles les plus achetés, pas tout le catalogue. Demandez le même conditionnement et la même qualité, ajoutez les frais de livraison, et calculez le total d’une semaine normale. Un prix plus bas avec un minimum élevé peut coûter plus cher à la fin du mois. Notre guide pour réduire ses coûts d’achat donne la méthode complète.
+
+Gardez toujours un deuxième contact par catégorie, même si vous ne l’utilisez pas. Le jour où un camion n’arrive pas, vous saurez qui appeler.
+
+## Commander chez tous depuis une seule application
+
+Dix fournisseurs, cela veut dire dix façons de commander : appels, WhatsApp, sites, e-mails. Avec SoOrder, vous commandez chez tous au même endroit, avec vos prix, l’heure limite et le minimum de chacun. Un fournisseur qui n’utilise pas SoOrder reçoit votre commande par e-mail et confirme d’un clic : vous n’avez personne à convaincre avant de commencer.
+
+## Questions fréquentes
+
+### Comment trouver un fournisseur pour son restaurant en Suisse ?
+
+Partez de votre carte, listez les vingt produits que vous achetez le plus, puis cherchez un grossiste généraliste et un spécialiste pour chaque produit important. Demandez aux restaurants voisins qui les livre : un fournisseur déjà présent dans votre rue livre plus tôt et plus facilement.
+
+### Quel est le minimum de commande d’un grossiste ?
+
+Chaque fournisseur fixe le sien, souvent selon la distance. Il est affiché sur ses conditions de vente. Regardez aussi le montant à partir duquel la livraison est offerte : c’est lui qui change le prix réel.
+
+### Faut-il un compte professionnel pour acheter chez un grossiste ?
+
+Oui, dans la plupart des cas. Préparez l’extrait du registre du commerce, votre adresse de livraison, une personne de contact et vos coordonnées de facturation.
+
+### Combien de fournisseurs faut-il pour un restaurant ?
+
+Le moins possible sans dépendre d’un seul. En dessous de quatre, une rupture se voit sur la carte. Au-dessus de douze, le temps passé à commander, réceptionner et payer dépasse souvent les économies.
+
+Mis à jour le 24 décembre 2026, SoOrder
+
+---
+
+Adresse : https://soorder.ch/fournisseurs-restaurants/boissons
+
+# Fournisseur de boissons pour restaurant et bar
+
+Fûts, consignes, matériel prêté, ristournes : sur les boissons, le prix de la caisse n’est qu’une partie du calcul.
+
+En bref
+
+Comparez trois choses : le prix net après remises, le suivi des consignes et ce que vous devez en échange du matériel prêté. Une tireuse gratuite s’accompagne souvent d’un volume à acheter pendant plusieurs années. Lisez la durée avant de signer.
+
+## Qui livre les boissons aux restaurants ?
+
+Fournisseur | Ses points forts | À savoir avant de signer
+
+Distributeur de boissons | Bières, minérales, sodas et vins dans une seule livraison | Remises selon le volume, minimum par passage
+
+Brasserie en direct | Matériel, service technique, bière à la pression | Contrat d’exclusivité et volume fréquents
+
+Caviste ou vigneron | Conseil, vins de la région, exclusivités | Petites quantités, livraison moins fréquente
+
+Grossiste généraliste | Boissons avec le reste de la commande | Peu de service sur la pression
+
+Libre-service de gros | Dépannage le week-end | Port des caisses, consignes à rapporter soi-même
+
+## Calculer le prix d’un verre à la pression
+
+Un fût ne se sert jamais jusqu’à la dernière goutte : mousse, nettoyage des conduites, fond de fût.
+
+Exemple. Un fût de 20 litres à CHF 78.00 avec 8 % de perte donne 61 verres de 3 dl. Chaque verre coûte CHF 1.27 à l’achat, hors gaz et verrerie.
+
+Faites le même calcul pour la bouteille et la canette, consigne déduite : la pression n’est pas toujours la moins chère si le fût reste ouvert trop longtemps.
+
+## Ne plus perdre d’argent sur les consignes
+
+Les caisses, bouteilles, fûts et palettes sont facturés puis remboursés au retour. Sans suivi, la différence disparaît dans les comptes.
+
+- Faites compter les vides par le livreur, devant vous, et signez le même document.
+
+- Vérifiez que les consignes rendues apparaissent sur la facture suivante.
+
+- Rangez les vides par fournisseur, pas par taille.
+
+- Contrôlez le solde une fois par mois, pas en fin d’année.
+
+## Lire un contrat de brasserie
+
+- Durée et reconduction : que se passe-t-il à la fin ?
+
+- Volume promis par an, et ce que vous payez si vous ne l’atteignez pas.
+
+- Exclusivité : toutes les bières, ou seulement la pression ?
+
+- Matériel : à qui appartient-il, qui le répare, sous quel délai ?
+
+- Ristourne de fin d’année : calculée sur quoi, versée quand ?
+
+Pour une fête ou une terrasse, demandez une livraison en commission : vous rendez les caisses pleines non utilisées.
+
+## Commander les boissons avec SoOrder
+
+Vos caisses et vos fûts sont dans la même application que le reste de vos achats. Les prix par palier s’appliquent tout seuls quand la quantité monte, les consignes livrées et rendues sont comptées à chaque passage, et vous voyez où vous en êtes avant la prochaine ristourne.
+
+## Questions fréquentes
+
+### Qu’est-ce qu’une livraison de boissons en commission ?
+
+Le fournisseur livre plus que prévu et reprend ce qui n’a pas été ouvert. Vous ne payez que le consommé, parfois avec un petit supplément pour la reprise. C’est la bonne formule pour un mariage, une fête ou un premier week-end de terrasse.
+
+### Les consignes sont-elles soumises à la TVA ?
+
+Non. En Suisse, une consigne sur un emballage n’est pas le prix d’une vente : elle est facturée puis remboursée sans TVA. Elle doit donc apparaître sur une ligne à part, séparée du prix de la boisson.
+
+### Peut-on travailler avec plusieurs distributeurs de boissons ?
+
+Oui, sauf si un contrat vous engage en exclusivité. Un distributeur pour le gros du volume et un caviste pour la carte des vins est un choix courant.
+
+Mis à jour le 24 décembre 2026, SoOrder
+
+---
+
+Adresse : https://soorder.ch/fournisseurs-restaurants/boucherie
+
+# Fournisseur de viande pour restaurant
+
+Boucher de la région, grossiste spécialisé ou achat à la ferme : ce que cela change pour votre cuisine, vos prix et vos livraisons.
+
+En bref
+
+Comparez le prix de la viande prête à cuire, pas le prix au kilo affiché. Exigez l’origine et le numéro de lot sur chaque livraison, et mesurez la température à l’arrivée : 7 °C au plus pour le bœuf, le porc et l’agneau, 4 °C pour la volaille, 2 °C pour la viande hachée.
+
+## Quel type de fournisseur pour votre cuisine ?
+
+Fournisseur | Ses points forts | À savoir avant de signer
+
+Boucherie de la région | Découpes à la demande, petites quantités, conseil | Tournée limitée, prix souvent plus élevés sur les gros volumes
+
+Grossiste en viande | Régularité, grande gamme, volumes importants | Minimum de commande, découpes standard
+
+Grossiste généraliste | Un seul camion pour la viande et le reste | Moins de choix de pièces et de races
+
+Libre-service de gros | Dépannage, prix visibles en rayon | Vous transportez vous-même : caisse isotherme indispensable
+
+Achat à la ferme | Origine claire, belle histoire pour la carte | Il faut cuisiner toute la bête, livraisons moins régulières
+
+Beaucoup de restaurants gardent deux adresses : un grossiste pour les pièces de tous les jours, un boucher pour les coupes qui font la carte.
+
+## Comparer les prix à la portion
+
+Une pièce entière est moins chère au kilo, mais une partie finit en parage. La formule à retenir : prix net = prix au kilo ÷ (1 − perte).
+
+Exemple. Une pièce entière à CHF 36.00 le kilo avec 22 % de perte revient à CHF 46.15 le kilo net. La même viande déjà parée à CHF 44.00 le kilo est donc moins chère, et vous gagnez le temps de découpe.
+
+Demandez à chaque fournisseur le prix pour la même pièce, le même parage et le même poids de portion. Sans cela, vous comparez deux produits différents.
+
+## Contrôler la viande à la livraison
+
+La loi suisse fixe des températures à respecter pendant le transport et le stockage :
+
+Produit | Transport et stockage
+
+Bœuf, veau, porc, agneau, gibier à sabots | 7 °C au plus
+
+Volaille, lapin, préparations et produits à base de viande | 4 °C au plus
+
+Abats | 3 °C au plus
+
+Viande hachée | 2 °C au plus
+
+- Mesurez entre deux emballages, pas à la surface du carton.
+
+- Refusez un sous-vide gonflé, percé ou plein de liquide.
+
+- Vérifiez l’espèce, le pays d’origine, le numéro de lot et la date limite.
+
+- Pesez une pièce au hasard : le poids facturé doit être celui que vous recevez.
+
+Vous devez aussi pouvoir indiquer par écrit à vos clients le pays d’origine de la viande. Demandez-le sur le bon de livraison, vous n’aurez rien à chercher au moment d’imprimer la carte. Pour garder une trace des contrôles, imprimez notre fiche de contrôle à la réception.
+
+## Commander la viande avec SoOrder
+
+La viande se commande au poids, et le poids exact n’est connu qu’après la découpe. Dans SoOrder, vous commandez 4 kilos d’entrecôte, le boucher pèse à la préparation, et la facture suit le poids réel. Les pièces à découper la veille ont leur propre heure limite, affichée avant l’envoi, et le lot est noté sur la livraison.
+
+Votre boucher n’est pas sur SoOrder ? Ajoutez-le dans « Autres fournisseurs » : votre commande lui arrive par e-mail et il confirme la réception d’un clic.
+
+## Questions fréquentes
+
+### À quelle température la viande doit-elle être livrée en Suisse ?
+
+Au plus 7 °C pour les animaux à sabots (bœuf, veau, porc, agneau), 4 °C pour la volaille et les préparations de viande, 3 °C pour les abats et 2 °C pour la viande hachée. Ce sont les limites de l’ordonnance suisse sur l’hygiène.
+
+### Combien de fournisseurs de viande faut-il ?
+
+Deux suffisent dans la plupart des cas : un pour le volume, un pour les pièces particulières. Avec un seul, une rupture bloque la carte. Avec quatre, vous multipliez les minimums de commande et les factures.
+
+### Peut-on négocier le prix de la viande ?
+
+Oui, surtout sur ce que vous commandez chaque semaine. Annoncez un volume mensuel réaliste, acceptez des jours de livraison fixes et demandez un prix valable plusieurs semaines sur vos cinq pièces principales.
+
+### Que faire si la viande livrée ne convient pas ?
+
+Refusez-la ou signalez-la le jour même, avec une photo et le numéro de lot, et demandez une note de crédit. Après quelques jours, la discussion devient difficile.
+
+Mis à jour le 24 décembre 2026, SoOrder
+
+---
+
+Adresse : https://soorder.ch/fournisseurs-restaurants/boulangerie
+
+# Fournisseur de pain et pâtisserie pour restaurant
+
+Le pain arrive sur la table avant tout le reste. L’heure de livraison compte autant que la recette.
+
+En bref
+
+Demandez d’abord l’heure de livraison, y compris le dimanche et les jours fériés, puis les conditions de reprise des invendus. Gardez du pain à cuire au congélateur pour les services plus longs que prévu. En Suisse, le pays de production du pain servi au restaurant doit être indiqué par écrit.
+
+## Trois façons d’acheter son pain
+
+Solution | Ses points forts | À savoir avant de signer
+
+Boulanger de la région | Pain du jour, recettes à votre nom possibles | Livraison du dimanche à vérifier
+
+Boulangerie en gros | Volumes, régularité, viennoiseries, sandwicherie | Commande la veille, minimum par livraison
+
+Pain précuit ou surgelé | Cuisson à la demande, presque pas de pertes | Four, place au congélateur, électricité
+
+Un mélange fonctionne bien : pain frais livré pour le service du midi, pain précuit pour le soir.
+
+## L’origine du pain se déclare par écrit
+
+Depuis le 1er février 2025, les restaurants, cafés et hôtels doivent indiquer par écrit le pays de production du pain et des produits de boulangerie fine vendus en vrac : pain de table, croissants, petits pains. Pour des pâtons achetés à l’extérieur, c’est le pays où la pâte a été fabriquée qui compte, pas celui où vous les cuisez. Une seule phrase sur la carte suffit si tout vient du même pays, par exemple « Pain et viennoiseries : Suisse ».
+
+## Les points à fixer avec le boulanger
+
+- L’heure exacte et le lieu de dépôt : porte arrière, caisse fermée, clé.
+
+- L’heure limite pour changer les quantités, surtout le vendredi et le samedi.
+
+- La reprise des invendus : combien, et à quel pourcentage.
+
+- Les jours de fermeture et les vacances, connus plusieurs semaines avant.
+
+- Les allergènes de chaque pain, par écrit : gluten, lait, œufs, sésame, noix.
+
+Un repère simple : notez le pain jeté pendant deux semaines. Au-delà d’une pièce sur dix, baissez la commande de base et complétez avec du pain à cuire.
+
+## Commander le pain avec SoOrder
+
+Le pain, c’est presque la même commande chaque jour. Enregistrez-la comme liste habituelle : elle part toute seule la veille, vous êtes prévenu et vous la modifiez si la salle est pleine. Les invendus repris par le livreur sont notés sur place et déduits de la facture.
+
+## Questions fréquentes
+
+### Un restaurant peut-il se faire livrer du pain le dimanche ?
+
+Oui, mais tous les boulangers ne le font pas. Posez la question avant de signer, et prévoyez du pain précuit pour les jours sans livraison.
+
+### Faut-il déclarer l’origine du pain au restaurant ?
+
+Oui, par écrit, depuis le 1er février 2025. C’est le pays de production qui compte : pour un pain fabriqué en Suisse, écrivez « Pain : Suisse » sur la carte ou sur une affiche visible.
+
+### Pain frais ou pain surgelé : lequel coûte le moins ?
+
+Le surgelé coûte souvent un peu plus cher à la pièce, mais il se perd très peu. Comparez le prix du pain servi, pas du pain acheté : ajoutez au prix du frais ce que vous jetez chaque soir.
+
+Mis à jour le 24 décembre 2026, SoOrder
+
+---
+
+Adresse : https://soorder.ch/fournisseurs-restaurants/cafe-et-the
+
+# Fournisseur de café et de thé pour restaurant
+
+C’est la dernière impression du repas, et l’une des meilleures marges de la carte. Le coût d’une tasse se calcule en une minute.
+
+En bref
+
+Un kilo de grains donne environ 125 espressos à 8 grammes. À CHF 26.00 le kilo, la tasse coûte CHF 0.21 de café. Le vrai choix se joue ailleurs : la machine, son entretien et la durée du contrat qui vous lie au torréfacteur.
+
+## Machine achetée, louée ou prêtée ?
+
+Solution | Ses points forts | À savoir avant de signer
+
+Machine achetée | Libre de changer de café | Investissement de départ, réparations à votre charge
+
+Machine louée | Coût mensuel connu, entretien souvent inclus | Durée du contrat, frais de sortie
+
+Machine prêtée par le torréfacteur | Rien à avancer | Volume de café à acheter, prix du kilo plus élevé
+
+Capsules ou dosettes | Régularité, pas de formation | Coût par tasse nettement plus haut
+
+Demandez deux prix au torréfacteur : le kilo avec machine et le kilo sans machine. La différence, multipliée par votre consommation annuelle, est le vrai loyer de la machine.
+
+Exemple. Un café à CHF 32.00 le kilo avec machine prêtée et à CHF 25.00 sans : pour 15 kilos par mois, la machine vous coûte CHF 105.00 par mois.
+
+## Le coût d’une tasse de thé
+
+- En vrac : 2.5 grammes par tasse. Un thé à CHF 60.00 le kilo revient à CHF 0.15 la tasse.
+
+- En sachet : comptez en général CHF 0.15 à CHF 0.35, emballage individuel compris.
+
+- L’eau : à la bonne température pour chaque thé, sinon un bon produit devient amer.
+
+Cinq références bien choisies suffisent : un noir, un vert, une infusion sans théine, un thé aromatisé et une tisane suisse.
+
+## Ce qu’il faut demander au fournisseur
+
+- La date de torréfaction, pas seulement la date limite.
+
+- Le délai d’intervention si la machine tombe en panne un samedi.
+
+- La formation de l’équipe et le réglage du moulin.
+
+- L’origine et les labels, si vous les écrivez sur la carte.
+
+- La quantité minimum : un café ouvert perd son parfum en une à deux semaines.
+
+## Commander le café et le thé avec SoOrder
+
+Mettez le café, le thé, le sucre et le lait dans une liste habituelle : elle part toute seule, au rythme que vous choisissez. Vous voyez ce que vous avez acheté depuis le début de l’année, utile quand le contrat de la machine prévoit un volume minimum.
+
+## Questions fréquentes
+
+### Combien de café faut-il commander par semaine ?
+
+Multipliez vos tasses par 8 grammes et ajoutez 10 % pour les réglages et les doubles. Pour 100 tasses par jour, six jours sur sept, cela fait un peu plus de 5 kilos par semaine.
+
+### Le contrat de machine à café est-il risqué ?
+
+Il ne l’est pas si la durée est courte et la sortie claire. Méfiez-vous des contrats de plusieurs années avec un volume que vous n’êtes pas sûr d’atteindre, et demandez le prix de rachat de la machine.
+
+### Où trouver un fournisseur de thé pour restaurant en Suisse ?
+
+Chez votre torréfacteur, qui propose souvent une petite gamme, chez un importateur de thé ou chez votre grossiste d’épicerie. Demandez des échantillons et goûtez avec l’eau de votre établissement.
+
+Mis à jour le 24 décembre 2026, SoOrder
+
+---
+
+Adresse : https://soorder.ch/fournisseurs-restaurants/emballages
+
+# Fournisseur d’emballages pour restaurant et take-away
+
+Quelques centimes par barquette, multipliés par chaque commande à emporter : l’emballage est un poste d’achat à part entière.
+
+En bref
+
+Calculez le coût d’emballage par commande, pas par pièce : barquette, couvercle, sac, couverts et serviette ensemble. Pour un snack, il se situe vite entre CHF 0.50 et CHF 1.00. Vérifiez que la matière est prévue pour le contact alimentaire et pour la chaleur de vos plats.
+
+## Combien coûte l’emballage d’un plat à emporter ?
+
+Exemple. Barquette CHF 0.28, couvercle CHF 0.11, sac CHF 0.14, couverts CHF 0.12, serviette CHF 0.02 : CHF 0.67 par commande. Avec 80 commandes par jour, cela fait CHF 1’608.00 par mois de 30 jours.
+
+Trois façons simples de baisser ce montant : proposer les couverts sur demande, limiter le nombre de formats, et acheter les sacs neutres avec un tampon ou un autocollant à votre nom.
+
+## Choisir la bonne matière
+
+Matière | Bien pour | Moins bien pour
+
+Carton et kraft | Burgers, frites, salades | Sauces liquides sans doublure
+
+Pulpe, bagasse | Plats chauds, micro-ondes | Longue attente avec beaucoup de jus
+
+Plastique PP | Soupes, plats en sauce, couvercle étanche | Image, règles locales sur le jetable
+
+Aluminium | Four, gratins | Micro-ondes
+
+Vaisselle réutilisable | Clients réguliers, entreprises | Logistique du retour
+
+Certaines communes limitent la vaisselle jetable, surtout en plastique et sur le domaine public. Demandez la règle à votre commune avant de commander un an de stock.
+
+## Les questions à poser au grossiste
+
+- Le produit est-il déclaré apte au contact alimentaire ? Demandez le document.
+
+- Jusqu’à quelle température, et pendant combien de temps ?
+
+- Le couvercle va-t-il sur plusieurs tailles ?
+
+- Combien de pièces par carton, et quelle place cela prend-il ?
+
+- Quel délai pour un emballage imprimé à votre nom, et quel minimum ?
+
+Pour les produits de nettoyage, exigez la fiche de données de sécurité et rangez-les loin des aliments.
+
+## Commander les emballages avec SoOrder
+
+Les emballages s’oublient jusqu’au jour où il n’y en a plus. Ajoutez-les à votre liste habituelle, avec les gants et le papier : ils partent avec la commande de la semaine, chez le bon fournisseur, sans second message à écrire.
+
+## Questions fréquentes
+
+### Où acheter des emballages pour un snack en Suisse ?
+
+Chez un grossiste en emballages, chez votre grossiste alimentaire ou dans un libre-service de gros. Le spécialiste a plus de formats et imprime à votre nom, les autres évitent une livraison de plus.
+
+### Peut-on facturer l’emballage au client ?
+
+Oui, si le prix est affiché clairement avant la commande. Beaucoup de restaurants l’incluent dans le prix du plat à emporter, plus simple à comprendre.
+
+### Quels emballages passent au micro-ondes ?
+
+Le PP et la plupart des barquettes en pulpe. Évitez l’aluminium et vérifiez le symbole ou la fiche du fabricant pour les couvercles, qui fondent souvent plus vite que la barquette.
+
+Mis à jour le 24 décembre 2026, SoOrder
+
+---
+
+Adresse : https://soorder.ch/fournisseurs-restaurants/epicerie
+
+# Fournisseur d’épicerie et produits secs pour restaurant
+
+Farine, huile, pâtes, conserves, épices : ces produits se gardent, vous pouvez donc choisir le bon moment et la bonne quantité.
+
+En bref
+
+Comparez au kilo ou au litre utilisable, donc au poids égoutté pour les conserves. Regroupez les commandes pour dépasser le montant de livraison offerte, sans remplir la cave : un stock de trois semaines suffit pour presque tout.
+
+## Où acheter l’épicerie d’un restaurant ?
+
+Fournisseur | Ses points forts | À savoir avant de signer
+
+Grossiste généraliste | Presque toute la carte en une livraison | Minimum de commande, prix selon le volume
+
+Importateur spécialisé | Produits italiens, asiatiques ou orientaux authentiques | Gamme étroite, délais plus longs
+
+Libre-service de gros | Prix visibles, pas de minimum | Votre temps et votre véhicule ont un coût
+
+Moulin, huilerie, producteur | Farines et huiles suisses, traçabilité | Livraisons espacées
+
+Épicerie fine en gros | Vinaigres, truffe, chocolat de couverture | Prix élevés, petites quantités
+
+## Comparer ce qui est comparable
+
+- Conserves : lisez le poids égoutté. Une boîte de 2.5 kilos de tomates pelées peut contenir 1.5 kilo de fruits.
+
+- Huile : comparez au litre, bidon compris, et regardez l’usage : friture, cuisson ou assaisonnement.
+
+- Farine : le type et la force comptent plus que quelques centimes.
+
+- Épices : préférez de petits sachets, elles perdent leur parfum après quelques mois.
+
+Exemple. L’huile de tournesol à CHF 29.00 le bidon de 10 litres coûte CHF 2.90 le litre, contre CHF 3.80 en bouteille. Sur 40 litres par mois, la différence fait CHF 36.00.
+
+## Combien stocker ?
+
+Votre argent dort dans la réserve. Fixez pour chaque produit une quantité maximum et une quantité qui déclenche la commande. Pour les produits secs, deux à trois semaines d’avance suffisent. Commandez davantage seulement si une hausse de prix est annoncée ou si vous passez le franco de port.
+
+- Notez la date sur chaque carton à l’arrivée.
+
+- Rangez les produits lourds en bas et les allergènes à part, dans des bacs fermés.
+
+- Faites un inventaire court chaque mois, sur vos vingt produits les plus chers.
+
+## Commander l’épicerie avec SoOrder
+
+Fixez un stock cible par produit : vous comptez le soir, et ce qui manque est proposé comme commande. Le minimum de commande et le montant de livraison offerte sont affichés dans le panier, avant l’envoi. Vous savez tout de suite s’il vaut mieux attendre deux jours pour regrouper.
+
+## Questions fréquentes
+
+### Vaut-il mieux un grossiste ou un libre-service de gros ?
+
+Le grossiste qui livre fait gagner du temps, le libre-service dépanne et laisse voir les prix. Comptez deux heures de route et de caisse par passage : à CHF 32.00 de l’heure, cela ajoute CHF 64.00 à vos courses.
+
+### Comment trouver un importateur de produits italiens ou asiatiques ?
+
+Demandez aux restaurants de la même cuisine, regardez le nom de l’importateur sur l’étiquette des produits que vous utilisez déjà, puis appelez-le : beaucoup livrent directement à partir d’un certain montant.
+
+### Peut-on acheter des denrées sur facture quand on est une entreprise ?
+
+Oui. La plupart des grossistes ouvrent un compte aux entreprises, avec une facture à 10 ou 30 jours. Ils demandent en général l’extrait du registre du commerce et parfois un premier paiement d’avance.
+
+Mis à jour le 24 décembre 2026, SoOrder
+
+---
+
+Adresse : https://soorder.ch/fournisseurs-restaurants/fruits-et-legumes
+
+# Fournisseur de fruits et légumes pour restaurant
+
+C’est la livraison la plus fréquente de la semaine, et celle où l’on jette le plus. Un bon primeur se choisit sur la régularité autant que sur le prix.
+
+En bref
+
+Un bon primeur prend votre commande le soir et livre avant la mise en place. Comparez les prix à calibre et catégorie identiques, demandez l’origine, et calculez le coût avec les pertes d’épluchage : c’est là que le légume déjà coupé devient parfois moins cher.
+
+## Primeur, marché de gros ou maraîcher ?
+
+Fournisseur | Ses points forts | À savoir avant de signer
+
+Primeur en gros | Livraison tôt le matin, gamme complète, remplacements | Prix qui bougent chaque semaine
+
+Marché de gros | Choix sur place, prix du matin | Il faut se lever et transporter
+
+Maraîcher de la région | Fraîcheur, variétés rares, argument pour la carte | Gamme limitée à la saison
+
+Grossiste généraliste | Tout dans le même camion | Moins de choix sur le frais
+
+Spécialiste du coupé (4e gamme) | Zéro épluchage, portions régulières | Date courte, prix au kilo plus haut
+
+## Brut ou déjà coupé : faites le calcul une fois
+
+Ajoutez au prix d’achat la perte d’épluchage et le temps de travail.
+
+Exemple pour 10 kilos de carottes prêtes à cuire. Brutes : CHF 2.20 le kilo avec 15 % de perte, soit CHF 25.90, plus 30 minutes de travail à CHF 32.00 de l’heure : CHF 41.90. Déjà coupées à CHF 4.60 le kilo : CHF 46.00. Si l’épluchage prend 45 minutes, le coupé devient moins cher.
+
+## Suivre la saison pour payer moins
+
+Un légume suisse de saison coûte souvent moins cher, voyage moins et se garde mieux. Regardez ce qui arrive et ce qui finit dans notre calendrier des fruits et légumes de saison, et changez deux ou trois plats par mois plutôt que toute la carte.
+
+- Demandez la mercuriale de la semaine : c’est la liste des prix du moment.
+
+- Notez le prix de vos dix produits les plus achetés, chaque lundi.
+
+- Convenez d’un remplacement d’avance pour les produits qui manquent souvent.
+
+## Contrôler la livraison en deux minutes
+
+- Ouvrez une caisse au milieu de la pile, pas celle du dessus.
+
+- Regardez le pays d’origine et la catégorie sur l’étiquette.
+
+- Rangez tout de suite les salades et les herbes au froid.
+
+- Signalez une caisse abîmée le jour même, avec une photo.
+
+## Commander les fruits et légumes avec SoOrder
+
+Votre liste de la semaine est déjà prête : vous ajustez les quantités et vous envoyez avant l’heure limite, même après le service. Si un article manque, votre remplacement choisi d’avance part à sa place. Vous gardez vos fournisseurs et vos prix, et la cuisine ne retape rien.
+
+## Questions fréquentes
+
+### À quelle heure commander pour être livré le lendemain matin ?
+
+Cela dépend du primeur : certains ferment les commandes en fin d’après-midi, d’autres acceptent jusqu’à minuit. Demandez l’heure limite et celle de livraison, puis choisissez selon la fin de votre service.
+
+### Comment éviter de jeter des fruits et légumes ?
+
+Commandez plus souvent et en plus petites quantités, rangez les nouvelles caisses derrière les anciennes, et notez pendant deux semaines ce que vous jetez : trois produits font en général la moitié des pertes.
+
+### Que veulent dire catégorie I et catégorie II ?
+
+La catégorie I désigne des produits de bonne qualité avec de légers défauts d’aspect. La catégorie II accepte plus de défauts de forme ou de peau. Pour une soupe, une sauce ou une purée, la catégorie II suffit et coûte moins.
+
+Mis à jour le 24 décembre 2026, SoOrder
+
+---
+
+Adresse : https://soorder.ch/fournisseurs-restaurants/poissonnerie
+
+# Fournisseur de poisson et fruits de mer pour restaurant
+
+Le poisson est le produit où une journée de retard se voit le plus. Voici comment choisir qui vous livre, et quoi vérifier à l’arrivée.
+
+En bref
+
+Choisissez un fournisseur qui annonce ses jours d’arrivage et livre dans les 24 heures. À la réception, le poisson frais doit être à la température de la glace fondante, 2 °C au plus. Comparez le prix du filet net : un poisson entier perd souvent plus de la moitié de son poids.
+
+## Qui vend du poisson aux restaurants ?
+
+Fournisseur | Ses points forts | À savoir avant de signer
+
+Poissonnerie en gros, mareyeur | Arrivages fréquents, filetage à la demande | Heure limite tôt dans la journée, prix du jour
+
+Importateur de comestibles | Grande gamme : homard, coquillages, poissons entiers | Livraison certains jours selon la région
+
+Pisciculture suisse | Origine locale, fraîcheur régulière | Peu d’espèces : truite, saumon, perche, sandre
+
+Pêcheur du lac | Féra, perche, omble : fort sur la carte | Quantités variables, dépend de la pêche
+
+Grossiste généraliste | Livré avec le reste, bon choix en surgelé | Moins de frais entier
+
+## Calculer le vrai prix du filet
+
+Entre la tête, les arêtes et la peau, un poisson rond entier laisse souvent 40 à 50 % de filets. Pesez une fois et notez votre rendement.
+
+Exemple. Un bar entier à CHF 19.00 le kilo avec 45 % de rendement revient à CHF 42.20 le kilo de filet, sans compter le travail. Un filet prêt à cuire à CHF 39.00 est alors moins cher.
+
+Le poisson entier reste intéressant si vous utilisez les arêtes pour un fumet, ou si vous le servez en salle.
+
+## Reconnaître un poisson frais à la livraison
+
+- Température : glace fondante, 2 °C au plus, y compris pour les filets décongelés et les crevettes cuites réfrigérées.
+
+- Odeur : la mer ou l’algue, jamais l’ammoniaque.
+
+- Œil bombé et clair, ouïes rouges, chair qui reprend sa forme sous le doigt.
+
+- Étiquette : nom de l’espèce, zone ou pays de pêche, méthode, date, lot, mention « décongelé » si c’est le cas.
+
+- Coquillages : fermés, ou qui se referment quand on les touche.
+
+Pour un tartare, un ceviche ou des sushis, demandez par écrit si le poisson peut être servi cru : il doit avoir été traité contre les parasites, le plus souvent par congélation. Comme pour la viande, l’origine du poisson se déclare par écrit au restaurant.
+
+## Commander le poisson avec SoOrder
+
+Les arrivages changent chaque matin. Dans SoOrder, le fournisseur publie son arrivage et vous recevez une notification, avec le prix du jour et l’heure limite. Vous commandez au kilo, le poids est ajusté à la préparation. Si une pièce ne convient pas, une photo suffit : le fournisseur vous répond dans l’application.
+
+## Questions fréquentes
+
+### Quels jours commander le poisson ?
+
+Demandez les jours d’arrivage plutôt que les jours de livraison. Un fournisseur qui reçoit sa marchandise le mardi et le vendredi vous livrera un meilleur produit ces jours-là que le lundi.
+
+### Frais ou surgelé : que choisir ?
+
+Le surgelé en mer est souvent plus régulier et laisse moins de pertes pour les cuissons simples. Le frais se justifie quand le poisson est le centre de l’assiette. Dites-le sur la carte : un produit décongelé ne se vend pas comme frais.
+
+### Que signifient les labels MSC et ASC ?
+
+MSC concerne la pêche sauvage, ASC l’élevage. Les deux certifient des pratiques plus durables. Pour les afficher sur la carte, votre établissement doit respecter les règles de la certification, renseignez-vous auprès de votre fournisseur.
+
+Mis à jour le 24 décembre 2026, SoOrder
+
+---
+
+Adresse : https://soorder.ch/fournisseurs-restaurants/produits-laitiers
+
+# Fournisseur de fromage et produits laitiers pour restaurant
+
+Crème, beurre, mozzarella, meules d’alpage : des produits simples à commander, mais chers à jeter quand la date est passée.
+
+En bref
+
+Choisissez le format selon ce que vous utilisez en trois jours, pas selon le prix au litre. Demandez au moins deux tiers de la durée de vie restante à la livraison, et gardez les fromages à la coupe chez un affineur si le plateau compte sur votre carte.
+
+## Laiterie, affineur ou grossiste ?
+
+Fournisseur | Ses points forts | À savoir avant de signer
+
+Laiterie ou crémerie en gros | Crème, beurre, yogourts, livraisons fréquentes | Choix de fromages affinés plus réduit
+
+Affineur, fromagerie | Meules choisies, conseil, fromages d’alpage | Prix plus élevés, livraison hebdomadaire
+
+Grossiste généraliste | Mozzarella, râpé, portions, gros volumes | Peu de fromages de caractère
+
+Producteur, coopérative | Origine claire, bon prix sur les volumes | Quantités et saisons limitées
+
+## Le grand format n’est pas toujours le moins cher
+
+Exemple. Une crème entière en bidon de 5 litres à CHF 32.50 coûte CHF 6.50 le litre, contre CHF 7.20 en brique d’un litre. Si vous jetez 15 % du bidon ouvert, le litre utilisé revient à CHF 7.65 : la brique gagne.
+
+- Mozzarella : le bloc pour la pizza, la boule pour la salade, le râpé si la main-d’œuvre manque.
+
+- Fondue : un mélange prêt fait gagner du temps, deux meules entamées demandent de la place et du suivi.
+
+- Beurre : la plaque de 250 g pour la salle, le bloc de plusieurs kilos pour la pâtisserie.
+
+## Les fromages suisses AOP sur votre carte
+
+Le Gruyère AOP, le Vacherin Fribourgeois AOP, l’Emmentaler AOP, la Tête de Moine AOP, le Sbrinz AOP ou la Raclette du Valais AOP sont protégés : on ne peut utiliser ces noms que pour le vrai produit. Écrivez le nom exact et, si vous le savez, les mois d’affinage. C’est court, et cela justifie le prix du plat.
+
+## Contrôler la livraison
+
+- La date limite de chaque lot, pas seulement du premier carton.
+
+- La température : les produits frais arrivent froids, autour de 5 °C au plus.
+
+- Les emballages sous vide : pas d’air, pas de liquide trouble.
+
+- Le lait cru et les fromages au lait cru : à signaler aux personnes qui posent la question, comme les autres allergènes et ingrédients sensibles.
+
+Rangez la nouvelle livraison derrière l’ancienne : c’est la règle FEFO, premier périmé, premier sorti.
+
+## Commander les produits laitiers avec SoOrder
+
+Le lot et la date limite sont notés par le fournisseur sur chaque livraison, et vous les retrouvez dans la commande. Les lots proches de la date peuvent vous être proposés en action : pratique pour un plat du jour. Un seul panier suffit pour la laiterie, l’affineur et le grossiste, chacun reçoit sa propre commande.
+
+## Questions fréquentes
+
+### Combien de temps garder une crème ouverte ?
+
+Suivez toujours l’indication du fabricant. En pratique, comptez deux à trois jours au froid et notez la date d’ouverture sur l’emballage. C’est cette durée qui décide du bon format.
+
+### Peut-on commander le fromage au poids exact ?
+
+Non, pas pour un morceau coupé dans une meule : le poids varie toujours un peu. La facture doit suivre le poids réel pesé à la préparation, pas le poids commandé.
+
+### Quelle différence entre AOP et IGP ?
+
+Pour une AOP, tout est fait dans la région, du lait à l’affinage. Pour une IGP, une étape au moins doit s’y dérouler. En Suisse, Le Gruyère est une AOP ; la viande séchée du Valais et la saucisse d’Ajoie sont des IGP.
+
+Mis à jour le 24 décembre 2026, SoOrder
+
+---
+
+Adresse : https://soorder.ch/fournisseurs-restaurants/surgeles
+
+# Grossiste en surgelés pour restaurant
+
+Moins de pertes, un prix stable et un stock qui attend le client : le surgelé a sa place en cuisine, à condition que le froid ne soit jamais coupé.
+
+En bref
+
+À la livraison, un surgelé doit être à −18 °C ou plus froid. Une hausse brève jusqu’à −15 °C en surface est tolérée pendant le transport. Comparez les prix au poids net sans glace et refusez un sachet pris en bloc : il a déjà décongelé une fois.
+
+## Ce qui se commande bien en surgelé
+
+Produit | Pourquoi | Attention à
+
+Frites, légumes, herbes | Récoltés mûrs, zéro épluchage | Calibre et taux de déchets
+
+Poisson et crevettes | Surgelés en mer ou à l’arrivée, portions régulières | La couche de glace, le nom exact de l’espèce
+
+Pain et viennoiseries précuits | Cuits à la demande | Place dans le four au moment du service
+
+Desserts et glaces | Portions au coût connu | Allergènes, transport le plus court possible
+
+Pâte à pizza, fonds de tarte | Gain de temps le week-end | Décongélation à prévoir la veille
+
+## Le poids net, sans la glace
+
+Les filets et les crevettes sont souvent couverts d’une fine couche de glace qui les protège. Elle se paie si vous comparez les prix au poids brut.
+
+Exemple. Des crevettes à CHF 22.00 le kilo avec 20 % de glace contiennent 800 grammes de produit : le vrai prix est de CHF 27.50 le kilo.
+
+Le poids net sans la glace est indiqué sur l’emballage. C’est le seul chiffre à mettre dans vos fiches techniques.
+
+## Contrôler une livraison de surgelés
+
+- Mesurez la température entre deux sachets, dès l’ouverture du camion.
+
+- Secouez le sachet : les pièces doivent bouger librement.
+
+- Cherchez le givre épais ou les cristaux dans l’emballage, signe d’une rupture du froid.
+
+- Rangez les surgelés en premier, avant les produits secs.
+
+- Notez la température du congélateur deux fois par jour, avec notre registre à imprimer.
+
+Un produit décongelé ne se recongèle pas. Décongelez au réfrigérateur, jamais sur le plan de travail.
+
+## Commander les surgelés avec SoOrder
+
+Commandez selon la place qui reste au congélateur : votre stock cible par produit est comparé à ce que vous comptez, et la différence est proposée comme commande. Le conditionnement est affiché avant l’achat, un carton de 4 fois 2.5 kilos ne surprend plus personne à la livraison.
+
+## Questions fréquentes
+
+### À quelle température un surgelé doit-il être livré ?
+
+À −18 °C ou plus froid. Pendant le transport, une hausse brève est admise, sans dépasser −15 °C dans les couches extérieures du produit.
+
+### Doit-on dire au client qu’un plat est surgelé ?
+
+Vous ne devez jamais tromper le client : n’écrivez pas « frais » ou « maison » pour un produit acheté surgelé. Si la question est posée, répondez clairement.
+
+### Combien de temps garder un produit surgelé ?
+
+Respectez la date indiquée par le fabricant et la température de −18 °C. Notez la date d’arrivée sur le carton et sortez toujours le plus ancien d’abord.
+
+Mis à jour le 24 décembre 2026, SoOrder
+
+---
+
+Adresse : https://soorder.ch/fournisseurs-bio
+
+# Fournisseur bio pour restaurant
+
+Commencer par cinq produits bio bien choisis vaut mieux qu’une promesse impossible à tenir sur toute la carte.
+
+En bref
+
+En Suisse, le Bourgeon Bio Suisse est le label bio le plus connu, plus exigeant que le minimum légal. Commencez par les produits visibles et stables : œufs, lait, farine, pommes de terre, café. Gardez les bons de livraison : ce sont vos preuves si l’on vous contrôle.
+
+## Ce que veulent dire les labels
+
+Label | Ce qu’il garantit
+
+Bourgeon Bio Suisse | Cahier des charges de Bio Suisse, ferme entière en bio, contrôles annuels
+
+Bio (ordonnance suisse) | Minimum légal pour écrire « bio » en Suisse
+
+Demeter | Agriculture biodynamique, en plus des règles bio
+
+Feuille verte européenne | Règles bio de l’Union européenne
+
+## Par quoi commencer ?
+
+- Œufs, lait, beurre : quantités régulières, différence de prix facile à absorber.
+
+- Farine et pommes de terre : le surcoût par portion reste de quelques centimes.
+
+- Café et thé : un argument fort en salle pour un coût par tasse très bas.
+
+- Légumes de saison : prix plus proches du conventionnel quand la récolte est bonne.
+
+- Viande : à garder pour un plat signature, au vu de l’écart de prix.
+
+Exemple. Des œufs bio à CHF 0.55 pièce au lieu de CHF 0.35 : pour une omelette de trois œufs, le surcoût est de CHF 0.60.
+
+## L’écrire correctement sur la carte
+
+N’écrivez « bio » que pour ce qui l’est vraiment, ingrédient par ingrédient : « œufs bio », « pain au levain, farine bio ». Un plat n’est pas bio parce que la salade l’est. Si vous voulez présenter tout l’établissement comme bio, renseignez-vous sur la certification avant d’imprimer quoi que ce soit.
+
+- Classez les bons de livraison et les certificats par fournisseur.
+
+- Prévenez la salle quand un produit bio est remplacé par un autre.
+
+- Changez la carte si le remplacement dure.
+
+## Commander en bio avec SoOrder
+
+Les articles bio et Bourgeon portent un label dans le catalogue. Vous voyez le prix à côté de la version conventionnelle, vous gardez l’historique de vos achats, et le remplacement choisi d’avance évite qu’un produit non bio arrive à la place sans que personne ne le remarque.
+
+## Questions fréquentes
+
+### Un restaurant doit-il être certifié pour servir du bio ?
+
+Pour citer un ingrédient bio sur la carte, il faut pouvoir le prouver avec les factures et les bons de livraison. Pour afficher un label comme le Bourgeon ou présenter l’établissement entier comme bio, des règles et des contrats particuliers s’appliquent.
+
+### Le bio coûte-t-il beaucoup plus cher ?
+
+Cela dépend du produit : peu pour la farine, le lait ou les légumes de saison, beaucoup pour la viande et certaines huiles. Calculez le surcoût par portion, pas par kilo.
+
+### Où trouver des producteurs bio près de chez moi ?
+
+Bio Suisse tient une liste de fermes et de points de vente. Les marchés, les coopératives régionales et votre primeur actuel sont aussi de bonnes pistes : beaucoup ont déjà une gamme bio.
+
+Mis à jour le 24 décembre 2026, SoOrder
+
+---
+
+Adresse : https://soorder.ch/fournisseurs-halal
+
+# Fournisseur halal et kebab pour restaurant
+
+Broches, volaille, viande et sauces : ce qu’il faut demander avant d’afficher « halal » sur la vitrine.
+
+En bref
+
+Demandez au fournisseur un certificat halal en cours de validité, avec le nom de l’organisme et les produits concernés. Pour une broche de kebab, comparez la composition (part de viande réelle) avant le prix au kilo, et vérifiez qu’elle arrive à −18 °C.
+
+## Les questions à poser à un fournisseur halal
+
+- Quel organisme certifie, et jusqu’à quelle date ?
+
+- Le certificat couvre-t-il ce produit précis, ou seulement l’entreprise ?
+
+- Où l’animal a-t-il été abattu et découpé ?
+
+- La viande halal est-elle préparée et transportée à part du reste ?
+
+- Le numéro de lot figure-t-il sur chaque carton et sur la facture ?
+
+En Suisse, l’abattage de mammifères sans étourdissement est interdit. Une partie de la viande halal vendue ici est donc importée, une autre vient d’abattages avec étourdissement reconnus par certains organismes. Vos clients peuvent vous le demander : ayez la réponse et le document.
+
+Rangez aussi vos certificats dans un seul dossier, avec leur date de fin : c’est la première chose que l’on vous demandera.
+
+## Comparer deux broches de kebab
+
+À comparer | Pourquoi
+
+Part de viande | Une broche avec beaucoup de graisse ou d’eau rétrécit à la cuisson
+
+Espèce | Poulet, dinde, veau ou bœuf : à écrire correctement sur la carte
+
+Poids | De 5 à plus de 50 kilos : prenez ce que vous vendez dans la journée
+
+Allergènes | Gluten, lait, soja, moutarde dans la marinade
+
+Température à la livraison | −18 °C ou plus froid pour une broche surgelée
+
+Exemple. Une broche à CHF 11.50 le kilo qui perd 30 % à la cuisson revient à CHF 16.43 le kilo servi. Avec 130 grammes par kebab, la viande coûte CHF 2.14 par sandwich.
+
+## Bien travailler la broche
+
+- Commandez la taille qui se termine le jour même : une broche entamée ne se remet pas au congélateur.
+
+- Coupez seulement la couche bien cuite et gardez les morceaux coupés au chaud.
+
+- Notez l’heure de début, le lot et la température du frigo.
+
+- Pensez à l’origine de la viande : elle doit être indiquée par écrit aux clients.
+
+## Commander chez vos fournisseurs halal avec SoOrder
+
+Les articles halal portent un label dans le catalogue des fournisseurs. Broches, volaille, pain, sauces et emballages se commandent dans la même application, avec l’heure limite de chacun, et votre commande du week-end part toute seule si vous l’enregistrez comme liste habituelle.
+
+## Questions fréquentes
+
+### Où acheter des broches de kebab en Suisse ?
+
+Chez un fabricant de broches, chez un grossiste en viande halal ou chez un grossiste pour snacks qui livre aussi le pain, les sauces et les emballages. Demandez un échantillon de deux broches différentes et comparez-les le même jour.
+
+### Comment vérifier un certificat halal ?
+
+Regardez l’organisme, la date, le nom de l’entreprise et la liste des produits. En cas de doute, appelez l’organisme avec le numéro du certificat.
+
+### Peut-on mélanger halal et non halal en cuisine ?
+
+C’est possible, mais il faut des planches, des couteaux et des bacs séparés, et le dire honnêtement. Beaucoup de snacks choisissent une carte entièrement halal, plus simple à garantir.
+
+Mis à jour le 24 décembre 2026, SoOrder
+
+---
+
+Adresse : https://soorder.ch/fournisseurs-locaux
+
+# Fournisseurs locaux et suisses pour restaurant
+
+Le local se vend bien en salle. En cuisine, il demande un peu d’organisation : plusieurs petites livraisons au lieu d’une grande.
+
+En bref
+
+Choisissez trois produits locaux qui font votre carte et achetez le reste chez votre grossiste. Regardez les labels Suisse Garantie, IP-SUISSE, AOP et IGP : ils prouvent l’origine. Fixez un jour de livraison par producteur, sinon le temps passé dépasse l’économie.
+
+## Les labels suisses en une ligne
+
+Label | Ce qu’il garantit
+
+Suisse Garantie | Matière première et transformation en Suisse
+
+IP-SUISSE | Agriculture suisse plus respectueuse de la nature et des animaux
+
+AOP | Produit fabriqué entièrement dans sa région, selon la tradition
+
+IGP | Au moins une étape de fabrication dans la région
+
+Marques régionales | Origine d’un canton ou d’une région, règles propres à chacune
+
+## Organiser les achats locaux sans y passer la matinée
+
+- Listez les produits où l’origine se voit dans l’assiette : fromage, viande, légumes, vin, pain.
+
+- Appelez deux producteurs par produit et demandez les quantités possibles chaque semaine.
+
+- Convenez d’un jour fixe, d’une heure et d’un minimum.
+
+- Prévoyez un remplaçant pour les semaines où la récolte manque.
+
+- Mettez tout le monde dans la même application, avec la même façon de commander.
+
+Un producteur qui livre dix restaurants le même jour vous coûte moins cher qu’un trajet à la ferme. Parlez-en à vos voisins : une commande groupée intéresse souvent le producteur.
+
+## En parler sur la carte
+
+Nommez la ferme, le village ou l’alpage plutôt que d’écrire seulement « produits locaux ». C’est plus crédible, et vous pouvez le prouver avec le bon de livraison. Pour la viande, le poisson et le pain, le pays d’origine doit de toute façon être indiqué par écrit.
+
+## Travailler avec de petits producteurs dans SoOrder
+
+Un producteur n’a pas besoin de logiciel : vous l’ajoutez avec son adresse e-mail et sa liste d’articles, vos commandes lui arrivent par e-mail et il confirme d’un clic. Vous gardez un seul panier, un seul historique, et vous voyez ce que le local représente dans vos achats.
+
+## Questions fréquentes
+
+### Comment trouver des producteurs locaux en Suisse ?
+
+Commencez par le marché de votre ville, les offices de promotion des produits du canton et les restaurants voisins. Votre primeur et votre boucher connaissent aussi les fermes de la région.
+
+### Acheter local coûte-t-il plus cher ?
+
+Souvent un peu plus au kilo, parfois moins en pleine saison. Le bon calcul est celui de la portion : quelques dizaines de centimes sur un plat que le client choisit justement pour cette raison.
+
+### Peut-on écrire « local » sans règle précise ?
+
+Le mot n’a pas de distance fixée par la loi, mais il ne doit pas tromper. Donnez le lieu, vous évitez toute discussion.
+
+Mis à jour le 24 décembre 2026, SoOrder
+
+---
+
+Adresse : https://soorder.ch/fournisseurs-sans-gluten
+
+# Fournisseur sans gluten pour restaurant
+
+Pour une personne cœliaque, une miette suffit. Le bon produit compte, la façon de travailler autant.
+
+En bref
+
+« Sans gluten » veut dire 20 milligrammes de gluten au plus par kilo. Achetez des produits emballés et étiquetés comme tels, gardez-les à part, et servez le pain sans gluten dans son emballage si votre four sert aussi au pain ordinaire.
+
+## Quoi commander pour commencer
+
+Produit | Conseil
+
+Pain et petits pains | Emballés individuellement, surgelés ou longue conservation
+
+Pâtes | De maïs, de riz ou de légumineuses : testez la tenue à la cuisson
+
+Farine | Mélange prêt pour les sauces, la panure et les pâtes à gâteau
+
+Bière | Une seule référence sans gluten suffit
+
+Dessert | Mousse, glace, tarte aux amandes : beaucoup le sont déjà naturellement
+
+## Où se cache le gluten
+
+Sauce soja, bouillons, saucisses, frites cuites dans la même huile que des panés, épices mélangées, liants, bières dans les marinades. Demandez la fiche de chaque produit au fournisseur et notez-la dans vos fiches techniques.
+
+## Éviter les traces en cuisine
+
+- Une casserole et une eau de cuisson réservées aux pâtes sans gluten.
+
+- Une planche et un couteau d’une couleur à part.
+
+- Une friteuse réservée, ou pas de frites annoncées sans gluten.
+
+- Un plan de travail nettoyé et des mains lavées avant de commencer.
+
+- L’assiette envoyée à part, avec un repère pour la salle.
+
+Si vous ne pouvez pas garantir l’absence de traces, dites-le. « Sans ingrédient contenant du gluten, préparé dans une cuisine qui en utilise » est une phrase honnête, et le client décide.
+
+Au restaurant, l’information sur les allergènes doit être disponible pour chaque plat. En principe elle est écrite ; à l’oral, il faut l’annoncer par une mention visible et qu’une personne formée puisse répondre.
+
+## Commander sans gluten avec SoOrder
+
+Les articles sans gluten portent un label, et les allergènes déclarés par le fournisseur sont visibles avant la commande. Vérifiez toujours l’étiquette du produit livré : une recette peut changer. Choisissez « pas de remplacement » sur ces articles, pour ne jamais recevoir un équivalent avec gluten.
+
+## Questions fréquentes
+
+### Que veut dire sans gluten en Suisse ?
+
+Le produit contient au plus 20 milligrammes de gluten par kilo. Le symbole de l’épi barré, délivré sous licence, le garantit aussi.
+
+### L’avoine est-elle sans gluten ?
+
+L’avoine ordinaire est presque toujours mélangée à du blé. Il faut une avoine étiquetée sans gluten, et certaines personnes cœliaques ne la supportent pas.
+
+### Faut-il une cuisine séparée ?
+
+Non, mais une organisation stricte : ustensiles réservés, nettoyage avant chaque préparation, équipe formée. Commencez par trois plats que vous maîtrisez.
+
+Mis à jour le 24 décembre 2026, SoOrder
+
+---
+
+Adresse : https://soorder.ch/types-de-restaurant
+
+# Par type de restaurant
+
+Chaque cuisine achète différemment. Voici, par type d’établissement, ce qui compte vraiment dans le choix et le suivi des fournisseurs.
+
+## Pizzeria
+
+Une pizzeria vit de quelques produits phares achetés en volume : farine, mozzarella, tomate, charcuterie. La régularité de la qualité compte plus que tout, et le prix de la mozzarella pèse lourd sur la marge.
+
+## Snack et fast-food
+
+Kebab, burger, tacos : beaucoup de clients, des marges serrées et des commandes à passer vite, souvent tard le soir après le service. Les livraisons très matinales et les prix stables font la différence.
+
+## Café et bar
+
+Un café ou un bar achète surtout des boissons, du lait, des viennoiseries et quelques produits secs. Les consignes, les fûts et les livraisons fréquentes en petites quantités sont le quotidien.
+
+## Traiteur et cantine
+
+Un traiteur ou une cantine achète en gros volumes, avec des menus prévus à l’avance et des quantités qui changent selon les commandes et les effectifs. Les allergènes et la traçabilité sont surveillés de près.
+
+## Brasserie et restaurant traditionnel
+
+Une brasserie travaille avec de nombreux fournisseurs : primeur, boucher, crémier, cave, grossiste. Le temps passé à commander chez chacun, et à vérifier les factures, s’accumule vite.
+
+Commandez chez tous vos fournisseurs depuis une seule application.
+Commencer
+
+---
+
+Adresse : https://soorder.ch/inviter-mon-fournisseur
+
+# Votre fournisseur n’est pas encore sur SoOrder ?
+
+Donnez-nous son contact : nous lui présentons SoOrder de votre part. Dès qu’il est inscrit, vous commandez chez lui dans la même app que vos autres fournisseurs. En attendant, commandez-lui par e-mail depuis « Autres fournisseurs », sur pro.soorder.ch.
+
+## Pourquoi l’inviter
+
+- Vous gardez vos fournisseurs et vos prix.
+
+- Nous faisons la démarche : vous n’avez rien à expliquer.
+
+- Vous êtes prévenu dès qu’il est prêt.
+
+## Comment ça se passe
+
+- Vous remplissez le formulaire.
+
+- Nous contactons votre fournisseur dans les deux jours ouvrables.
+
+- Il crée son catalogue, vous commandez.
+
+---
+
+Adresse : https://soorder.ch/conseils-achats
+
+# Guides achats pour la restauration
+
+Des méthodes courtes, avec des chiffres en francs et la règle suisse quand il y en a une.
+
+## Les guides
+Application de commande fournisseurs : comment choisir pour son restaurant en Suisse Quelle application pour commander chez ses fournisseurs en Suisse ? Les cinq types de solutions, les prix, les questions à poser et comment essayer en une semaine. Contrôler une livraison au restaurant : la méthode en cinq minutes Contrôler une livraison au restaurant en Suisse : températures légales par produit, étapes en cinq minutes, refus d’un article et fiche de contrôle gratuite à imprimer. Réduire les coûts d’achat de son restaurant sans baisser la qualité Baisser les coûts d’achat de votre restaurant sans changer de qualité : suivre 20 prix, négocier, regrouper les livraisons, contrôler les factures et jeter moins.
+## Trois calculs utiles tout de suite
+
+- Coût matière : ce que coûte un plat, avec un calculateur.
+
+- Escompte : ce que rapporte un paiement rapide, avec un calculateur.
+
+- Consommation du mois : stock de début, plus achats, moins stock de fin.
+
+## À télécharger
+
+Le bon de commande, la fiche de contrôle à la réception, le registre des températures et la liste de prix Excel sont sur la page Modèles gratuits. Le calendrier de saison et le calendrier des fêtes aident à prévoir les commandes.
+
+Mis à jour le 24 décembre 2026, SoOrder
+
+---
+
+Adresse : https://soorder.ch/conseils/application-commande-fournisseurs
+
+# Application de commande fournisseurs : comment choisir pour son restaurant en Suisse
+
+Boutique en ligne d’un grossiste, place de marché, application multi-fournisseurs, logiciel de stock : elles ne règlent pas le même problème. Voici comment s’y retrouver.
+
+En bref
+
+Si vous achetez chez un seul grossiste, sa boutique en ligne suffit. Dès que vous avez plusieurs fournisseurs, cherchez une application qui les accepte tous, même ceux qui ne l’utilisent pas, avec vos prix négociés et une version française, allemande et italienne. En Suisse, SoOrder coûte CHF 29 par mois pour un restaurant.
+
+## Les cinq types de solutions
+
+Solution | Pour qui | Sa limite
+
+Boutique en ligne d’un grossiste | Restaurant qui achète presque tout au même endroit | Une boutique, un mot de passe et une facture par fournisseur
+
+Place de marché professionnelle | Hôtels, homes, groupes avec des achats organisés | Seuls les fournisseurs inscrits y sont
+
+Application multi-fournisseurs | Restaurants indépendants et petits groupes | À vérifier : les fournisseurs non inscrits sont-ils acceptés ?
+
+Logiciel de stock et de recettes | Groupes qui veulent tout mesurer | Installation longue, prix plus élevé, saisie régulière
+
+WhatsApp, téléphone, Excel | Très petites quantités | Aucune trace claire, erreurs, prix invisibles
+
+Ne confondez pas avec les applications où vos clients commandent leurs plats, par QR code à table ou en livraison. Ce sont d’autres outils, pour un autre besoin.
+
+## Les dix questions à poser avant de s’abonner
+
+- Puis-je commander chez un fournisseur qui n’est pas inscrit ?
+
+- Est-ce que je vois mes prix négociés, ou des prix catalogue ?
+
+- L’heure limite et le minimum de commande sont-ils affichés avant l’envoi ?
+
+- L’application fonctionne-t-elle sur téléphone et sur ordinateur ?
+
+- Mon équipe peut-elle préparer une commande sans l’envoyer ?
+
+- Que se passe-t-il quand un article manque ?
+
+- Où sont les bons de livraison, les factures et les notes de crédit ?
+
+- L’outil est-il dans la langue de ma cuisine ?
+
+- Quel est le prix, avec ou sans commission, et pour quelle durée ?
+
+- Puis-je récupérer mes données si j’arrête ?
+
+## Combien ça coûte ?
+
+Trois modèles existent : l’ abonnement mensuel, la commission sur les commandes, payée par le fournisseur et parfois répercutée sur les prix, et la solution gratuite pour le restaurant, financée par un grossiste qui veut garder ses clients.
+
+Chez SoOrder, le restaurant paie CHF 29 par mois ou CHF 290 par an, sans engagement, après 14 jours gratuits. Il n’y a pas de commission sur les commandes. Un fournisseur peut aussi offrir l’abonnement à ses restaurants.
+
+Pour savoir si cela vaut la peine, comptez vos commandes. Cinq fournisseurs, trois commandes par semaine et huit minutes par commande font 8.7 heures par mois. Si l’application en fait gagner la moitié, cela représente environ CHF 139.00 de travail à CHF 32.00 de l’heure, pour un abonnement à CHF 29.00.
+
+## Essayer en une semaine, sans rien casser
+
+- Jour 1 : créez le compte et ajoutez vos trois fournisseurs les plus importants.
+
+- Jour 2 : entrez vos listes habituelles, en collant votre liste WhatsApp ou Excel.
+
+- Jours 3 à 6 : passez les vraies commandes de ces trois fournisseurs dans l’application.
+
+- Jour 7 : comparez le temps passé, les erreurs et les questions reçues. Puis décidez.
+
+## Où se place SoOrder
+
+Nous éditons SoOrder, une application suisse multi-fournisseurs créée à Genève. Elle existe sur iPhone, Android et ordinateur, en six langues. Vos fournisseurs inscrits ont leur catalogue avec vos prix. Les autres reçoivent votre commande par e-mail et confirment d’un clic. Elle ne remplace pas une caisse, et elle ne gère pas les commandes de vos clients à table.
+
+## Questions fréquentes
+
+### Quelle application permet de commander chez tous ses fournisseurs en Suisse ?
+
+SoOrder a été créée pour cela : une seule application pour tous les fournisseurs d’un restaurant, y compris ceux qui ne l’utilisent pas, à qui la commande est envoyée par e-mail. Elle coûte CHF 29 par mois après 14 jours d’essai.
+
+### Existe-t-il une application gratuite pour commander chez ses fournisseurs ?
+
+Les boutiques en ligne des grossistes sont gratuites, mais limitées à leur propre gamme. Avec SoOrder, l’accès peut être offert au restaurant par l’un de ses fournisseurs.
+
+### Mes fournisseurs doivent-ils changer leur façon de travailler ?
+
+Non. Avec une application qui envoie les commandes par e-mail, un fournisseur continue comme avant, avec une commande plus lisible. S’il le souhaite, il met ensuite son catalogue en ligne.
+
+### Une application de commande remplace-t-elle un logiciel de stock ?
+
+Pas entièrement. Elle peut aider à compter ce qui reste et à commander le bon volume. Pour une gestion complète des recettes, des inventaires et des marges d’un grand groupe, un logiciel dédié reste utile.
+
+Mis à jour le 24 décembre 2026, SoOrder
+
+---
+
+Adresse : https://soorder.ch/conseils/controle-reception-marchandises
+
+# Contrôler une livraison au restaurant : la méthode en cinq minutes
+
+C’est le moment où l’on évite un produit dangereux et une facture fausse. La règle suisse, les températures et une fiche prête à imprimer.
+
+En bref
+
+À chaque livraison, contrôlez dans cet ordre : température, emballage et dates, quantités. Notez le résultat et signez. En Suisse, ce contrôle fait partie de l’ autocontrôle que chaque établissement doit organiser et documenter.
+
+## Les températures à respecter en Suisse
+
+Produit | Au plus
+
+Poisson frais, crevettes cuites réfrigérées | 2 °C (glace fondante)
+
+Viande hachée | 2 °C
+
+Abats | 3 °C
+
+Volaille, lapin, préparations et produits de viande | 4 °C
+
+Bœuf, veau, porc, agneau | 7 °C
+
+Surgelés | −18 °C, brève hausse jusqu’à −15 °C pendant le transport
+
+Ces valeurs viennent de l’ordonnance suisse sur l’hygiène. Pour les autres produits frais, suivez l’étiquette : en pratique, 5 °C au plus.
+
+## Cinq minutes, cinq étapes
+
+- Le camion et le livreur : propre, froid en marche, produits crus séparés des produits prêts à manger.
+
+- La température : une mesure par type de produit, entre deux emballages, avec un thermomètre propre.
+
+- L’emballage : fermé, sec, sans trou ni gonflement.
+
+- Les dates et les lots : date limite, numéro de lot, pays d’origine.
+
+- Les quantités : comparez au bon de livraison, pesez au hasard, comptez les caisses consignées.
+
+Rangez ensuite dans cet ordre : surgelés, poisson et viande, produits laitiers, légumes, épicerie.
+
+## Quand refuser un article
+
+- La température dépasse la limite et ne s’explique pas par une ouverture de porte.
+
+- Le sous-vide est gonflé, la boîte est bombée, le sachet surgelé est pris en bloc.
+
+- La date limite est trop proche pour votre utilisation.
+
+- Le produit n’est pas celui de la commande.
+
+Écrivez le refus sur le bon de livraison avant de signer, faites-le signer par le livreur et prenez une photo. Demandez la note de crédit le jour même.
+
+Votre signature confirme que la marchandise est arrivée en bon état. Si vous n’avez pas le temps de contrôler, écrivez « sous réserve de contrôle » et faites-le dans l’heure.
+
+## Télécharger la fiche de contrôle
+
+Notre fiche tient sur une page : températures, emballages, dates, quantités, articles refusés et signature. Elle existe avec un registre des températures pour les frigos, en français, allemand, italien et anglais. Tout est gratuit, sur la page Modèles gratuits.
+
+Gardez les fiches dans un classeur ou en photo, rangées par mois : lors d’une inspection, c’est ce que l’on vous demandera. Le guide des bonnes pratiques dans l’hôtellerie et la restauration, disponible auprès de GastroSuisse, donne le cadre complet de l’ autocontrôle.
+
+## Le faire sans papier avec SoOrder
+
+Les températures, les écarts et les retours se notent sur la commande, avec une photo. Le fournisseur les voit tout de suite et peut créer l’avoir. Le lot et la date limite restent attachés à la livraison : si un produit est rappelé, vous retrouvez en quelques secondes ce que vous avez reçu.
+
+## Questions fréquentes
+
+### Le contrôle à la réception est-il obligatoire en Suisse ?
+
+Oui, dans le cadre de l’autocontrôle. Chaque établissement doit s’assurer que ses denrées sont sûres et pouvoir le montrer. La réception est l’un des points à surveiller, avec le stockage, la cuisson et le refroidissement.
+
+### Que faire si le livreur ne peut pas attendre ?
+
+Mesurez la température des produits frais et comptez les colis, c’est l’essentiel. Signez avec la mention « sous réserve de contrôle » et signalez les écarts dans l’heure.
+
+### Quel thermomètre utiliser ?
+
+Un thermomètre à sonde pour l’intérieur des produits, nettoyé entre deux mesures. L’infrarouge est rapide mais ne lit que la surface : utile pour trier, pas pour refuser.
+
+### Combien de temps garder les fiches de contrôle ?
+
+Suivez la durée fixée dans votre concept d’autocontrôle. Garder les fiches de l’année en cours et de l’année précédente couvre la plupart des demandes.
+
+Mis à jour le 24 décembre 2026, SoOrder
+
+---
+
+Adresse : https://soorder.ch/conseils/reduire-couts-achats-restaurant
+
+# Réduire les coûts d’achat de son restaurant sans baisser la qualité
+
+Avant de chercher moins cher ailleurs, regardez ce qui se perd dans vos commandes actuelles. Huit leviers, du plus rapide au plus long.
+
+En bref
+
+Commencez par vos vingt articles les plus achetés : ils font souvent plus de la moitié de la facture. Suivez leur prix chaque mois, demandez une offre à un deuxième fournisseur, et contrôlez chaque livraison. Ces trois gestes rapportent avant toute négociation.
+
+## 1. Suivre vingt prix, pas mille
+
+Une hausse de 20 centimes sur un article acheté chaque semaine pèse plus qu’une grosse hausse sur un article rare. Notez une fois par mois le prix de vos vingt articles principaux.
+
+Exemple. 30 kilos de mozzarella par semaine, CHF 0.40 de plus au kilo : CHF 12.00 par semaine, CHF 624.00 par an, sur un seul produit.
+
+## 2. Demander une deuxième offre
+
+Envoyez la même liste à un autre fournisseur, avec vos quantités réelles. Même si vous ne changez pas, vous saurez où votre prix est trop haut. Montrez l’écart à votre fournisseur actuel, article par article : il préfère souvent ajuster cinq prix plutôt que perdre un client.
+
+## 3. Donner quelque chose en échange
+
+Un fournisseur baisse son prix s’il y gagne : un volume annoncé, un jour de livraison fixe, moins de petites commandes, un paiement rapide. Demandez aussi l’ escompte et la ristourne de fin d’année, et vérifiez qu’ils arrivent vraiment.
+
+## 4. Regrouper les livraisons
+
+Chaque livraison coûte des frais, un minimum à atteindre et vingt minutes de réception. Passez de trois à deux livraisons par semaine pour tout ce qui se conserve, et visez le montant de livraison offerte.
+
+## 5. Contrôler chaque livraison et chaque facture
+
+Un article manquant non signalé est payé deux fois : sur la facture, puis au remplacement. Comparez le bon de livraison à la commande, puis la facture au bon. Demandez la note de crédit le jour même, avec une photo.
+
+## 6. Commander selon les réservations
+
+Les pertes viennent souvent d’une commande « comme d’habitude » une semaine calme. Regardez les réservations, la météo et notre calendrier des fêtes avant d’envoyer.
+
+## 7. Changer la recette plutôt que le fournisseur
+
+Remplacez un produit hors saison par un produit de saison, utilisez les parures, réduisez une garniture que les clients laissent dans l’assiette. Recalculez ensuite le coût matière du plat.
+
+## 8. Mesurer ce qui part à la poubelle
+
+Pendant deux semaines, notez chaque produit jeté et pourquoi : périmé, abîmé, trop préparé, retour d’assiette. Trois lignes se répètent presque toujours. Commencez par elles.
+
+## Par où commencer cette semaine
+
+Quand | Quoi faire | Temps
+
+Aujourd’hui | Lister les vingt articles les plus achetés avec leur prix | 30 minutes
+
+Demain | Envoyer cette liste à un deuxième fournisseur | 10 minutes
+
+Cette semaine | Contrôler chaque livraison avec une fiche | 5 minutes par livraison
+
+Fin du mois | Comparer les prix et parler au fournisseur principal | 1 heure
+
+## Ce que SoOrder fait à votre place
+
+L’historique de vos achats montre l’évolution des prix, article par article. Vous voyez le minimum et la livraison offerte avant d’envoyer, vous signalez un manque avec une photo, et vous photographiez une facture papier pour comparer les prix avec ceux de vos autres fournisseurs.
+
+## Questions fréquentes
+
+### Quelle part du chiffre d’affaires un restaurant dépense-t-il en marchandises ?
+
+Beaucoup d’établissements visent entre 25 et 35 % du prix de vente hors TVA, selon la cuisine. Le plus utile est de suivre votre propre chiffre chaque mois : c’est la variation qui compte.
+
+### Comment négocier avec un grossiste quand on est petit ?
+
+Ne demandez pas « un meilleur prix sur tout ». Choisissez cinq articles, annoncez vos quantités et votre rythme de commande, et proposez un jour de livraison fixe. Une demande précise obtient plus souvent un oui.
+
+### Changer de fournisseur fait-il vraiment économiser ?
+
+Parfois, mais souvent moins que prévu : nouveaux minimums, qualité différente, temps d’adaptation. Comparez le total d’une semaine complète, livraison comprise, avant de décider.
+
+Mis à jour le 24 décembre 2026, SoOrder

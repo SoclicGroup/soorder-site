@@ -16,7 +16,8 @@
         body: JSON.stringify({ p_path: location.pathname.toLowerCase(), p_lang: L, p_source: source, p_event: ev }) }).catch(function () { /* */ });
     } catch (e) { /* */ }
   }
-  hit('view');
+  // Page préparée d'avance par le navigateur : comptée seulement quand elle est vraiment ouverte
+  if (document.prerendering) document.addEventListener('prerenderingchange', function () { hit('view'); }, { once: true }); else hit('view');
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a');
     if (a && /^https:\/\/(pro\.soorder\.ch\/#\/inscription|apps\.apple\.com|play\.google\.com)/.test(a.href)) hit('signup');

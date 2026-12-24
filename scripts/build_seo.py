@@ -59,7 +59,7 @@ CATS = [
 ]
 PAIRS = [(c, k) for c in ('geneve', 'lausanne') for k in [x[0] for x in CATS]]
 
-head_src = open(os.path.join(ROOT, 'annuaire.html'), encoding='utf-8').read()
+head_src = open(os.path.join(ROOT, 'scripts', 'modeles', 'annuaire.html'), encoding='utf-8').read()
 def _style_end(h):
   """Où ajouter les styles propres à la page : après les styles communs (ils doivent pouvoir les préciser),
   avant le bloc des petits écrans qui garde le dernier mot. Le premier <style> de la page ne contient que la police."""
@@ -135,8 +135,8 @@ FR_T = {
   'by_cat_in': lambda c: 'Par catégorie ' + c, 'by_cat': 'Par catégorie', 'other_cities': 'Autres villes', 'by_city': 'Par ville', 'other_cats': 'Autres catégories',
   'other_cats_in': lambda c: f'Autres catégories {c}',
   'cat_title': lambda k: f'Fournisseurs {k} pour restaurants | SoOrder', 'cat_h1': lambda k: f'Fournisseurs {k} pour restaurants',
-  'cat_desc': lambda k: f'Les fournisseurs {k} qui livrent les restaurants en Suisse romande. Catalogue, prix, minimum de commande et livraison, réunis au même endroit.',
-  'cat_intro': lambda k: f'Pour un restaurant, bien choisir ses fournisseurs {k} joue sur la qualité de la carte comme sur la marge. Voici ceux qui livrent avec SoOrder, et les points à vérifier avant de passer commande.',
+  'cat_desc': lambda k: f'Choisir ses fournisseurs {k} pour un restaurant en Suisse : les points à vérifier, les questions à poser et comment commander.',
+  'cat_intro': lambda k: f'Pour un restaurant, bien choisir ses fournisseurs {k} joue sur la qualité de la carte comme sur la marge. Voici les points à vérifier avant de passer commande.',
   'cat_in_city': lambda name, c: f'{name} {c}',
   'pair_title': lambda name, c: f'{name} pour restaurants {c} | SoOrder', 'pair_h1': lambda k, c: f'Fournisseurs {k} {c}',
   'pair_desc': lambda k, c: f'Les fournisseurs {k} qui livrent les restaurants {c}, avec leurs conditions de livraison. Commandez en ligne, recevez vos factures au même endroit.',

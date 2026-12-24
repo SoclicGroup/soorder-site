@@ -21,7 +21,7 @@ DATA = os.path.join(ROOT, 'scripts', 'data')
 os.makedirs(DATA, exist_ok=True)
 rd = lambda f: open(f, encoding='utf-8').read()
 def wr(f, s): open(f, 'w', encoding='utf-8').write(s)
-text = lambda s: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', s))).strip()
+text = lambda s: re.sub(r' (?=[,.)…])', '', re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', s)))).strip()
 norm = lambda s: unicodedata.normalize('NFD', str(s or '').lower()).encode('ascii', 'ignore').decode()
 def lang_of(f):
   rel = os.path.relpath(f, ROOT).replace(os.sep, '/')
@@ -199,6 +199,7 @@ for f in PAGES:
   l = lang_of(f)
   if found:
     s = s[:m.start(2)] + ''.join(card(x, l) for x in found) + s[m.end(2):]
+    s = re.sub(r'<section class="gd-dir" hidden data-h="([^"]*)">', r'<section class="gd-dir"><h2>\1</h2>', s, count=1)  # guides : la partie devient visible
   is_local = '/fournisseurs-restaurants/' in f.replace(os.sep, '/') and zone
   if is_local:
     if found: s = set_robots(s, 'index, follow')
@@ -226,6 +227,7 @@ for f in PAGES:
   p = f.replace(os.sep, '/')
   if '/reponses/' not in p: continue
   s = rd(f)
+  if '<!-- soorder-guide -->' in s[:400]: continue  # guides : données écrites par build_guides.py
   s = re.sub(r'<script type="application/ld\+json" data-gen="(?:ld|geo)">.*?</script>\n?', '', s, flags=re.S)
   l = lang_of(f); h1 = text(re.search(r'<h1[^>]*>(.*?)</h1>', s, re.S).group(1))
   short = re.search(r'<div class="ans-short"><p class="ans-k">.*?</p><p>(.*?)</p>', s, re.S)
@@ -252,29 +254,51 @@ ORG_FULL = {
   'email': 'contact@soorder.ch', 'foundingLocation': {'@type': 'Place', 'name': 'Genève'},
   'address': {'@type': 'PostalAddress', 'streetAddress': 'Rue de la Navigation 1', 'postalCode': '1201', 'addressLocality': 'Genève', 'addressRegion': 'GE', 'addressCountry': 'CH'},
   'areaServed': {'@type': 'Country', 'name': 'Suisse'}, 'knowsLanguage': ['fr', 'de', 'it', 'en', 'pt', 'es'],
-  'contactPoint': [{'@type': 'ContactPoint', 'contactType': 'customer support', 'email': 'contact@soorder.ch', 'areaServed': 'CH', 'availableLanguage': ['French', 'German', 'Italian', 'English']}],
+  'contactPoint': [{'@type': 'ContactPoint', 'contactType': 'customer support', 'email': 'contact@soorder.ch', 'areaServed': 'CH', 'availableLanguage': ['French', 'German', 'Italian', 'English', 'Portuguese', 'Spanish']}],
   'sameAs': [u for u in ORGCFG.get('sameAs', []) if u.startswith('https://')],
 }
+# L'application : mêmes faits dans les six langues (liens des magasins, prix, langues, fonctions)
+APPL = json.loads(rd(os.path.join(DATA, 'app_links.json'))) if os.path.exists(os.path.join(DATA, 'app_links.json')) else {}
+TOUTES = ['fr-CH', 'de-CH', 'it-CH', 'en', 'pt', 'es']
+FONCTIONS = {
+  'fr': ['Commander chez tous ses fournisseurs dans une seule application', 'Commander par e-mail chez un fournisseur qui n’utilise pas SoOrder', 'Prix négociés, heure limite et minimum de commande affichés', 'Suivi des livraisons, factures et avoirs', 'Bon de préparation, application livreur et QR-facture pour les fournisseurs', 'Connexion avec Bexio, API et webhook'],
+  'de': ['Bei allen Lieferanten in einer einzigen App bestellen', 'Per E-Mail bei Lieferanten ohne SoOrder bestellen', 'Verhandelte Preise, Bestellschluss und Mindestbestellwert sichtbar', 'Lieferungen, Rechnungen und Gutschriften verfolgen', 'Rüstschein, Fahrer-App und QR-Rechnung für Lieferanten', 'Verbindung mit Bexio, API und Webhook'],
+  'it': ['Ordinare da tutti i fornitori con un’unica app', 'Ordinare per e-mail da un fornitore che non usa SoOrder', 'Prezzi negoziati, orario limite e ordine minimo in vista', 'Consegne, fatture e note di credito seguite', 'Lista di preparazione, app autista e fattura QR per i fornitori', 'Collegamento con Bexio, API e webhook'],
+  'en': ['Order from all your suppliers in one app', 'Order by e-mail from a supplier that does not use SoOrder', 'Negotiated prices, cut-off times and minimum orders shown', 'Track deliveries, invoices and credit notes', 'Picking list, driver app and QR-bill for suppliers', 'Bexio connection, API and webhook'],
+  'pt': ['Encomendar a todos os fornecedores numa só app', 'Encomendar por e-mail a um fornecedor que não usa a SoOrder', 'Preços negociados, hora limite e encomenda mínima visíveis', 'Entregas, faturas e notas de crédito acompanhadas', 'Lista de preparação, app do estafeta e fatura QR para fornecedores', 'Ligação ao Bexio, API e webhook'],
+  'es': ['Pedir a todos los proveedores en una sola app', 'Pedir por e-mail a un proveedor que no usa SoOrder', 'Precios negociados, hora límite y pedido mínimo a la vista', 'Entregas, facturas y abonos con seguimiento', 'Hoja de preparación, app del repartidor y factura QR para proveedores', 'Conexión con Bexio, API y webhook'],
+}
+OFFRES = {'fr': ('Restaurants', 'Fournisseurs'), 'de': ('Restaurants', 'Lieferanten'), 'it': ('Ristoranti', 'Fornitori'), 'en': ('Restaurants', 'Suppliers'), 'pt': ('Restaurantes', 'Fornecedores'), 'es': ('Restaurantes', 'Proveedores')}
+def fiche_app(l, d):
+  R, F = OFFRES[l]; magasins = [APPL[k] for k in ('ios', 'android') if APPL.get(k)]
+  offre = lambda n, x: {'@type': 'Offer', 'name': n, 'price': str(x), 'priceCurrency': 'CHF', 'url': SITE + ('/' if l == 'fr' else f'/{l}/') + '#tarifs', 'priceSpecification': {'@type': 'UnitPriceSpecification', 'price': str(x), 'priceCurrency': 'CHF', 'unitText': 'MONTH', 'valueAddedTaxIncluded': False}}
+  return {'@type': 'SoftwareApplication', '@id': SITE + '/#app', 'name': 'SoOrder', 'url': SITE + '/', 'applicationCategory': 'BusinessApplication', 'operatingSystem': 'iOS, Android, Web', 'description': d, 'inLanguage': TOUTES,
+          'featureList': FONCTIONS[l], 'image': SITE + '/assets/og-soorder.jpg', **({'installUrl': magasins, 'sameAs': magasins} if magasins else {}), 'publisher': {'@id': SITE + '/#organization'}, 'countriesSupported': 'CH',
+          'offers': [offre(R, 29), offre(F + ', Essentiel', 119), offre(F + ', Pro', 275), offre(F + ', Entreprise', 719)]}
 for l in ('fr', 'de', 'it', 'en', 'pt', 'es'):
   f = os.path.join(ROOT, 'index.html') if l == 'fr' else os.path.join(ROOT, l, 'index.html')
   if not os.path.exists(f): continue
   s = o = rd(f)
+  titre = html.unescape(re.search(r'<title>(.*?)</title>', s, re.S).group(1)); desc = html.unescape(re.search(r'<meta name="description" content="([^"]*)"', s).group(1)); app = False
   done = False
   def upd(m):
-    global done
+    global done, app
     try: d = json.loads(m.group(2))
     except Exception: return m.group(0)
     g = d.get('@graph', [d])
     for i, x in enumerate(g):
       if x.get('@type') == 'Organization':
         g[i] = {**x, **ORG_FULL}; done = True
+      if x.get('@type') == 'WebSite': g[i] = {**x, 'inLanguage': TOUTES, 'alternateName': ['So Order', 'soorder.ch']}
+      if x.get('@type') == 'WebPage': g[i] = {**x, 'name': titre, 'description': desc, 'about': {'@id': SITE + '/#app'}}
+      if x.get('@type') == 'SoftwareApplication': g[i] = fiche_app(l, desc); app = True
     if '@graph' in d: d['@graph'] = g
     elif g: d = g[0] | ({'@context': 'https://schema.org'} if '@context' not in g[0] else {})
     return m.group(1) + json.dumps(d, ensure_ascii=False).replace('</', '<\\/') + '</script>'
   s = re.sub(r'(<script type="application/ld\+json"(?: data-gen="(?:org|ld)")?>)(.*?)</script>', upd, s, flags=re.S)
-  if not done:
+  if not done or not app:
     s = re.sub(r'<script type="application/ld\+json" data-gen="org">.*?</script>\n?', '', s, flags=re.S)
-    s = s.replace('</head>', '<script type="application/ld+json" data-gen="org">' + json.dumps({'@context': 'https://schema.org', '@graph': [ORG_FULL, {'@type': 'WebSite', '@id': SITE + '/#website', 'url': SITE + '/', 'name': 'SoOrder', 'publisher': {'@id': SITE + '/#organization'}}]}, ensure_ascii=False).replace('</', '<\\/') + '</script>\n</head>', 1)
+    s = s.replace('</head>', '<script type="application/ld+json" data-gen="org">' + json.dumps({'@context': 'https://schema.org', '@graph': ([] if done and 'data-gen="org"' not in o else [ORG_FULL, {'@type': 'WebSite', '@id': SITE + '/#website', 'url': SITE + '/', 'name': 'SoOrder', 'alternateName': ['So Order', 'soorder.ch'], 'inLanguage': TOUTES, 'publisher': {'@id': SITE + '/#organization'}}]) + ([] if app else [fiche_app(l, desc)])}, ensure_ascii=False).replace('</', '<\\/') + '</script>\n</head>', 1)
   if s != o: wr(f, s)
 print('fiche entreprise : accueil des 6 langues')
 
@@ -300,16 +324,29 @@ print('lettre mensuelle :', k, 'pages')
 # --- 3. Pied de page : construit en entier par scripts/build_coherence.py (liens, colonnes, six langues) ---
 
 # --- 4. Plan du site ---
+# Quelles pages Google doit garder : règle dans indexation.py (robots, versions de langue)
+import indexation
+indexation.appliquer()
 PAGES = [f for f in glob.glob(os.path.join(ROOT, '**', '*.html'), recursive=True) if '/scripts/' not in f.replace(os.sep, '/')]
 sm_path = os.path.join(ROOT, 'sitemap.xml'); sm = rd(sm_path)
 old = dict(re.findall(r'<url><loc>([^<]+)</loc><lastmod>([^<]+)</lastmod></url>', sm))
 SKIP = re.compile(r'(/404|/google[0-9a-f]+|/hors-ligne|/merci|/vitrine|/[0-9a-f]{32})\.html$')
-urls = {}
+# Date de chaque page : celle du dernier vrai changement de texte (empreintes dans scripts/data/pages.json), pour que Google puisse s'y fier
+import hashlib
+def empreinte(s):
+  t = ' '.join(re.findall(r'<title>(.*?)</title>', s, re.S)[:1] + re.findall(r'<meta name="description" content="([^"]*)"', s)[:1])
+  a = s.find('</header>'); b = s.find('<footer class="foot"'); c = s[a if a > 0 else 0: b if b > 0 else len(s)]
+  c = re.sub(r'<(script|style|svg)\b.*?</\1>|<!--.*?-->', ' ', c, flags=re.S)
+  return hashlib.sha256(re.sub(r'\s+', '', html.unescape(re.sub(r'<[^>]+>', ' ', t + ' ' + c)).replace('\u00a0', '')).encode()).hexdigest()[:12]
+PJ = os.path.join(DATA, 'pages.json'); connu = json.loads(rd(PJ)) if os.path.exists(PJ) else {}
+urls = {}; pages = {}
 for f in sorted(PAGES):
   if SKIP.search(f.replace(os.sep, '/')): continue
-  head = rd(f)[:6000]
-  if re.search(r'<meta name="robots" content="[^"]*noindex', head): continue
-  u = url_of(f); urls[u] = old.get(u, TODAY)
+  s = rd(f)
+  if re.search(r'<meta name="robots" content="[^"]*noindex', s[:6000]): continue
+  u = url_of(f); e = empreinte(s); h, d = connu.get(u, ('', ''))
+  urls[u] = d if h == e else TODAY; pages[u] = [e, urls[u]]
+wr(PJ, json.dumps(pages, ensure_ascii=False, indent=0, sort_keys=True))
 out = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n' for u, d in urls.items()) + '</urlset>\n'
 wr(sm_path, out)
 print('plan du site :', len(urls), 'pages (', len([u for u in urls if u not in old]), 'nouvelles,', len([u for u in old if u not in urls]), 'retirées )')
@@ -319,20 +356,23 @@ def meta(f):
   s = rd(f)
   t = re.search(r'<title>(.*?)</title>', s, re.S); d = re.search(r'<meta name="description" content="([^"]*)"', s)
   return html.unescape(t.group(1)).replace(' | SoOrder', '').strip() if t else '', html.unescape(d.group(1)).strip() if d else ''
-def fr(path): return os.path.join(ROOT, path.strip('/') + '.html') if path != '/' else os.path.join(ROOT, 'index.html')
+def fr(path): return os.path.join(ROOT, path.strip('/') + ('/index.html' if path.endswith('/') and path != '/' else '.html')) if path != '/' else os.path.join(ROOT, 'index.html')
 def line(path):
   f = fr(path)
   if not os.path.exists(f) or SITE + (path if path != '/' else '/') not in urls: return ''
   t, d = meta(f)
   return f'- [{t}]({SITE}{path}): {d}\n'
 GROUPS = [
-  ('Pages principales', ['/', '/restaurateurs', '/fournisseurs', '/questions-restaurateurs', '/comment-ca-marche', '/demo', '/calculateur', '/comparatif', '/avant-apres', '/nouveautes', '/statut']),
+  ('Pages principales', ['/', '/a-propos', '/restaurateurs', '/fournisseurs', '/questions-restaurateurs', '/comment-ca-marche', '/demo', '/calculateur', '/comparatif', '/avant-apres', '/nouveautes', '/statut']),
   ('Réponses courtes', ['/reponses'] + sorted('/reponses/' + os.path.basename(x)[:-5] for x in glob.glob(os.path.join(ROOT, 'reponses', '*.html')))),
   ('Pour les fournisseurs', ['/devenir-fournisseur', '/questions-fournisseurs', '/crm-fournisseurs', '/integrations', '/ia', '/outils-fournisseurs', '/apercu-catalogue', '/fiduciaires', '/chaines-et-cuisines-centrales', '/metiers'] + sorted('/metiers/' + os.path.basename(x)[:-5] for x in glob.glob(os.path.join(ROOT, 'metiers', '*.html')))),
   ('Institutions et application', ['/institutions'] + sorted('/institutions/' + os.path.basename(x)[:-5] for x in glob.glob(os.path.join(ROOT, 'institutions', '*.html'))) + ['/livreurs', '/application']),
-  ('Pages en allemand et en italien', ['/de/bestellsystem-gastro-lieferanten', '/de/bestell-app-gastronomie', '/it/sistema-ordini-fornitori-ristorazione', '/it/app-ordini-ristorante']),
-  ('Trouver des fournisseurs', ['/annuaire', '/types-de-restaurant', '/fournisseurs-bio', '/fournisseurs-halal', '/fournisseurs-locaux', '/fournisseurs-sans-gluten', '/inviter-mon-fournisseur']),
-  ('Ressources', ['/guide-excel', '/calendrier-saison', '/calendrier-restauration', '/modeles-gratuits', '/lettre', '/conseils-achats', '/blog', '/securite']),
+  ('Trouver des fournisseurs en Suisse, par catégorie', ['/annuaire'] + sorted('/fournisseurs-restaurants/' + os.path.basename(x)[:-5] for x in glob.glob(os.path.join(ROOT, 'fournisseurs-restaurants', '*.html'))) + ['/fournisseurs-bio', '/fournisseurs-halal', '/fournisseurs-locaux', '/fournisseurs-sans-gluten', '/types-de-restaurant', '/inviter-mon-fournisseur']),
+  ('Guides achats', ['/conseils-achats'] + sorted('/conseils/' + os.path.basename(x)[:-5] for x in glob.glob(os.path.join(ROOT, 'conseils', '*.html')))),
+  ('Deutsch', ['/de/', '/de/a-propos', '/de/restaurateurs', '/de/fournisseurs', '/de/bestell-app-gastronomie', '/de/bestellsystem-gastro-lieferanten', '/de/annuaire', '/de/conseils/application-commande-fournisseurs', '/de/conseils/reduire-couts-achats-restaurant', '/de/conseils/controle-reception-marchandises', '/de/calendrier-saison', '/de/glossaire/escompte', '/de/glossaire/food-cost', '/de/glossaire']),
+  ('Italiano', ['/it/', '/it/a-propos', '/it/annuaire', '/it/app-ordini-ristorante', '/it/sistema-ordini-fornitori-ristorazione', '/it/calendrier-saison']),
+  ('English', ['/en/', '/en/a-propos', '/en/restaurateurs', '/en/fournisseurs', '/en/annuaire', '/en/conseils/application-commande-fournisseurs', '/en/calendrier-saison']),
+  ('Ressources', ['/guide-excel', '/calendrier-saison', '/calendrier-restauration', '/modeles-gratuits', '/lettre', '/blog', '/securite']),
   ('Centre d’aide', ['/aide'] + sorted('/aide/' + os.path.basename(x)[:-5] for x in glob.glob(os.path.join(ROOT, 'aide', '*.html')))),
   ('Glossaire', ['/glossaire'] + sorted('/glossaire/' + os.path.basename(x)[:-5] for x in glob.glob(os.path.join(ROOT, 'glossaire', '*.html')))),
   ('Pour les marques', ['/marques']),
@@ -352,7 +392,9 @@ wr(os.path.join(ROOT, 'llms.txt'), headpart + body)
 
 def md(f):
   s = rd(f)
-  s = re.sub(r'<(script|style|svg|form|video)[^>]*>.*?</\1>', ' ', s, flags=re.S)
+  s = re.sub(r'<(script|style|svg|form|video|aside)[^>]*>.*?</\1>', ' ', s, flags=re.S)
+  s = re.sub(r'<nav class="crumbs".*?</nav>|<div class="gd-voir">.*?</div></div>|<div class="gd-fin">.*?</div></div>|<div class="calc gd-calc".*?</div></div></div>|<ul class="gd-cartes">.*?</ul>', ' ', s, flags=re.S)
+  s = re.sub(r'<tr[^>]*>(.*?)</tr>', lambda m: '<p>' + ' | '.join(text(c) for c in re.findall(r'<t[dh][^>]*>(.*?)</t[dh]>', m.group(1), re.S)) + '</p>', s, flags=re.S)
   a = s.find('</header>'); b = s.rfind('<footer')
   s = s[a + 9 if a >= 0 else 0: b if b > 0 else len(s)]
   s = re.sub(r'<h1[^>]*>(.*?)</h1>', lambda m: '\n# ' + text(m.group(1)) + '\n', s, flags=re.S)
@@ -364,7 +406,7 @@ def md(f):
   s = html.unescape(re.sub(r'<[^>]+>', ' ', s)).replace('\u00a0', ' ')  # texte brut pour les IA : espaces ordinaires
   s = '\n'.join(re.sub(r'[ \t]+', ' ', x).strip() for x in s.split('\n'))
   return re.sub(r'\n{3,}', '\n\n', s).strip()
-FULL = ['/restaurateurs', '/fournisseurs', '/comment-ca-marche', '/questions-fournisseurs', '/integrations', '/ia', '/securite', '/crm-fournisseurs', '/chaines-et-cuisines-centrales', '/fiduciaires', '/marques', '/glossaire', '/avant-apres'] + GROUPS[1][1][1:]
+FULL = ['/a-propos', '/restaurateurs', '/questions-restaurateurs', '/fournisseurs', '/comment-ca-marche', '/questions-fournisseurs', '/integrations', '/ia', '/securite', '/crm-fournisseurs', '/chaines-et-cuisines-centrales', '/fiduciaires', '/marques', '/glossaire', '/avant-apres'] + GROUPS[1][1][1:] + [p for g, L in GROUPS if g in ('Trouver des fournisseurs en Suisse, par catégorie', 'Guides achats') for p in L if SITE + p in urls]
 full = '# SoOrder : texte complet des pages principales\n\n> ' + headpart.split('\n> ', 1)[1].split('\n', 1)[0] + '\n\nSource : https://soorder.ch, mis à jour le ' + TODAY + '.\n'
 for p in FULL:
   f = fr(p)

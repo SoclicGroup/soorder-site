@@ -1,0 +1,10 @@
+{
+ "escompte": {
+  "fr": {"champs": [["montant", "Montant de la facture TTC (CHF)", "1000", "0.05"], ["taux", "Escompte (%)", "2", "0.1"], ["court", "Payé sous (jours)", "10", "1"], ["long", "Délai normal (jours)", "30", "1"]], "sorties": [["payer", "Montant à payer", "CHF 980.00"], ["gain", "Vous économisez", "CHF 20.00"], ["an", "Équivalent par an", "37.2 %"]]},
+  "de": {"champs": [["montant", "Rechnungsbetrag inkl. MWST (CHF)", "1000", "0.05"], ["taux", "Skonto (%)", "2", "0.1"], ["court", "Zahlung innert (Tage)", "10", "1"], ["long", "Normale Frist (Tage)", "30", "1"]], "sorties": [["payer", "Zu bezahlen", "CHF 980.00"], ["gain", "Sie sparen", "CHF 20.00"], ["an", "Entspricht pro Jahr", "37.2 %"]]}
+ },
+ "foodcost": {
+  "fr": {"champs": [["cout", "Coût des ingrédients par portion (CHF)", "7.20", "0.05"], ["prix", "Prix de vente affiché, TVA comprise (CHF)", "28", "0.05"], ["tva", "TVA (%)", "8.1", "0.1"], ["cible", "Coût matière visé (%)", "30", "1"]], "sorties": [["pct", "Coût matière", "27.8 %"], ["ht", "Prix de vente hors TVA", "CHF 25.90"], ["marge", "Marge brute par portion", "CHF 18.70"], ["conseil", "Prix affiché pour atteindre l’objectif", "CHF 25.95"]]},
+  "de": {"champs": [["cout", "Kosten der Zutaten pro Portion (CHF)", "7.20", "0.05"], ["prix", "Verkaufspreis inkl. MWST (CHF)", "28", "0.05"], ["tva", "MWST (%)", "8.1", "0.1"], ["cible", "Gewünschter Wareneinsatz (%)", "30", "1"]], "sorties": [["pct", "Wareneinsatz", "27.8 %"], ["ht", "Verkaufspreis exkl. MWST", "CHF 25.90"], ["marge", "Bruttomarge pro Portion", "CHF 18.70"], ["conseil", "Preis auf der Karte für das Ziel", "CHF 25.95"]]}
+ }
+}

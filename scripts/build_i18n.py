@@ -132,6 +132,7 @@ def main():
   n = 0
   for f in frs:
     p = path_of(f)
+    if '<!-- soorder-guide -->' in open(f, encoding='utf-8').read(400): continue  # guide rédigé langue par langue : voir scripts/guides/ et build_guides.py
     src = add_i18n_js(open(f, encoding='utf-8').read())
     open(f, 'w', encoding='utf-8').write(lang_menu(src, p, 'fr'))
     for l in LANGS:

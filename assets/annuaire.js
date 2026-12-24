@@ -5,7 +5,7 @@
   var box = document.getElementById('dir'), q = document.getElementById('dir-q'), cat = document.getElementById('dir-cat');
   // Pages par ville ou par catégorie : filtre fixé par la page
   var fSpec = box.getAttribute('data-spec') || '', fCat = (box.getAttribute('data-cat') || '').split(',').filter(Boolean), fZone = box.getAttribute('data-zone') || '', fNpa = (box.getAttribute('data-npa') || '').split(',').filter(Boolean);
-  var all = [];
+  var all = [], sec = box.closest('.gd-dir');
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function norm(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
   function safeImg(u) { return /^https:\/\/roamxurdzxeokuglmiji\.supabase\.co\//.test(u || '') ? u : null; }
@@ -24,6 +24,10 @@
       if (!t) return true;
       return norm(s.name + ' ' + (s.category || '') + ' ' + (s.zones || []).join(' ')).indexOf(t) >= 0;
     });
+    if (sec) {  // guides : cette partie n'existe que s'il y a des fournisseurs
+      sec.hidden = !list.length; if (sec.hidden) return;
+      if (!sec.querySelector('h2')) { var h = document.createElement('h2'); h.textContent = sec.getAttribute('data-h'); sec.insertBefore(h, sec.firstChild); }
+    }
     if (!list.length) { box.innerHTML = '<p class="dir-empty">' + (fCat.length || fZone || fSpec ? T('Pas encore de fournisseur référencé ici.') + ' <a href="' + P('/annuaire') + '" style="text-decoration:underline">' + T('Voir tous les fournisseurs') + '</a>, ' + T('ou invitez le vôtre depuis l’app.') : all.length ? T('Aucun fournisseur ne correspond à votre recherche.') : T('Les premiers fournisseurs arrivent bientôt.')) + '</p>'; return; }
     box.innerHTML = list.map(function (s) {
       var cover = safeImg(s.cover), logo = safeImg(s.logo);
@@ -38,11 +42,14 @@
         (meta.length ? '<div class="dsup-meta">' + meta.join('<br>') + '</div>' : '') + (href ? '<div class="dsup-cat" style="text-decoration:underline">' + T('Voir le catalogue') + '</div>' : '') + '</div></article>' + (href ? '</a>' : '');
     }).join('');
   }
-  fetch(URL).then(function (r) { return r.ok ? r.json() : []; }).then(function (d) {
+  function charger() { fetch(URL).then(function (r) { return r.ok ? r.json() : []; }).then(function (d) {
     all = Array.isArray(d) ? d : [];
     var cats = []; all.forEach(function (s) { if (s.category && cats.indexOf(s.category) < 0) cats.push(s.category); });
     if (cat) cats.sort().forEach(function (c) { var o = document.createElement('option'); o.value = c; o.textContent = T(c); cat.appendChild(o); });
     render();
-  }).catch(function () { box.innerHTML = '<p class="dir-empty">' + T('Annuaire momentanément indisponible. Réessayez dans quelques minutes.') + '</p>'; });
+  }).catch(function () { if (!sec) box.innerHTML = '<p class="dir-empty">' + T('Annuaire momentanément indisponible. Réessayez dans quelques minutes.') + '</p>'; }); }
+  // Dans un guide, la liste passe après tout le reste : la page s'affiche d'abord
+  function plusTard() { (window.requestIdleCallback || function (f) { setTimeout(f, 600); })(charger); }
+  if (!sec) charger(); else if (document.prerendering) document.addEventListener('prerenderingchange', plusTard, { once: true }); else plusTard();
   if (q) q.addEventListener('input', render); if (cat) cat.addEventListener('change', render);
 })();

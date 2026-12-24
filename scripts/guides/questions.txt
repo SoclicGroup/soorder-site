@@ -1,0 +1,218 @@
+# Questions fréquentes ajoutées aux pages courtes (métiers, institutions, application…), par build_questions.py.
+# « == page », puis « langue ?? question » et la réponse sur la ligne suivante. Uniquement des faits vrais du produit.
+== metiers/boucherie
+fr ?? Comment gérer une commande au poids quand le poids exact n’est connu qu’après la découpe ?
+Le restaurant commande par exemple 4 kilos d’entrecôte. À la préparation, vous pesez et entrez le poids réel : la commande et la facture se corrigent toutes seules, sans nouvelle saisie.
+fr ?? Puis-je fermer les commandes plus tôt pour les pièces à découper ?
+Oui. Chaque article peut avoir sa propre heure limite, par exemple 14 h pour les découpes et 22 h pour le reste. Le restaurant la voit avant d’envoyer.
+fr ?? Que se passe-t-il en cas de rappel d’un lot ?
+Le lot est noté à chaque livraison. Vous retrouvez les clients qui l’ont reçu et vous ne prévenez qu’eux.
+de ?? Wie funktioniert eine Bestellung nach Gewicht, wenn das genaue Gewicht erst nach dem Zuschneiden bekannt ist?
+Das Restaurant bestellt zum Beispiel 4 Kilo Entrecôte. Beim Rüsten wägen Sie ab und geben das effektive Gewicht ein: Bestellung und Rechnung passen sich an, ohne neue Eingabe.
+de ?? Kann ich für Zuschnitte einen früheren Bestellschluss festlegen?
+Ja. Jeder Artikel kann seinen eigenen Bestellschluss haben, zum Beispiel 14 Uhr für Zuschnitte und 22 Uhr für den Rest. Das Restaurant sieht ihn vor dem Senden.
+de ?? Was passiert, wenn eine Charge zurückgerufen wird?
+Die Charge wird bei jeder Lieferung erfasst. Sie finden die Kunden, die sie erhalten haben, und informieren nur diese.
+== metiers/primeur
+fr ?? Comment donner les prix de la semaine à tous mes restaurants ?
+Changez le prix dans le catalogue ou réimportez votre liste Excel : chaque restaurant voit tout de suite le nouveau prix, avec ses propres conditions.
+fr ?? Un produit manque le matin. Faut-il appeler tous les clients ?
+Non. Vous proposez un remplacement à toutes les commandes concernées en une fois. Chaque restaurant accepte ou refuse.
+fr ?? Mes clients écrivent par WhatsApp la nuit. Peuvent-ils continuer ?
+Oui. Collez le message dans « Commandes reçues » : SoOrder reconnaît les articles et les quantités de votre catalogue, vous vérifiez, puis la commande est créée.
+de ?? Wie gebe ich allen Restaurants die Preise der Woche weiter?
+Ändern Sie den Preis im Katalog oder importieren Sie Ihre Excel-Liste neu: Jedes Restaurant sieht den neuen Preis sofort, mit seinen eigenen Konditionen.
+de ?? Am Morgen fehlt ein Produkt. Muss ich alle Kunden anrufen?
+Nein. Sie schlagen für alle betroffenen Bestellungen in einem Schritt einen Ersatz vor. Jedes Restaurant nimmt an oder lehnt ab.
+de ?? Meine Kunden schreiben nachts per WhatsApp. Geht das weiterhin?
+Ja. Fügen Sie die Nachricht bei den erhaltenen Bestellungen ein: SoOrder erkennt Artikel und Mengen aus Ihrem Katalog, Sie prüfen, dann ist die Bestellung erstellt.
+== metiers/boissons
+fr ?? Comment suivre les consignes de caisses et de fûts ?
+À chaque arrêt, le livreur note ce qu’il livre et ce qu’il reprend. Les consignes sont comptées et facturées toutes seules, sans décompte de fin d’année.
+fr ?? Puis-je fixer un minimum de commande différent selon le jour ?
+Oui, par jour de livraison. Le minimum est vérifié avant l’envoi, et chaque client ne peut choisir que ses jours de tournée.
+fr ?? Un bar peut-il recevoir la même chose chaque semaine ?
+Oui. Il enregistre sa liste, et la commande part seule la veille de la livraison. Il peut la modifier ou sauter une semaine.
+de ?? Wie behalte ich das Depot für Harasse und Fässer im Griff?
+Bei jedem Halt notiert der Fahrer, was er liefert und was er zurücknimmt. Das Depot wird automatisch gezählt und verrechnet, ohne Abrechnung am Jahresende.
+de ?? Kann ich je nach Tag einen anderen Mindestbestellwert festlegen?
+Ja, pro Liefertag. Der Mindestbestellwert wird vor dem Senden geprüft, und jeder Kunde kann nur seine Tourentage wählen.
+de ?? Kann eine Bar jede Woche dasselbe erhalten?
+Ja. Sie speichert ihre Liste, und die Bestellung geht am Vortag der Lieferung von selbst raus. Sie kann sie anpassen oder eine Woche auslassen.
+== metiers/boulangerie
+fr ?? Comment savoir combien produire pour le lendemain ?
+La liste de production additionne toutes les commandes du jour suivant, article par article. Elle est prête dès que votre heure limite est passée.
+fr ?? Comment éviter les changements de dernière minute ?
+Fixez une heure limite, par exemple 18 h pour le lendemain. Après cette heure, le restaurant peut seulement choisir le jour de livraison suivant.
+fr ?? Et si je livre avant l’ouverture du restaurant ?
+Le code ou l’endroit de la clé accompagne la commande. Le livreur le voit à l’arrêt et prend une photo comme preuve de livraison.
+de ?? Wie weiss ich, wie viel ich für den nächsten Tag backen muss?
+Die Produktionsliste zählt alle Bestellungen des nächsten Tages zusammen, Artikel für Artikel. Sie steht bereit, sobald Ihr Bestellschluss vorbei ist.
+de ?? Wie vermeide ich Änderungen in letzter Minute?
+Legen Sie einen Bestellschluss fest, zum Beispiel 18 Uhr für den nächsten Tag. Danach kann das Restaurant nur noch den nächsten Liefertag wählen.
+de ?? Und wenn ich liefere, bevor das Restaurant öffnet?
+Der Code oder der Ort des Schlüssels steht bei der Bestellung. Der Fahrer sieht ihn beim Halt und macht ein Foto als Liefernachweis.
+== metiers/poissonnerie
+fr ?? Comment annoncer l’arrivage du jour ?
+Vous envoyez l’annonce, et seuls les clients qui achètent ce poisson sont prévenus. Ils commandent tout de suite, au prix du jour.
+fr ?? Le poids d’un poisson entier n’est jamais exact. Comment facturer ?
+Vous pesez à la préparation. Le poids réel remplace le poids commandé sur la facture.
+fr ?? Puis-je prouver la chaîne du froid ?
+Oui. Les températures relevées sont gardées, et chaque lot est rattaché à sa livraison. Vous les retrouvez lors d’un contrôle.
+de ?? Wie melde ich den Fang des Tages?
+Sie senden die Meldung, und nur Kunden, die diesen Fisch kaufen, werden informiert. Sie bestellen sofort, zum Tagespreis.
+de ?? Das Gewicht eines ganzen Fisches ist nie genau. Wie verrechne ich?
+Sie wägen beim Rüsten. Das effektive Gewicht ersetzt auf der Rechnung das bestellte Gewicht.
+de ?? Kann ich die Kühlkette nachweisen?
+Ja. Die gemessenen Temperaturen bleiben gespeichert, und jede Charge ist mit ihrer Lieferung verbunden. Bei einer Kontrolle finden Sie beides wieder.
+== metiers/produits-laitiers
+fr ?? Comment écouler un produit proche de sa date ?
+Vous le proposez en promotion aux clients qui achètent déjà ce produit, avant qu’il ne soit perdu.
+fr ?? Puis-je vendre un fromage à la coupe ?
+Oui, au poids. Le restaurant commande un poids indicatif, vous coupez et pesez, et le poids réel passe sur la facture.
+fr ?? Un client oublie la crème dans sa commande. Est-il prévenu ?
+Oui. SoOrder signale au restaurant les produits qu’il commande d’habitude et qui manquent.
+de ?? Wie verkaufe ich ein Produkt mit kurzem Datum noch rechtzeitig?
+Sie bieten es jenen Kunden als Aktion an, die dieses Produkt schon kaufen, bevor es verloren ist.
+de ?? Kann ich Käse am Stück verkaufen?
+Ja, nach Gewicht. Das Restaurant bestellt ein ungefähres Gewicht, Sie schneiden und wägen, und das effektive Gewicht kommt auf die Rechnung.
+de ?? Ein Kunde vergisst den Rahm in der Bestellung. Wird er gewarnt?
+Ja. SoOrder zeigt dem Restaurant Produkte an, die es sonst bestellt und die fehlen.
+== metiers/epicerie
+fr ?? Mon catalogue compte des centaines d’articles. Combien de temps pour le mettre en ligne ?
+Avec une liste Excel, l’import prend en général moins d’une heure. Les prix se mettent ensuite à jour avec la même liste, grâce à la référence de chaque article.
+fr ?? Puis-je vendre le même article au carton et à la pièce ?
+Oui. Vous pouvez aussi imposer un multiple de commande, par exemple par six.
+fr ?? Mes commandes arrivent-elles dans mon logiciel de gestion ?
+Oui, par Bexio, par webhook ou par l’API. Un export CSV existe pour les autres programmes. Le détail est sur la page [Intégrations](/integrations).
+de ?? Mein Katalog hat Hunderte Artikel. Wie lange dauert es, bis er online ist?
+Mit einer Excel-Liste dauert der Import meist weniger als eine Stunde. Danach aktualisieren Sie die Preise mit derselben Liste, über die Referenz jedes Artikels.
+de ?? Kann ich denselben Artikel im Karton und einzeln verkaufen?
+Ja. Sie können auch ein Vielfaches vorgeben, zum Beispiel in Sechserschritten.
+de ?? Kommen die Bestellungen in meine Betriebssoftware?
+Ja, über Bexio, Webhook oder API. Für andere Programme gibt es einen CSV-Export. Details auf der Seite [Integrationen](/integrations).
+== metiers/emballages
+fr ?? Comment éviter que le client commande le mauvais couvercle ?
+Chaque fiche montre la photo, la contenance, les dimensions et le nombre de pièces par carton. Le client retrouve aussi ses articles habituels en tête de liste.
+fr ?? Comment rendre les petites commandes rentables ?
+Fixez un minimum de commande et un montant à partir duquel la livraison est offerte, par zone si besoin. Le client voit les deux avant d’envoyer.
+fr ?? Mes clients commandent toujours trop tard. Que faire ?
+SoOrder repère les clients qui commandent à un rythme régulier et les relance quand ils prennent du retard.
+de ?? Wie vermeide ich, dass der Kunde den falschen Deckel bestellt?
+Jeder Artikel zeigt Foto, Inhalt, Masse und Anzahl Stück pro Karton. Der Kunde findet zudem seine üblichen Artikel zuoberst in der Liste.
+de ?? Wie werden kleine Bestellungen rentabel?
+Legen Sie einen Mindestbestellwert fest und einen Betrag, ab dem die Lieferung gratis ist, bei Bedarf pro Zone. Der Kunde sieht beides vor dem Senden.
+de ?? Meine Kunden bestellen immer zu spät. Was tun?
+SoOrder erkennt Kunden, die regelmässig bestellen, und erinnert sie, wenn sie in Verzug sind.
+== institutions/ems
+fr ?? Plusieurs cuisiniers commandent. Comment garder le contrôle ?
+Chacun prépare son panier, et rien ne part sans l’accord du responsable. Le budget du mois est affiché pendant la commande, et les prix peuvent être cachés au personnel.
+fr ?? Comment éviter une erreur d’allergène ou de régime ?
+Vous indiquez une fois ce qu’il faut exclure. Avant l’envoi, le panier signale les articles qui ne conviennent pas. La cuisine garde le dernier contrôle, sur l’étiquette du produit.
+fr ?? Nos fournisseurs actuels doivent-ils s’inscrire ?
+Non. Un fournisseur qui n’utilise pas SoOrder reçoit vos commandes par e-mail et les confirme d’un clic. Vos contrats et vos prix ne changent pas.
+de ?? Mehrere Köche bestellen. Wie behalten wir die Kontrolle?
+Jeder bereitet seinen Warenkorb vor, und ohne Freigabe der verantwortlichen Person geht nichts raus. Das Monatsbudget ist beim Bestellen sichtbar, und die Preise lassen sich für das Personal ausblenden.
+de ?? Wie vermeiden wir Fehler bei Allergenen oder Diäten?
+Sie geben einmal an, was ausgeschlossen ist. Vor dem Senden zeigt der Warenkorb Artikel an, die nicht passen. Die letzte Kontrolle bleibt in der Küche, anhand der Etikette.
+de ?? Müssen sich unsere heutigen Lieferanten anmelden?
+Nein. Ein Lieferant ohne SoOrder erhält Ihre Bestellungen per E-Mail und bestätigt sie mit einem Klick. Ihre Verträge und Preise bleiben gleich.
+== institutions/hopitaux
+fr ?? Peut-on exiger une référence d’achat ?
+Oui. Le numéro de bon de commande devient obligatoire à chaque commande et figure sur la facture.
+fr ?? Chaque service peut-il commander pour sa propre adresse ?
+Oui. Chaque service ou site a son adresse, son budget et ses commandes. La direction voit l’ensemble.
+fr ?? Comment retrouver un lot en cas de rappel ?
+Le fournisseur indique le lot et la date limite à la livraison. Ils restent dans l’historique de la commande.
+de ?? Können wir eine Bestellreferenz verlangen?
+Ja. Die Bestellnummer wird bei jeder Bestellung zur Pflicht und steht auf der Rechnung.
+de ?? Kann jede Abteilung für ihre eigene Adresse bestellen?
+Ja. Jede Abteilung oder jeder Standort hat eine eigene Adresse, ein Budget und eigene Bestellungen. Die Leitung sieht alles.
+de ?? Wie finden wir bei einem Rückruf eine Charge wieder?
+Der Lieferant gibt Charge und Verbrauchsdatum bei der Lieferung an. Beides bleibt im Verlauf der Bestellung.
+== institutions/cantines-scolaires
+fr ?? Comment commander quand l’effectif change chaque semaine ?
+Partez de la liste habituelle, corrigez les quantités et préparez la commande pour une date à venir. Vous l’ajustez jusqu’à l’envoi.
+fr ?? Que se passe-t-il pendant les vacances scolaires ?
+Vous indiquez vos jours de fermeture. Vos fournisseurs les voient, et vous évitez une livraison devant une porte fermée.
+fr ?? Peut-on suivre le budget par mois ?
+Oui. Le budget du mois et ce qui est déjà engagé s’affichent pendant la commande.
+de ?? Wie bestellen wir, wenn sich die Anzahl Kinder jede Woche ändert?
+Gehen Sie von der üblichen Liste aus, passen Sie die Mengen an und bereiten Sie die Bestellung für ein späteres Datum vor. Bis zum Senden können Sie alles ändern.
+de ?? Was passiert während der Schulferien?
+Sie tragen Ihre geschlossenen Tage ein. Ihre Lieferanten sehen sie, und niemand liefert vor eine geschlossene Tür.
+de ?? Können wir das Budget pro Monat verfolgen?
+Ja. Das Monatsbudget und der bereits verplante Betrag erscheinen beim Bestellen.
+== institutions/creches
+fr ?? Une crèche peut-elle commander de petites quantités ?
+Oui, dans la limite fixée par chaque fournisseur. Son minimum de commande s’affiche avant l’envoi, et vos articles habituels sont en tête de liste.
+fr ?? Qui peut passer la commande ?
+Toute personne que vous invitez. Elle prépare le panier depuis son téléphone, la direction valide, et les prix peuvent rester cachés.
+fr ?? Peut-on acheter sur facture ?
+Oui, si le fournisseur l’accepte. Les factures sont rangées avec les commandes, et votre fiduciaire peut y accéder. Voir [acheter des denrées sur facture](/reponses/acheter-denrees-sur-facture).
+de ?? Kann eine Kita auch kleine Mengen bestellen?
+Ja, im Rahmen dessen, was jeder Lieferant festlegt. Der Mindestbestellwert erscheint vor dem Senden, und Ihre üblichen Artikel stehen zuoberst.
+de ?? Wer darf bestellen?
+Alle, die Sie einladen. Die Person bereitet den Warenkorb am Handy vor, die Leitung gibt ihn frei, und die Preise können ausgeblendet bleiben.
+de ?? Können wir auf Rechnung bestellen?
+Ja, wenn der Lieferant es akzeptiert. Die Rechnungen liegen bei den Bestellungen, und Ihre Treuhandstelle kann darauf zugreifen. Siehe [Lebensmittel auf Rechnung bestellen](/reponses/acheter-denrees-sur-facture).
+== institutions/restaurants-entreprise
+fr ?? Peut-on automatiser les commandes qui reviennent chaque semaine ?
+Oui. Une liste enregistrée part seule la veille de la livraison. Vous êtes prévenu le matin, et vous pouvez la modifier ou sauter une semaine.
+fr ?? Plusieurs cafétérias, une seule vue : est-ce possible ?
+Oui. Chaque cafétéria commande pour son adresse. Vous suivez les dépenses par fournisseur et par catégorie, mois par mois.
+fr ?? Les factures peuvent-elles porter notre référence interne ?
+Oui. Vous pouvez rendre le numéro de bon de commande obligatoire : il figure ensuite sur la facture.
+de ?? Lassen sich wöchentliche Bestellungen automatisieren?
+Ja. Eine gespeicherte Liste geht am Vortag der Lieferung von selbst raus. Sie werden am Morgen informiert und können sie anpassen oder eine Woche auslassen.
+de ?? Mehrere Cafeterias, eine Übersicht: Geht das?
+Ja. Jede Cafeteria bestellt für ihre Adresse. Sie sehen die Ausgaben nach Lieferant und Kategorie, Monat für Monat.
+de ?? Können die Rechnungen unsere interne Referenz tragen?
+Ja. Sie können die Bestellnummer zur Pflicht machen: Sie steht danach auf der Rechnung.
+== chaines-et-cuisines-centrales
+fr ?? Une cuisine centrale peut-elle livrer nos sites avec SoOrder ?
+Oui. Elle ouvre un compte fournisseur dont le catalogue n’est visible que par vos sites. Chaque site y commande comme chez un autre fournisseur.
+fr ?? Qui voit quoi dans un groupe ?
+Chaque site voit ses commandes et ses factures. Le groupe voit les achats de tous les sites. Un fournisseur ne voit que les commandes passées chez lui.
+fr ?? Les prix négociés par le groupe valent-ils pour tous les sites ?
+Le fournisseur règle ses prix client par client : il peut donner les mêmes conditions à tous vos sites, et chacun les voit dans le catalogue. Plus de détails : [gérer les commandes de plusieurs restaurants](/reponses/commander-plusieurs-etablissements).
+de ?? Kann eine Zentralküche unsere Standorte mit SoOrder beliefern?
+Ja. Sie eröffnet ein Lieferantenkonto, dessen Katalog nur Ihre Standorte sehen. Jeder Standort bestellt dort wie bei jedem anderen Lieferanten.
+de ?? Wer sieht was in einer Gruppe?
+Jeder Standort sieht seine Bestellungen und Rechnungen. Die Gruppe sieht die Einkäufe aller Standorte. Ein Lieferant sieht nur die Bestellungen, die bei ihm eingehen.
+de ?? Gelten die ausgehandelten Preise der Gruppe für alle Standorte?
+Der Lieferant legt seine Preise pro Kunde fest: Er kann allen Standorten dieselben Konditionen geben, und jeder sieht sie im Katalog. Mehr dazu: [Bestellungen für mehrere Restaurants](/reponses/commander-plusieurs-etablissements).
+== comment-ca-marche
+fr ?? Combien de temps faut-il pour commencer ?
+Quelques minutes pour créer le compte. Un restaurant ajoute ses fournisseurs et peut commander le jour même. Un fournisseur qui a une liste Excel importe en général son catalogue en moins d’une heure.
+fr ?? Mes fournisseurs doivent-ils être inscrits ?
+Non. Ajoutez leur adresse e-mail : la commande leur arrive à votre nom, et ils la confirment d’un clic.
+fr ?? Qui livre et qui facture ?
+Votre fournisseur, comme aujourd’hui. SoOrder transmet la commande et en garde la trace, sans commission.
+fr ?? Et si un article manque ou arrive abîmé ?
+Vous choisissez d’avance un article de remplacement, ou le fournisseur vous en propose un. À la réception, un problème se signale avec une photo, et le fournisseur peut créer un avoir.
+de ?? Wie lange dauert der Einstieg?
+Ein paar Minuten für das Konto. Ein Restaurant fügt seine Lieferanten hinzu und kann noch am selben Tag bestellen. Ein Lieferant mit einer Excel-Liste importiert seinen Katalog meist in weniger als einer Stunde.
+de ?? Müssen meine Lieferanten angemeldet sein?
+Nein. Geben Sie ihre E-Mail-Adresse ein: Die Bestellung kommt in Ihrem Namen an, und sie bestätigen mit einem Klick.
+de ?? Wer liefert und wer stellt die Rechnung?
+Ihr Lieferant, wie heute. SoOrder übermittelt die Bestellung und bewahrt sie auf, ohne Kommission.
+de ?? Und wenn ein Artikel fehlt oder beschädigt ankommt?
+Sie wählen im Voraus einen Ersatzartikel, oder der Lieferant schlägt einen vor. Ein Problem melden Sie beim Empfang mit einem Foto, und der Lieferant kann eine Gutschrift erstellen.
+== application
+fr ?? L’application SoOrder est-elle gratuite ?
+Le téléchargement est gratuit. Elle s’utilise avec un compte SoOrder, créé sur soorder.ch, avec 14 jours d’essai.
+fr ?? Sur quels appareils fonctionne-t-elle ?
+Sur iPhone et sur Android. Sur ordinateur et tablette, le même compte s’ouvre dans le navigateur sur pro.soorder.ch, avec le même panier et les mêmes prix.
+fr ?? Dans quelles langues existe-t-elle ?
+En français, allemand, italien, anglais, portugais et espagnol.
+fr ?? Un livreur a-t-il besoin d’une autre application ?
+Non, c’est la même. Avec un accès livreur, elle montre la tournée du jour, les colis à scanner et la preuve de livraison.
+de ?? Ist die SoOrder-App kostenlos?
+Der Download ist kostenlos. Sie brauchen ein SoOrder-Konto, das Sie auf soorder.ch eröffnen, mit 14 Tagen Probezeit.
+de ?? Auf welchen Geräten läuft sie?
+Auf iPhone und Android. Auf Computer und Tablet öffnen Sie dasselbe Konto im Browser auf pro.soorder.ch, mit demselben Warenkorb und denselben Preisen.
+de ?? In welchen Sprachen gibt es sie?
+Auf Deutsch, Französisch, Italienisch, Englisch, Portugiesisch und Spanisch.
+de ?? Braucht ein Fahrer eine andere App?
+Nein, es ist dieselbe. Mit einem Fahrerzugang zeigt sie die Tour des Tages, die Pakete zum Scannen und den Liefernachweis.

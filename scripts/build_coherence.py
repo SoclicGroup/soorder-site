@@ -51,6 +51,9 @@ COLS = [
     ('/integrations', ('Intégrations et API', 'Integrationen und API', 'Integrazioni e API', 'Integrations and API', 'Integrações e API', 'Integraciones y API')),
   ])],
   [(('RESSOURCES', 'RESSOURCEN', 'RISORSE', 'RESOURCES', 'RECURSOS', 'RECURSOS'), [
+    ('/annuaire', ('Trouver un fournisseur', 'Gastronomie-Lieferanten', 'Trovare un fornitore', 'Find a supplier', 'Encontrar um fornecedor', 'Encontrar un proveedor'), 'g'),
+    ('/conseils-achats', ('Conseils achats', 'Einkaufstipps', 'Consigli per gli acquisti', 'Buying advice', 'Conselhos de compras', 'Consejos de compras'), 'g'),
+    ('/modeles-gratuits', ('Modèles gratuits', 'Kostenlose Vorlagen', 'Modelli gratuiti', 'Free templates', 'Modelos gratuitos', 'Plantillas gratuitas')),
     ('/guide-excel', ('Guide Excel', 'Excel-Leitfaden', 'Guida Excel', 'Excel guide', 'Guia Excel', 'Guía Excel')),
     ('/calendrier-saison', ('Calendrier de saison', 'Saisonkalender', 'Calendario di stagione', 'Seasonal calendar', 'Calendário da época', 'Calendario de temporada')),
     ('/calendrier-restauration', ('Calendrier des fêtes', 'Kalender der Feiertage', 'Calendario delle feste', 'Holiday calendar', 'Calendário de festas', 'Calendario de fiestas')),
@@ -67,6 +70,7 @@ COLS = [
     ('/reponses', ('Réponses courtes', 'Kurze Antworten', 'Risposte brevi', 'Short answers', 'Respostas curtas', 'Respuestas breves')),
     ('/questions-restaurateurs', ('Questions des restaurateurs', 'Fragen der Restaurants', 'Domande dei ristoratori', 'Questions from restaurants', 'Perguntas dos restaurantes', 'Preguntas de los restaurantes')),
     ('#contact', ('Contact', 'Kontakt', 'Contatto', 'Contact', 'Contacto', 'Contacto')),
+    ('/a-propos', ('À propos', 'Über uns', 'Chi siamo', 'About', 'Sobre nós', 'Sobre nosotros'), 'g'),
   ]), (('LÉGAL', 'RECHTLICHES', 'LEGALE', 'LEGAL', 'LEGAL', 'LEGAL'), [
     ('/mentions-legales', ('Mentions légales', 'Impressum', 'Note legali', 'Legal notice', 'Informação legal', 'Aviso legal')),
     ('/confidentialite', ('Politique de confidentialité', 'Datenschutz\u00aderklärung', 'Informativa sulla privacy', 'Privacy policy', 'Política de privacidade', 'Política de privacidad')),
@@ -105,6 +109,10 @@ CSS = (MARK
   + END)
 OLD = re.compile(re.escape(MARK) + r'.*?' + re.escape(END), re.S)
 
+def guide(l, path):
+  """La page existe-t-elle dans cette langue sous forme de guide (scripts/guides/) ?"""
+  p = os.path.join(ROOT, '' if l == 'fr' else l, path.strip('/') + '.html')
+  return os.path.exists(p) and '<!-- soorder-guide -->' in open(p, encoding='utf-8').read(400)
 def exists(l, path):
   return os.path.exists(os.path.join(ROOT, '' if l == 'fr' else l, path.strip('/') + '.html'))
 
@@ -118,7 +126,7 @@ def footer(l, is_home):
   cols = ''
   for c, groups in enumerate(COLS):
     more = ''.join(f'<li><a href="{p}">{t}</a></li>' for p, t in EXTRA.get(l, {}).get(c, []) if os.path.exists(os.path.join(ROOT, p.strip('/') + '.html')))
-    cols += '<div>' + ''.join(f'<div class="foot-g"><h2 class="foot-h">{title[i]}</h2><ul>' + ''.join(link(p, t) for p, t in links) + (more if g == 0 else '') + '</ul></div>' for g, (title, links) in enumerate(groups)) + '</div>\n'
+    cols += '<div>' + ''.join(f'<div class="foot-g"><h2 class="foot-h">{title[i]}</h2><ul>' + ''.join(link(x[0], x[1]) for x in links if len(x) < 3 or guide(l, x[0])) + (more if g == 0 else '') + '</ul></div>' for g, (title, links) in enumerate(groups)) + '</div>\n'
   return ('<footer class="foot">\n<div class="wrap">\n<div class="foot-grid">\n<div class="foot-brand">\n'
           '<img width="1110" height="160" loading="lazy" decoding="async" src="/assets/logo-blanc.svg" alt="SoOrder">\n'
           f'<p>{TAGLINE[i]}</p>\n</div>\n' + cols + '</div>\n'
