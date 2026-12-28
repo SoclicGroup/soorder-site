@@ -84,13 +84,13 @@ Avec une liste Excel, l’import prend en général moins d’une heure. Les pri
 fr ?? Puis-je vendre le même article au carton et à la pièce ?
 Oui. Vous pouvez aussi imposer un multiple de commande, par exemple par six.
 fr ?? Mes commandes arrivent-elles dans mon logiciel de gestion ?
-Oui, par Bexio, par webhook ou par l’API. Un export CSV existe pour les autres programmes. Le détail est sur la page [Intégrations](/integrations).
+Oui, par webhook ou par l’API. Un export CSV existe pour les autres programmes, comme Bexio ou Banana. Le détail est sur la page [Intégrations](/integrations).
 de ?? Mein Katalog hat Hunderte Artikel. Wie lange dauert es, bis er online ist?
 Mit einer Excel-Liste dauert der Import meist weniger als eine Stunde. Danach aktualisieren Sie die Preise mit derselben Liste, über die Referenz jedes Artikels.
 de ?? Kann ich denselben Artikel im Karton und einzeln verkaufen?
 Ja. Sie können auch ein Vielfaches vorgeben, zum Beispiel in Sechserschritten.
 de ?? Kommen die Bestellungen in meine Betriebssoftware?
-Ja, über Bexio, Webhook oder API. Für andere Programme gibt es einen CSV-Export. Details auf der Seite [Integrationen](/integrations).
+Ja, über Webhook oder API. Für andere Programme wie Bexio oder Banana gibt es einen CSV-Export. Details auf der Seite [Integrationen](/integrations).
 == metiers/emballages
 fr ?? Comment éviter que le client commande le mauvais couvercle ?
 Chaque fiche montre la photo, la contenance, les dimensions et le nombre de pièces par carton. Le client retrouve aussi ses articles habituels en tête de liste.

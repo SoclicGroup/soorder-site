@@ -5,21 +5,21 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-M6yXqxYsQr1heBVLoJZvnk8b2beiHS59FTrXKz0yE1c='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://roamxurdzxeokuglmiji.supabase.co; connect-src 'self' https://formspree.io https://roamxurdzxeokuglmiji.supabase.co; form-action https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Intégration Bexio, API et webhook pour vos commandes | SoOrder</title>
-<meta name="description" content="Bexio, API, webhook signé, Make et Zapier, paiement par carte, commandes par SMS ou WhatsApp : SoOrder se branche sur les outils d’un fournisseur.">
+<title>API, webhook et export comptable pour vos commandes | SoOrder</title>
+<meta name="description" content="API, webhook signé, Make et Zapier, paiement par carte, export comptable pour Bexio ou Banana : SoOrder se branche sur les outils d’un fournisseur.">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SoOrder">
 <meta property="og:locale" content="fr_CH">
-<meta property="og:title" content="Intégration Bexio, API et webhook pour vos commandes | SoOrder">
-<meta property="og:description" content="Bexio, API, webhook signé, Make et Zapier, paiement par carte, commandes par SMS ou WhatsApp : SoOrder se branche sur les outils d’un fournisseur.">
+<meta property="og:title" content="API, webhook et export comptable pour vos commandes | SoOrder">
+<meta property="og:description" content="API, webhook signé, Make et Zapier, paiement par carte, export comptable pour Bexio ou Banana : SoOrder se branche sur les outils d’un fournisseur.">
 <meta property="og:url" content="https://soorder.ch/integrations">
 <meta property="og:image" content="https://soorder.ch/assets/og-soorder.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Intégration Bexio, API et webhook pour vos commandes | SoOrder">
-<meta name="twitter:description" content="Bexio, API, webhook signé, Make et Zapier, paiement par carte, commandes par SMS ou WhatsApp : SoOrder se branche sur les outils d’un fournisseur.">
+<meta name="twitter:title" content="API, webhook et export comptable pour vos commandes | SoOrder">
+<meta name="twitter:description" content="API, webhook signé, Make et Zapier, paiement par carte, export comptable pour Bexio ou Banana : SoOrder se branche sur les outils d’un fournisseur.">
 <meta name="twitter:image" content="https://soorder.ch/assets/og-soorder.jpg">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -841,7 +841,7 @@ fieldset.fl{border:0;margin:0;padding:0;min-width:0}
 </div>
 <main><section class="pg"><div class="wrap pg-wrap">
 <div class="pg-head"><h1 id="contenu" tabindex="-1">Intégrations : SoOrder avec vos autres logiciels</h1><p>SoOrder prend les commandes. Vos autres logiciels gardent leur rôle : comptabilité, stock, facturation. Voici ce qui se branche aujourd’hui, et comment.</p></div>
-<div class="sec-list"><div><h2>Bexio</h2><p>Chaque commande confirmée crée une commande client dans Bexio, avec vos prix, la TVA, le lot et la référence SoOrder, sans doublon. Les clients sont retrouvés dans vos contacts Bexio.</p></div><div><h2>Webhook signé</h2><p>Pour Abacus, Winbiz ou un logiciel maison : chaque commande confirmée part en JSON vers l’adresse de votre choix, signée avec une clé secrète. En cas d’échec, SoOrder réessaie pendant deux jours.</p></div><div><h2>API de votre logiciel de gestion</h2><p>Votre logiciel met à jour vos prix, vos stocks et vos articles dans SoOrder, et relit vos commandes. Les articles sont retrouvés par leur référence ou leur code-barres. Accès par une clé secrète, créée et coupée dans Réglages.</p></div><div><h2>Make et Zapier</h2><p>Le webhook se branche sur Make ou Zapier pour envoyer les commandes vers Google Sheets, un e-mail ou un logiciel sans connecteur direct.</p></div><div><h2>Export du soir</h2><p>Chaque soir à 18 h, les commandes à livrer le lendemain arrivent en CSV par e-mail, pour la préparation ou l’import dans un autre outil.</p></div><div><h2>Import Excel</h2><p>Votre liste de prix s’importe depuis Excel ou CSV. Si la référence existe déjà, l’article est mis à jour.</p></div><div><h2>Paiement par carte</h2><p>Les restaurants paient leurs factures en ligne par carte, via Stripe. SoOrder ne voit ni ne garde les numéros de carte.</p></div><div><h2>Commandes par SMS ou WhatsApp</h2><p>Avec un numéro Twilio dédié, les messages de commande reçus sont lus et transformés en commande à valider, avec vos articles.</p></div></div>
+<div class="sec-list"><div><h2>Export comptable</h2><p>Le journal des ventes s’exporte en CSV, par mois ou par trimestre : il s’importe dans Bexio comme écritures, s’ouvre dans Banana ou se reprend dans Excel.</p></div><div><h2>Webhook signé</h2><p>Pour Abacus, Winbiz ou un logiciel maison : chaque commande confirmée part en JSON vers l’adresse de votre choix, signée avec une clé secrète. En cas d’échec, SoOrder réessaie pendant deux jours.</p></div><div><h2>API de votre logiciel de gestion</h2><p>Votre logiciel met à jour vos prix, vos stocks et vos articles dans SoOrder, et relit vos commandes. Les articles sont retrouvés par leur référence ou leur code-barres. Accès par une clé secrète, créée et coupée dans Réglages.</p></div><div><h2>Make et Zapier</h2><p>Le webhook se branche sur Make ou Zapier pour envoyer les commandes vers Google Sheets, un e-mail ou un logiciel sans connecteur direct.</p></div><div><h2>Export du soir</h2><p>Chaque soir à 18 h, les commandes à livrer le lendemain arrivent en CSV par e-mail, pour la préparation ou l’import dans un autre outil.</p></div><div><h2>Import Excel</h2><p>Votre liste de prix s’importe depuis Excel ou CSV. Si la référence existe déjà, l’article est mis à jour.</p></div><div><h2>Paiement par carte</h2><p>Les restaurants paient leurs factures en ligne par carte, via Stripe. SoOrder ne voit ni ne garde les numéros de carte.</p></div><div><h2>Commandes reçues par message</h2><p>Un client vous écrit par WhatsApp, SMS ou e-mail ? Collez son message ou photographiez sa liste : SoOrder en fait une commande à valider, avec vos articles.</p></div></div>
 <h2 class="ty-sub">L’API en bref, pour votre informaticien</h2><div class="api-box"><p>Requête POST en JSON vers l’adresse ci-dessous, avec l’en-tête Authorization: Bearer suivi de votre clé. La clé se crée dans Réglages, Mise à jour depuis votre logiciel. Elle n’est affichée qu’une fois et peut être coupée à tout moment.</p><p><code translate="no">https://roamxurdzxeokuglmiji.supabase.co/functions/v1/erp-sync</code></p><h3>Mettre à jour les prix, les stocks et les articles (2000 lignes au plus par appel)</h3><pre translate="no">{ "action": "products", "items": [
   { "ref": "MOZ-1", "price_ht": 10.50, "stock": 40, "active": true },
   { "ean": "7610000000000", "stock": 0 },

@@ -841,9 +841,9 @@ Adresse : https://soorder.ch/integrations
 
 SoOrder prend les commandes. Vos autres logiciels gardent leur rôle : comptabilité, stock, facturation. Voici ce qui se branche aujourd’hui, et comment.
 
-## Bexio
+## Export comptable
 
-Chaque commande confirmée crée une commande client dans Bexio, avec vos prix, la TVA, le lot et la référence SoOrder, sans doublon. Les clients sont retrouvés dans vos contacts Bexio.
+Le journal des ventes s’exporte en CSV, par mois ou par trimestre : il s’importe dans Bexio comme écritures, s’ouvre dans Banana ou se reprend dans Excel.
 
 ## Webhook signé
 
@@ -869,9 +869,9 @@ Votre liste de prix s’importe depuis Excel ou CSV. Si la référence existe d�
 
 Les restaurants paient leurs factures en ligne par carte, via Stripe. SoOrder ne voit ni ne garde les numéros de carte.
 
-## Commandes par SMS ou WhatsApp
+## Commandes reçues par message
 
-Avec un numéro Twilio dédié, les messages de commande reçus sont lus et transformés en commande à valider, avec vos articles.
+Un client vous écrit par WhatsApp, SMS ou e-mail ? Collez son message ou photographiez sa liste : SoOrder en fait une commande à valider, avec vos articles.
 
 ## L’API en bref, pour votre informaticien
 
@@ -1470,7 +1470,7 @@ Les commandes arrivent complètes, avant l’heure limite, avec les bons article
 SoOrder ou WhatsApp et papier Outils fournisseurs L’IA dans SoOrder
 
 ## Autres questions
-Comment commander chez plusieurs fournisseurs depuis une seule application ? Quel logiciel de prise de commande choisir pour un grossiste alimentaire en Suisse ? Comment trouver un grossiste ou un fournisseur pour son restaurant à Genève ? Comment envoyer automatiquement les commandes de ses clients dans Bexio ? Comment donner un prix différent à chaque client restaurant ? Comment relancer les restaurants qui ne paient pas leurs factures ? Comment éviter les erreurs de préparation de commandes dans un dépôt alimentaire ? Toutes les réponses
+Comment commander chez plusieurs fournisseurs depuis une seule application ? Quel logiciel de prise de commande choisir pour un grossiste alimentaire en Suisse ? Comment trouver un grossiste ou un fournisseur pour son restaurant à Genève ? Comment passer ses ventes SoOrder dans Bexio ? Comment donner un prix différent à chaque client restaurant ? Comment relancer les restaurants qui ne paient pas leurs factures ? Comment éviter les erreurs de préparation de commandes dans un dépôt alimentaire ? Toutes les réponses
 
 Commandez chez tous vos fournisseurs depuis une seule application.
 Commencer
@@ -1551,7 +1551,7 @@ Plus de messages éparpillés entre WhatsApp, e-mails et téléphone : l’histo
 Restaurateurs Comment ça marche Inviter mon fournisseur
 
 ## Autres questions
-Comment arrêter de prendre les commandes par WhatsApp quand on est fournisseur ? Quel logiciel de prise de commande choisir pour un grossiste alimentaire en Suisse ? Comment trouver un grossiste ou un fournisseur pour son restaurant à Genève ? Comment envoyer automatiquement les commandes de ses clients dans Bexio ? Comment donner un prix différent à chaque client restaurant ? Comment relancer les restaurants qui ne paient pas leurs factures ? Comment éviter les erreurs de préparation de commandes dans un dépôt alimentaire ? Toutes les réponses
+Comment arrêter de prendre les commandes par WhatsApp quand on est fournisseur ? Quel logiciel de prise de commande choisir pour un grossiste alimentaire en Suisse ? Comment trouver un grossiste ou un fournisseur pour son restaurant à Genève ? Comment passer ses ventes SoOrder dans Bexio ? Comment donner un prix différent à chaque client restaurant ? Comment relancer les restaurants qui ne paient pas leurs factures ? Comment éviter les erreurs de préparation de commandes dans un dépôt alimentaire ? Toutes les réponses
 
 Commandez chez tous vos fournisseurs depuis une seule application.
 Commencer
@@ -1560,17 +1560,17 @@ Commencer
 
 Adresse : https://soorder.ch/reponses/commandes-dans-bexio
 
-# Comment envoyer automatiquement les commandes de ses clients dans Bexio ?
+# Comment passer ses ventes SoOrder dans Bexio ?
 
 En bref
 
-Dans SoOrder, connectez Bexio dans Comptabilité, puis activez l’envoi des commandes dans Réglages : chaque commande confirmée crée une commande client dans Bexio, avec vos prix, la TVA et la référence SoOrder, sans doublon. En cas d’échec, SoOrder réessaie pendant deux jours et vous prévient.
+Dans SoOrder, ouvrez Comptabilité, choisissez le mois ou le trimestre, puis exportez le journal des ventes en CSV. Le fichier s’importe dans Bexio comme écritures : une ligne par taux de TVA, les encaissements en plus, sur le plan comptable suisse PME.
 
-## Avant de commencer
+## Quand le faire
 
-Il vous faut un compte Bexio actif et un accès administrateur à votre espace SoOrder. Les clients sont retrouvés dans les contacts Bexio, ou créés s’ils n’existent pas encore.
+Une fois par mois ou par trimestre, au moment du décompte de TVA. Vous pouvez indiquer vos propres numéros de comptes avant d’exporter.
 
-## Si vous n’utilisez pas Bexio
+## Envoyer chaque commande dans un autre logiciel
 
 Abacus, Winbiz ou un logiciel maison peuvent recevoir chaque commande par webhook signé, ou venir chercher les commandes et mettre à jour vos prix et vos stocks par l’API. Make et Zapier servent de pont quand il n’y a pas de connecteur direct.
 
@@ -1613,7 +1613,7 @@ Les articles au poids sont pesés et facturés au poids réel. À la livraison, 
 Métiers Glossaire Démo
 
 ## Autres questions
-Comment commander chez plusieurs fournisseurs depuis une seule application ? Comment arrêter de prendre les commandes par WhatsApp quand on est fournisseur ? Quel logiciel de prise de commande choisir pour un grossiste alimentaire en Suisse ? Comment trouver un grossiste ou un fournisseur pour son restaurant à Genève ? Comment envoyer automatiquement les commandes de ses clients dans Bexio ? Comment donner un prix différent à chaque client restaurant ? Comment relancer les restaurants qui ne paient pas leurs factures ? Toutes les réponses
+Comment commander chez plusieurs fournisseurs depuis une seule application ? Comment arrêter de prendre les commandes par WhatsApp quand on est fournisseur ? Quel logiciel de prise de commande choisir pour un grossiste alimentaire en Suisse ? Comment trouver un grossiste ou un fournisseur pour son restaurant à Genève ? Comment passer ses ventes SoOrder dans Bexio ? Comment donner un prix différent à chaque client restaurant ? Comment relancer les restaurants qui ne paient pas leurs factures ? Toutes les réponses
 
 Commandez chez tous vos fournisseurs depuis une seule application.
 Commencer
@@ -1634,7 +1634,7 @@ Prix par client et remises par quantité, heure limite et minimum par zone de li
 
 ## Ce que fait SoOrder
 
-SoOrder couvre la commande, la préparation, la livraison et les factures, en français, allemand, italien, anglais, portugais et espagnol, avec la TVA suisse. Les commandes peuvent partir dans Bexio ou dans votre logiciel par webhook ou par API. Un CRM est disponible en option pour vos commerciaux.
+SoOrder couvre la commande, la préparation, la livraison et les factures, en français, allemand, italien, anglais, portugais et espagnol, avec la TVA suisse. Les commandes peuvent partir dans votre logiciel par webhook ou par API, et les ventes s’exportent pour la comptabilité. Un CRM est disponible en option pour vos commerciaux.
 
 ## Comment tester sans risque
 
@@ -1644,7 +1644,7 @@ Collez votre liste de prix sur la page Aperçu du catalogue pour voir le résult
 Fournisseurs Intégrations et API Aperçu du catalogue Démo
 
 ## Autres questions
-Comment commander chez plusieurs fournisseurs depuis une seule application ? Comment arrêter de prendre les commandes par WhatsApp quand on est fournisseur ? Comment trouver un grossiste ou un fournisseur pour son restaurant à Genève ? Comment envoyer automatiquement les commandes de ses clients dans Bexio ? Comment donner un prix différent à chaque client restaurant ? Comment relancer les restaurants qui ne paient pas leurs factures ? Comment éviter les erreurs de préparation de commandes dans un dépôt alimentaire ? Toutes les réponses
+Comment commander chez plusieurs fournisseurs depuis une seule application ? Comment arrêter de prendre les commandes par WhatsApp quand on est fournisseur ? Comment trouver un grossiste ou un fournisseur pour son restaurant à Genève ? Comment passer ses ventes SoOrder dans Bexio ? Comment donner un prix différent à chaque client restaurant ? Comment relancer les restaurants qui ne paient pas leurs factures ? Comment éviter les erreurs de préparation de commandes dans un dépôt alimentaire ? Toutes les réponses
 
 Commandez chez tous vos fournisseurs depuis une seule application.
 Commencer
@@ -1731,7 +1731,7 @@ Un changement de prix est vu par les clients concernés dès leur prochaine comm
 Questions des fournisseurs CRM pour fournisseurs Sécurité et données
 
 ## Autres questions
-Comment commander chez plusieurs fournisseurs depuis une seule application ? Comment arrêter de prendre les commandes par WhatsApp quand on est fournisseur ? Quel logiciel de prise de commande choisir pour un grossiste alimentaire en Suisse ? Comment trouver un grossiste ou un fournisseur pour son restaurant à Genève ? Comment envoyer automatiquement les commandes de ses clients dans Bexio ? Comment relancer les restaurants qui ne paient pas leurs factures ? Comment éviter les erreurs de préparation de commandes dans un dépôt alimentaire ? Toutes les réponses
+Comment commander chez plusieurs fournisseurs depuis une seule application ? Comment arrêter de prendre les commandes par WhatsApp quand on est fournisseur ? Quel logiciel de prise de commande choisir pour un grossiste alimentaire en Suisse ? Comment trouver un grossiste ou un fournisseur pour son restaurant à Genève ? Comment passer ses ventes SoOrder dans Bexio ? Comment relancer les restaurants qui ne paient pas leurs factures ? Comment éviter les erreurs de préparation de commandes dans un dépôt alimentaire ? Toutes les réponses
 
 Commandez chez tous vos fournisseurs depuis une seule application.
 Commencer
@@ -1762,7 +1762,7 @@ Pour un client souvent en retard, vous pouvez fixer une limite de crédit, lui d
 Paiement des factures CRM pour fournisseurs Glossaire
 
 ## Autres questions
-Comment commander chez plusieurs fournisseurs depuis une seule application ? Comment arrêter de prendre les commandes par WhatsApp quand on est fournisseur ? Quel logiciel de prise de commande choisir pour un grossiste alimentaire en Suisse ? Comment trouver un grossiste ou un fournisseur pour son restaurant à Genève ? Comment envoyer automatiquement les commandes de ses clients dans Bexio ? Comment donner un prix différent à chaque client restaurant ? Comment éviter les erreurs de préparation de commandes dans un dépôt alimentaire ? Toutes les réponses
+Comment commander chez plusieurs fournisseurs depuis une seule application ? Comment arrêter de prendre les commandes par WhatsApp quand on est fournisseur ? Quel logiciel de prise de commande choisir pour un grossiste alimentaire en Suisse ? Comment trouver un grossiste ou un fournisseur pour son restaurant à Genève ? Comment passer ses ventes SoOrder dans Bexio ? Comment donner un prix différent à chaque client restaurant ? Comment éviter les erreurs de préparation de commandes dans un dépôt alimentaire ? Toutes les réponses
 
 Commandez chez tous vos fournisseurs depuis une seule application.
 Commencer
@@ -1793,7 +1793,7 @@ Gardez les fournisseurs qui vous conviennent et ajoutez-en un seul à la fois. A
 Fournisseurs pour restaurants à Genève Annuaire Conseils achats
 
 ## Autres questions
-Comment commander chez plusieurs fournisseurs depuis une seule application ? Comment arrêter de prendre les commandes par WhatsApp quand on est fournisseur ? Quel logiciel de prise de commande choisir pour un grossiste alimentaire en Suisse ? Comment envoyer automatiquement les commandes de ses clients dans Bexio ? Comment donner un prix différent à chaque client restaurant ? Comment relancer les restaurants qui ne paient pas leurs factures ? Comment éviter les erreurs de préparation de commandes dans un dépôt alimentaire ? Toutes les réponses
+Comment commander chez plusieurs fournisseurs depuis une seule application ? Comment arrêter de prendre les commandes par WhatsApp quand on est fournisseur ? Quel logiciel de prise de commande choisir pour un grossiste alimentaire en Suisse ? Comment passer ses ventes SoOrder dans Bexio ? Comment donner un prix différent à chaque client restaurant ? Comment relancer les restaurants qui ne paient pas leurs factures ? Comment éviter les erreurs de préparation de commandes dans un dépôt alimentaire ? Toutes les réponses
 
 Commandez chez tous vos fournisseurs depuis une seule application.
 Commencer

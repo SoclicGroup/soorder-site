@@ -40,7 +40,7 @@ T = {
  'comparatif': {
   'fr': ('Commander par WhatsApp ou avec une app : le comparatif | SoOrder', None), 'de': ('Bestellen per WhatsApp oder mit einer App: Vergleich | SoOrder', None), 'it': ('Ordinare con WhatsApp o con un’app: il confronto | SoOrder', None), 'en': ('Ordering by WhatsApp or with an app: comparison | SoOrder', None)},
  'integrations': {
-  'fr': ('Intégration Bexio, API et webhook pour vos commandes | SoOrder', None), 'de': ('Bexio-Integration, API und Webhook für Bestellungen | SoOrder', None), 'it': ('Integrazione Bexio, API e webhook per gli ordini | SoOrder', None), 'en': ('Bexio integration, API and webhook for your orders | SoOrder', None)},
+  'fr': ('API, webhook et export comptable pour vos commandes | SoOrder', None), 'de': ('API, Webhook und Buchhaltungsexport für Bestellungen | SoOrder', None), 'it': ('API, webhook ed esportazione contabile per gli ordini | SoOrder', None), 'en': ('API, webhook and accounting export for your orders | SoOrder', None)},
  'calculateur': {
   'fr': ('Calculateur : le temps perdu à saisir les commandes | SoOrder', None), 'de': ('Rechner: Zeit bei der Bestellannahme sparen | SoOrder', None), 'it': ('Calcolatore: il tempo perso a ricopiare gli ordini | SoOrder', None), 'en': ('Calculator: time lost retyping orders | SoOrder', None)},
  'crm-fournisseurs': {
@@ -92,17 +92,17 @@ T = {
   'de': ('Bei mehreren Lieferanten mit einer App bestellen | SoOrder', 'Ein Warenkorb für alle Lieferanten, mit Ihren Preisen, Bestellschluss und Mindestbestellwert. Auch für Lieferanten, die keine App nutzen.'),
   'it': ('Ordinare da più fornitori con una sola app | SoOrder', 'Un unico carrello per tutti i fornitori, con i vostri prezzi, l’orario limite e l’ordine minimo. Anche per chi non usa l’app.')},
  'reponses/commandes-dans-bexio': {
-  'fr': ('Envoyer les commandes de ses clients dans Bexio | SoOrder', 'Chaque commande confirmée crée une commande client dans Bexio, avec vos prix, la TVA et la référence. La marche à suivre pour les fournisseurs.'),
-  'de': ('Kundenbestellungen automatisch in Bexio übernehmen | SoOrder', 'Jede bestätigte Bestellung erstellt einen Auftrag in Bexio, mit Ihren Preisen, MWST und Referenz. So richten Lieferanten die Verbindung ein.'),
-  'it': ('Trasferire gli ordini dei clienti in Bexio | SoOrder', 'Ogni ordine confermato crea un ordine cliente in Bexio, con i vostri prezzi, l’IVA e il riferimento. Come attivare il collegamento.')},
+  'fr': ('Passer ses ventes SoOrder dans Bexio : la méthode | SoOrder', 'Le journal des ventes s’exporte en CSV et s’importe dans Bexio comme écritures, avec la TVA. La marche à suivre pour les fournisseurs.'),
+  'de': ('SoOrder-Verkäufe in Bexio übernehmen: so geht es | SoOrder', 'Das Verkaufsjournal als CSV exportieren und in Bexio als Buchungen importieren, mit MWST. So gehen Lieferanten vor.'),
+  'it': ('Riportare le vendite SoOrder in Bexio: come fare | SoOrder', 'Il giornale delle vendite si esporta in CSV e si importa in Bexio come registrazioni, con l’IVA. La procedura per i fornitori.')},
  'reponses/eviter-erreurs-preparation': {
   'fr': ('Éviter les erreurs de préparation au dépôt alimentaire | SoOrder', 'Bon unique trié par emplacement, scan de chaque article, pesée avant le départ : comment un dépôt alimentaire réduit ses erreurs de préparation.'),
   'de': ('Rüstfehler im Lebensmittellager vermeiden | SoOrder', 'Rüstschein nach Lagerplatz sortiert, jeder Artikel gescannt, Gewicht vor der Abfahrt geprüft: So sinken die Fehler beim Rüsten im Lebensmittellager.'),
   'it': ('Evitare errori di preparazione in magazzino | SoOrder', 'Lista unica ordinata per posizione, ogni articolo scansionato, peso controllato prima della partenza: meno errori nel magazzino alimentare.')},
  'reponses/logiciel-commande-grossiste': {
-  'fr': ('Logiciel de prise de commande pour grossiste alimentaire | SoOrder', 'Les critères pour choisir un logiciel de commande quand on est grossiste alimentaire en Suisse : prix par client, heure limite, dépôt, livraison, Bexio.'),
-  'de': ('Bestellsoftware für den Lebensmittel-Grosshandel | SoOrder', 'Worauf Lebensmittel-Grosshändler in der Schweiz bei einer Bestellsoftware achten sollten: Kundenpreise, Bestellschluss, Lager, Lieferung und Bexio.'),
-  'it': ('Software ordini per grossisti alimentari in Svizzera | SoOrder', 'Come scegliere un software per gli ordini per un grossista alimentare in Svizzera: prezzi per cliente, orario limite, magazzino, consegna, Bexio.')},
+  'fr': ('Logiciel de prise de commande pour grossiste alimentaire | SoOrder', 'Les critères pour choisir un logiciel de commande quand on est grossiste alimentaire en Suisse : prix par client, heure limite, dépôt, livraison, comptabilité.'),
+  'de': ('Bestellsoftware für den Lebensmittel-Grosshandel | SoOrder', 'Worauf Lebensmittel-Grosshändler in der Schweiz bei einer Bestellsoftware achten sollten: Kundenpreise, Bestellschluss, Lager, Lieferung und Buchhaltung.'),
+  'it': ('Software ordini per grossisti alimentari in Svizzera | SoOrder', 'Come scegliere un software per gli ordini per un grossista alimentare in Svizzera: prezzi per cliente, orario limite, magazzino, consegna, contabilità.')},
  'reponses/prix-par-client': {
   'fr': ('Donner un prix différent à chaque restaurant client | SoOrder', 'Prix négociés par restaurant, remises par quantité et dates de fin : chaque client voit ses prix dans le catalogue, jamais ceux des autres.'),
   'de': ('Unterschiedliche Preise für jeden Restaurantkunden | SoOrder', 'Ausgehandelte Preise pro Restaurant, Mengenrabatte und Ablaufdaten: Jeder Kunde sieht im Katalog nur seine Preise, nie die der anderen.'),
@@ -120,7 +120,7 @@ T = {
 D = {
  'aide': {'fr': 'Centre d’aide SoOrder : créer un compte, passer une commande, inviter ses clients, importer un catalogue, préparer et livrer. Pas à pas, avec captures.', 'de': 'SoOrder Hilfe-Center: Konto eröffnen, bestellen, Kunden einladen, Katalog importieren, rüsten und liefern. Schritt für Schritt, mit Bildern.'},
  'ia': {'de': 'Bestellungen aus Nachrichten oder Fotos lesen, Offerten vorbereiten, Produktdaten ergänzen, übersetzen: wo SoOrder KI nutzt und was normal gerechnet wird.'},
- 'integrations': {'fr': 'Bexio, API, webhook signé, Make et Zapier, paiement par carte, commandes par SMS ou WhatsApp : SoOrder se branche sur les outils d’un fournisseur.', 'de': 'Bexio, API, signierter Webhook, Make und Zapier, Kartenzahlung, Bestellungen per SMS oder WhatsApp: So verbindet sich SoOrder mit Ihren Programmen.'},
+ 'integrations': {'fr': 'API, webhook signé, Make et Zapier, paiement par carte, export comptable pour Bexio ou Banana : SoOrder se branche sur les outils d’un fournisseur.', 'de': 'API, signierter Webhook, Make und Zapier, Kartenzahlung, Buchhaltungsexport für Bexio oder Banana: So verbindet sich SoOrder mit Ihren Programmen.'},
  'livreurs': {'fr': 'L’application SoOrder pour les livreurs : tournée dans le bon ordre, colis scannés, photo ou signature à la livraison, consignes et retours.', 'de': 'Die SoOrder-App für Fahrer: Tour in der richtigen Reihenfolge, gescannte Pakete, Foto oder Unterschrift bei der Lieferung, Depot und Retouren.'},
  'devenir-fournisseur': {'de': 'Grosshändler, Produzenten, Bäcker, Metzger: Erhalten Sie die Bestellungen Ihrer Restaurants online. Hinterlassen Sie Ihre Angaben, wir melden uns.'},
 }

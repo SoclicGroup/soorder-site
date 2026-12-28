@@ -94,7 +94,7 @@ Für Lebensmittel-Grosshändler, Getränkehändler, Metzgereien, Bäckereien, Ge
 
 ## Ihre Warenwirtschaft bleibt
 
-Bestätigte Bestellungen gehen auf Wunsch direkt in Bexio oder per Webhook und API in Abacus, Winbiz oder Ihre eigene Software. Preise und Bestände lassen sich aus Ihrer Warenwirtschaft übernehmen. Die Details stehen unter [Integrationen und API](/integrations).
+Bestätigte Bestellungen gehen auf Wunsch per Webhook und API in Abacus, Winbiz oder Ihre eigene Software. Preise und Bestände lassen sich aus Ihrer Warenwirtschaft übernehmen. Die Details stehen unter [Integrationen und API](/integrations).
 
 ## In einem Tag startklar
 
