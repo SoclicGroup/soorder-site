@@ -407,8 +407,8 @@ page('/modeles-gratuits', u2('tpl_title') + ' | SoOrder', u2('tpl_desc'),
 u3 = lambda k: tr(lambda l: UI3[l][k])
 def steps3(key):
   return '<ol class="hiw-steps">' + ''.join(f'<li><h3>{tr(lambda l, i=i: UI3[l][key][i][0])}</h3><p>{tr(lambda l, i=i: UI3[l][key][i][1])}</p></li>' for i in range(3)) + '</ol>'
-fig = lambda src, alt: f'<figure><img src="/assets/ecrans/{src}.webp" alt="{u3(alt)}" loading="lazy" width="780" height="1560"><figcaption>{u3("example")}</figcaption></figure>'
-figw = lambda src, alt: f'<figure><img src="/assets/ecrans/{src}.webp" alt="{u3(alt)}" loading="lazy" width="2560" height="1600"><figcaption>{u3("example")}</figcaption></figure>'
+fig = lambda src, alt: f'<figure><img src="/assets/ecrans/{src}_fr.webp" alt="{u3(alt)}" loading="lazy" width="780" height="1560"><figcaption>{u3("example")}</figcaption></figure>'
+figw = lambda src, alt: f'<figure><img src="/assets/ecrans/{src}_fr.webp" alt="{u3(alt)}" loading="lazy" width="1600" height="1000"><figcaption>{u3("example")}</figcaption></figure>'
 page('/comment-ca-marche', u3('how_title') + ' | SoOrder', u3('how_desc'),
      f'<div class="pg-head"><h1>{u3("how_h1")}</h1><p>{u3("how_intro")}</p></div>\n<div class="hiw">'
      f'<h2 class="hiw-h">{u3("resto")}</h2><div class="hiw-row">{steps3("r_steps")}<div class="hiw-shots">{fig("app-catalogue", "alt_cat")}{fig("app-panier", "alt_cart")}</div></div>'
@@ -454,11 +454,11 @@ for _l in U:
   U[_l]['news'][0] = (_m, NEWS_DEC[_l] + [x for x in _items if x[0] not in {n[0] for n in NEWS_DEC[_l]}])
 v = lambda k: tr(lambda l: U[l][k])
 LP = lambda l, path: path if l == 'fr' else '/' + l + ('/' if path == '/' else path)
-SHOT_W = {'pro-commandes': (2560, 1600), 'pro-preparation': (2560, 1600), 'pro-crm': (2560, 1600), 'pro-crm-equipe': (2560, 1600)}
+# Captures dans assets/ecrans, une par langue (« _fr » devient « _de » etc. dans build_i18n.py) : pro-… en paysage, app-… en portrait
 def shot(name, alt):
-  w, h = SHOT_W.get(name, (780, 1560))
-  cls = ' wide' if name in SHOT_W else ''
-  return f'<div class="hiw-shots{cls}"><figure><img src="/assets/ecrans/{name}.webp" alt="{alt}" loading="lazy" width="{w}" height="{h}"><figcaption>{v("shot")}</figcaption></figure></div>'
+  wide = name.startswith('pro-'); w, h = (1600, 1000) if wide else (780, 1560)
+  cls = ' wide' if wide else ''
+  return f'<div class="hiw-shots{cls}"><figure><img src="/assets/ecrans/{name}_fr.webp" alt="{alt}" loading="lazy" width="{w}" height="{h}"><figcaption>{v("shot")}</figcaption></figure></div>'
 SUPCTA = lambda: f'<div class="pg-cta"><p>{v("sup_cta")}</p><a href="/devenir-fournisseur" class="btn-black">{v("sup_btn")}</a><a href="/demo" class="btn-line">{v("demo_btn")}</a></div>'
 
 os.makedirs(os.path.join(ROOT, 'metiers'), exist_ok=True)
@@ -852,7 +852,7 @@ if LINKS.get('ios') or LINKS.get('android'): appld['downloadUrl'] = [x for x in 
 page('/application', ap('title') + ' | SoOrder', ap('desc'),
      f'<div class="pg-head"><h1>{ap("h1")}</h1><p>{ap("intro")}</p></div>\n'
      f'<div class="app-cols">{col("resto_h", "resto")}{col("drv_h", "drv")}{col("sup_h", "sup")}</div>\n'
-     f'<div class="hiw-shots" style="margin-top:30px"><figure><img src="/assets/ecrans/app-catalogue.webp" alt="" loading="lazy" width="780" height="1560"></figure><figure><img src="/assets/ecrans/app-panier.webp" alt="" loading="lazy" width="780" height="1560"></figure></div>\n'
+     f'<div class="hiw-shots" style="margin-top:30px"><figure><img src="/assets/ecrans/app-catalogue_fr.webp" alt="" loading="lazy" width="780" height="1560"></figure><figure><img src="/assets/ecrans/app-panier_fr.webp" alt="" loading="lazy" width="780" height="1560"></figure></div>\n'
      f'<h2 class="ty-sub">{ap("dl_h")}</h2>{dl}\n'
      f'<div class="pg-cta"><a href="https://pro.soorder.ch/#/inscription" class="btn-black">{ap("web")}</a><a href="/livreurs" class="btn-line">{ap("drivers")}</a></div>\n'
      f'<script type="application/ld+json">{json.dumps(appld, ensure_ascii=False)}</script>')

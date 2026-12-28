@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://soorder.ch/a-propos</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/aide</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/aide</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://soorder.ch/aide/ajouter-fournisseur</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/aide/commander-ordinateur</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://soorder.ch/aide/demarrer-fournisseur</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://soorder.ch/aide/importer-catalogue</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://soorder.ch/aide/importer-catalogue</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://soorder.ch/aide/inviter-clients</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/aide/listes-habituelles</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://soorder.ch/aide/passer-commande</loc><lastmod>2026-12-03</lastmod></url>
@@ -20,7 +20,7 @@
   <url><loc>https://soorder.ch/application</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/avant-apres</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/calculateur</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/calendrier-restauration</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/calendrier-restauration</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://soorder.ch/calendrier-saison</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/cgu</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/chaines-et-cuisines-centrales</loc><lastmod>2026-12-24</lastmod></url>
@@ -33,11 +33,11 @@
   <url><loc>https://soorder.ch/conseils/reduire-couts-achats-restaurant</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/crm-fournisseurs</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/de/a-propos</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/aide</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/de/aide</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://soorder.ch/de/aide/ajouter-fournisseur</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/de/aide/commander-ordinateur</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://soorder.ch/de/aide/demarrer-fournisseur</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://soorder.ch/de/aide/importer-catalogue</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://soorder.ch/de/aide/importer-catalogue</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://soorder.ch/de/aide/inviter-clients</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/de/aide/listes-habituelles</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://soorder.ch/de/aide/passer-commande</loc><lastmod>2026-12-03</lastmod></url>
@@ -54,7 +54,7 @@
   <url><loc>https://soorder.ch/de/bestell-app-gastronomie</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/de/bestellsystem-gastro-lieferanten</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/de/calculateur</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/calendrier-restauration</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/de/calendrier-restauration</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://soorder.ch/de/calendrier-saison</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/de/cgu</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/de/chaines-et-cuisines-centrales</loc><lastmod>2026-12-24</lastmod></url>
@@ -160,7 +160,7 @@
   <url><loc>https://soorder.ch/en/annuaire</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/en/application</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/en/calculateur</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/en/calendrier-restauration</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/en/calendrier-restauration</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://soorder.ch/en/calendrier-saison</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/en/cgu</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/en/chaines-et-cuisines-centrales</loc><lastmod>2026-12-24</lastmod></url>
@@ -256,7 +256,7 @@
   <url><loc>https://soorder.ch/integrations</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/inviter-mon-fournisseur</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/it/a-propos</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/it/aide</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/it/aide</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://soorder.ch/it/ambassadeur</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/it/annuaire</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/it/apercu-catalogue</loc><lastmod>2026-12-24</lastmod></url>
@@ -264,7 +264,7 @@
   <url><loc>https://soorder.ch/it/application</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/it/avant-apres</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/it/calculateur</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/it/calendrier-restauration</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/it/calendrier-restauration</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://soorder.ch/it/calendrier-saison</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/it/cgu</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/it/chaines-et-cuisines-centrales</loc><lastmod>2026-12-24</lastmod></url>

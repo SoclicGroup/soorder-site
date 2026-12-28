@@ -307,7 +307,7 @@ INTEG = {
 
 # --- Nouveaux métiers (même format que TRADES dans pages_content2.py) ---
 NEW_TRADES = [
-('epicerie', 'app-catalogue', {
+('epicerie', 'app-boutique-epicerie', {
  'fr': ('SoOrder pour les épiceries en gros et produits secs', 'Des centaines de références, des conditionnements variés, des clients qui commandent un peu de tout : chaque restaurant retrouve ses articles en quelques secondes.',
   ['Le catalogue est long et les clients ne savent pas tout ce que vous avez.', 'Les commandes arrivent avec des noms approximatifs qu’il faut interpréter.', 'Les cartons entamés et les unités à la pièce compliquent la préparation.'],
   [('Recherche et articles habituels', 'Le restaurant retrouve ses articles habituels en tête de liste, et cherche le reste par nom, marque ou catégorie.'), ('Unité de vente et carton', 'Un même article se vend au carton ou à la pièce, avec le multiple de commande imposé si vous le souhaitez.'), ('Suggestions au panier', 'Les articles souvent pris ensemble sont proposés avant l’envoi : sel avec l’huile, filtres avec le café.'), ('Prix par client', 'Prix négociés et remises par quantité, visibles uniquement par le client concerné.'), ('Import depuis Excel', 'Votre liste de prix s’importe en une fois, et se met à jour par la référence.')]),
@@ -321,7 +321,7 @@ NEW_TRADES = [
   ['The catalogue is long and customers do not know everything you stock.', 'Orders arrive with approximate names that need interpreting.', 'Opened cartons and single units complicate picking.'],
   [('Search and usual items', 'The restaurant finds its usual items at the top of the list, and searches the rest by name, brand or category.'), ('Sales unit and carton', 'The same item sells by the carton or by the unit, with an order multiple if you want one.'), ('Cart suggestions', 'Items often bought together are suggested before sending: salt with oil, filters with coffee.'), ('Customer prices', 'Negotiated prices and volume discounts, visible only to the customer concerned.'), ('Import from Excel', 'Your price list imports in one go, and updates by reference.')]),
 }),
-('emballages', 'pro-commandes', {
+('emballages', 'pro-commandes-emballages', {
  'fr': ('SoOrder pour les fournisseurs d’emballages et de produits d’hygiène', 'Boîtes à emporter, gobelets, sacs, produits d’entretien : des commandes régulières que vos clients peuvent passer seuls, au bon rythme.',
   ['Les clients commandent quand ils sont déjà en rupture, en urgence.', 'Les références se ressemblent : tailles, couvercles, quantités par carton.', 'Les petites commandes coûtent plus en livraison qu’elles ne rapportent.'],
   [('Rappel avant la rupture', 'Les clients qui commandent à un rythme régulier sont relancés quand ils prennent du retard sur leur habitude.'), ('Fiches claires', 'Dimensions, contenance, quantité par carton et photo, pour éviter le mauvais couvercle.'), ('Minimum et livraison offerte', 'Minimum de commande et seuil de livraison offerte affichés au client, par zone si besoin.'), ('Commande récurrente', 'Le restaurant recommande sa liste habituelle en un geste, et la modifie avant l’envoi.')]),

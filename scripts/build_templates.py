@@ -275,7 +275,7 @@ def brochure(lang):
   story.append(tbl)
   story.append(Paragraph(esc(b['lang']), st['p']))
   story.append(PageBreak())
-  story.append(Table([[shot('pro-commandes', 112 * mm), shot('app-catalogue', 50 * mm)]], colWidths=[118 * mm, 54 * mm], style=[('VALIGN', (0, 0), (-1, -1), 'TOP'), ('LEFTPADDING', (0, 0), (-1, -1), 0)]))
+  story.append(Table([[shot(f'pro-commandes_{lang}', 112 * mm), shot(f'app-catalogue_{lang}', 50 * mm)]], colWidths=[118 * mm, 54 * mm], style=[('VALIGN', (0, 0), (-1, -1), 'TOP'), ('LEFTPADDING', (0, 0), (-1, -1), 0)]))
   story.append(Paragraph(esc(b['start_h']), st['h2']))
   for i, (h, m, t) in enumerate(GUIDE[lang]['steps']):
     story.append(KeepTogether([Paragraph(f'{i + 1}. {esc(h)} <font name="S" size="9" color="#0a6b43">({m} {GUIDE[lang]["min"]})</font>', st['h3']), Paragraph(esc(t), st['p'])]))

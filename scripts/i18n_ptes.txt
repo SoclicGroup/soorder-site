@@ -469,7 +469,7 @@ Invitez vos clients actuels avec « Inviter mes clients ».|Convide os seus clie
 Votre première commande arrive dans Commandes, avec une notification.|A sua primeira encomenda chega a Encomendas, com uma notificação.|Su primer pedido llega a Pedidos, con una notificación.
 Importer son catalogue depuis Excel|Importar o seu catálogo a partir do Excel|Importar su catálogo desde Excel
 Mettez tous vos articles en ligne en une fois, depuis votre liste de prix Excel ou CSV.|Publique todos os seus artigos de uma só vez, a partir da sua lista de preços em Excel ou CSV.|Publique todos sus artículos de una vez, desde su lista de precios en Excel o CSV.
-Ouvrez Catalogue, puis « Importer Excel / CSV ».|Abra Catálogo e depois «Importar Excel / CSV».|Abra Catálogo y luego «Importar Excel / CSV».
+Ouvrez Catalogue, puis « Outils » et « Depuis Excel ou CSV ». Si votre catalogue est encore vide, le bouton « Importer Excel / CSV » est au milieu de la page.|Abra Catálogo e depois «Ferramentas» e «A partir de Excel ou CSV». Se o seu catálogo ainda estiver vazio, o botão «Importar Excel / CSV» está no meio da página.|Abra Catálogo y luego «Herramientas» y «Desde Excel o CSV». Si su catálogo aún está vacío, el botón «Importar Excel / CSV» está en el centro de la página.
 Si besoin, cliquez sur « Télécharger le modèle » pour partir d’un fichier prêt à remplir.|Se necessário, clique em «Transferir o modelo» para partir de um ficheiro pronto a preencher.|Si lo necesita, haga clic en «Descargar la plantilla» para partir de un archivo listo para rellenar.
 Préparez un fichier Excel (.xlsx ou .xls) ou CSV, de 5 Mo au plus, avec une ligne par article.|Prepare um ficheiro Excel (.xlsx ou .xls) ou CSV, com no máximo 5 MB, com uma linha por artigo.|Prepare un archivo Excel (.xlsx o .xls) o CSV, de 5 MB como máximo, con una línea por artículo.
 Colonnes reconnues : nom, prix HT, unité, catégorie, référence, code-barres, conditionnement, origine, TVA, stock et description. La TVA vaut 0, 2.6, 3.8 ou 8.1.|Colunas reconhecidas: nome, preço sem IVA, unidade, categoria, referência, código de barras, acondicionamento, origem, IVA, stock e descrição. O IVA é 0, 2.6, 3.8 ou 8.1.|Columnas reconocidas: nombre, precio sin IVA, unidad, categoría, referencia, código de barras, envase, origen, IVA, stock y descripción. El IVA es 0, 2.6, 3.8 u 8.1.
@@ -538,7 +538,7 @@ La page Démarrage, avec les étapes faites et celles qui restent|A página Iní
 Présentez SoOrder à vos clients restaurateurs.|Apresente a SoOrder aos seus clientes restauradores.|Presente SoOrder a sus clientes restauradores.
 Devenir fournisseur|Tornar-se fornecedor|Hacerse proveedor
 Voir la démo|Ver a demonstração|Ver la demo
-Le catalogue, avec le bouton « Importer Excel / CSV »|O catálogo, com o botão «Importar Excel / CSV»|El catálogo, con el botón «Importar Excel / CSV»
+Le catalogue, avec le menu « Outils » ouvert|O catálogo, com o menu «Ferramentas» aberto|El catálogo, con el menú «Herramientas» abierto
 La fenêtre d’import et le modèle à télécharger|A janela de importação e o modelo a transferir|La ventana de importación y la plantilla para descargar
 La page Inviter mes clients : lien, liste de clients et affichette|A página Convidar os meus clientes: ligação, lista de clientes e cartaz|La página Invitar a mis clientes: enlace, lista de clientes y cartel
 La fiche du fournisseur|A ficha do fornecedor|La ficha del proveedor

@@ -3,7 +3,7 @@
 
 # (slug, capture, {langue: (titre, intro, [3 difficultés], [(fonction, détail) x 5]})
 TRADES = [
-  ('boucherie', 'pro-preparation', {
+  ('boucherie', 'pro-preparation-boucherie', {
     'fr': ('SoOrder pour les boucheries et charcuteries', 'Des commandes au poids, des pièces à découper la veille, des lots à suivre : SoOrder s’adapte à la façon dont une boucherie travaille avec les restaurants.',
            ['Les commandes arrivent au kilo, à la pièce ou en barquette, et il faut tout recopier.', 'Le poids réel n’est connu qu’à la préparation, la facture est refaite à la main.', 'Les lots et les dates limites sont notés sur papier, quand ils le sont.'],
            [('Poids réel à la préparation', 'Le préparateur pèse, la commande et la facture se mettent à jour avec le poids exact.'), ('Heure limite par article', 'Les pièces à découper se commandent la veille avant l’heure que vous fixez.'), ('Lots et dates limites', 'Le lot est noté à chaque livraison, le rappel d’un produit vise les bons clients.'), ('Prix par client', 'Chaque restaurant voit ses prix négociés, avec une date de fin si besoin.'), ('Produits sur commande', 'Les pièces spéciales se commandent sans gérer de stock.')]),
@@ -31,7 +31,7 @@ TRADES = [
            ['Prices change often and every customer asks for today’s price.', 'A shortage in the morning means calling every customer affected.', 'Late orders come in by message during picking.'],
            [('Up-to-date prices for everyone', 'A price changed in the catalogue is seen straight away by every restaurant.'), ('Arrival announcements', 'Customers who buy this product are told about the arrival in one click.'), ('Shortage and replacement', 'An item is missing: you offer a replacement to every order affected at once.'), ('Cut-off time per area', 'Each delivery area has its own cut-off time, shown to the restaurant.'), ('End of season announced', 'Customers are told before a seasonal product runs out.')]),
   }),
-  ('boissons', 'pro-commandes', {
+  ('boissons', 'pro-commandes-boissons', {
     'fr': ('SoOrder pour les distributeurs de boissons', 'Des caisses, des fûts, des consignes et des minimums de commande : SoOrder compte tout à chaque livraison.',
            ['Les consignes de caisses et de fûts se comptent de mémoire, et les litiges arrivent en fin d’année.', 'Les minimums de commande changent selon le jour de livraison.', 'Les livraisons se planifient au téléphone.'],
            [('Consignes comptées', 'Caisses et fûts livrés et repris sont comptés à chaque livraison et facturés automatiquement.'), ('Minimum par jour', 'Un minimum différent selon le jour de livraison, vérifié avant l’envoi.'), ('Jours de livraison par client', 'Chaque client ne peut choisir que ses jours de tournée.'), ('Tournées optimisées', 'L’ordre des arrêts est calculé, le client est prévenu de l’heure d’arrivée.'), ('Commandes programmées', 'Les commandes qui reviennent chaque semaine partent toutes seules.')]),
@@ -45,7 +45,7 @@ TRADES = [
            ['Crate and keg deposits are counted from memory, and disputes come at the end of the year.', 'Minimum orders change with the delivery day.', 'Deliveries are planned over the phone.'],
            [('Deposits counted', 'Crates and kegs delivered and collected are counted on every delivery and invoiced automatically.'), ('Minimum per day', 'A different minimum depending on the delivery day, checked before sending.'), ('Delivery days per customer', 'Each customer can only pick their round days.'), ('Optimised rounds', 'The order of stops is calculated, and the customer is told the arrival time.'), ('Scheduled orders', 'Orders that repeat every week go out on their own.')]),
   }),
-  ('boulangerie', 'app-panier', {
+  ('boulangerie', 'app-panier-boulangerie', {
     'fr': ('SoOrder pour les boulangeries et pâtisseries', 'Des commandes pour le lendemain matin, des quantités qui changent selon le jour : la fournée se prépare sur des chiffres sûrs.',
            ['Les commandes du lendemain arrivent tard le soir, par message.', 'Les quantités changent chaque jour, et les oublis coûtent cher.', 'Les jours fériés et fermetures se gèrent au cas par cas.'],
            [('Heure limite de la veille', 'Les commandes se ferment à l’heure de votre fournée, sans exception à négocier.'), ('Commande habituelle', 'Le restaurant retrouve sa commande habituelle, la corrige et l’envoie en quelques secondes.'), ('Quantités du lendemain', 'La liste de production totalise toutes les commandes du jour suivant.'), ('Fermetures annoncées', 'Vos jours de fermeture sont affichés, les clients commandent avant.'), ('Livraison très tôt', 'Les informations d’accès (code, clé) accompagnent la commande pour le livreur.')]),
@@ -59,7 +59,7 @@ TRADES = [
            ['Next-day orders come in late in the evening, by message.', 'Quantities change every day, and forgotten items are costly.', 'Holidays and closures are handled case by case.'],
            [('Cut-off the day before', 'Orders close at the time of your bake, with no exceptions to negotiate.'), ('Usual order', 'The restaurant finds its usual order, adjusts it and sends it in seconds.'), ('Next-day quantities', 'The production list adds up every order for the next day.'), ('Closures announced', 'Your closing days are shown, so customers order beforehand.'), ('Very early delivery', 'Access details (code, key) come with the order for the driver.')]),
   }),
-  ('poissonnerie', 'pro-preparation', {
+  ('poissonnerie', 'pro-preparation-poissonnerie', {
     'fr': ('SoOrder pour les poissonneries et mareyeurs', 'Des arrivages du jour, des prix au cours, une chaîne du froid à prouver : SoOrder suit le rythme de la marée.',
            ['Les arrivages changent tous les jours et il faut prévenir chaque client.', 'Les prix suivent le cours et se donnent au téléphone.', 'La chaîne du froid doit être prouvée en cas de contrôle.'],
            [('Annonce d’arrivage', 'L’arrivage du jour est envoyé aux clients qui achètent ce poisson.'), ('Prix du jour', 'Le catalogue se met à jour en quelques minutes, tous les restaurants voient le nouveau prix.'), ('Poids réel', 'Le poids pesé à la préparation passe directement sur la facture.'), ('Relevés de température', 'Les températures sont notées et gardées, prêtes pour un contrôle.'), ('Lots et rappels', 'Chaque lot est rattaché à la livraison, un rappel vise les bons clients.')]),
@@ -73,7 +73,7 @@ TRADES = [
            ['Arrivals change every day and every customer has to be told.', 'Prices follow the market and are given over the phone.', 'The cold chain has to be proven during an inspection.'],
            [('Arrival announcements', 'The day’s arrival is sent to the customers who buy that fish.'), ('Price of the day', 'The catalogue updates in minutes and every restaurant sees the new price.'), ('Real weight', 'The weight measured at picking goes straight onto the invoice.'), ('Temperature logs', 'Temperatures are recorded and kept, ready for an inspection.'), ('Batches and recalls', 'Each batch is linked to the delivery, and a recall reaches the right customers.')]),
   }),
-  ('produits-laitiers', 'app-catalogue', {
+  ('produits-laitiers', 'pro-preparation-laitiers', {
     'fr': ('SoOrder pour les crèmeries et grossistes en produits laitiers', 'Des dates courtes, des produits frais à écouler, des fromages à la coupe : moins de pertes, plus de commandes justes.',
            ['Les produits à date courte finissent à la poubelle faute d’avoir été proposés à temps.', 'Les fromages à la coupe se commandent au poids approximatif.', 'Les restaurants oublient de recommander les produits de base.'],
            [('Dates courtes proposées', 'Les produits proches de leur date sont proposés en promotion aux bons clients.'), ('Poids réel', 'Le poids coupé et pesé passe sur la facture sans ressaisie.'), ('Rappel des oublis', 'Le restaurant est prévenu quand il oublie un produit qu’il commande d’habitude.'), ('Dates limites chez le client', 'Le restaurant suit les dates de ses produits et reçoit une alerte avant la fin.'), ('Stock réservé', 'Les commandes programmées réservent le stock, rien n’est vendu deux fois.')]),
