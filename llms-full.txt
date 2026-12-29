@@ -2,7 +2,7 @@
 
 > SoOrder est une application B2B suisse qui connecte les restaurateurs à leurs fournisseurs du secteur food & drink. Les restaurateurs commandent auprès de tous leurs fournisseurs depuis une seule application ; les fournisseurs reçoivent et gèrent ces commandes en temps réel.
 
-Source : https://soorder.ch, mis à jour le 2026-12-28.
+Source : https://soorder.ch, mis à jour le 2026-12-29.
 
 
 ---
@@ -85,7 +85,7 @@ Pour les restaurateurs
 
 Fini le téléphone, les messages et les bons papier. Commandez fruits, légumes, boissons, viandes et emballages en quelques clics, même en plein service.
 
-Essayer 14 jours gratuits Voir la démo, sans compte
+Essayer 14 jours gratuits
 
 Aucun débit avant la fin de l’essai. Sans engagement.
 
@@ -451,7 +451,7 @@ Pour les fournisseurs
 
 Fini les messages vocaux à réécouter au petit matin. Chaque restaurant commande dans votre catalogue, à vos prix, et vous préparez.
 
-Essayer 14 jours gratuits Voir la démo, sans compte
+Essayer 14 jours gratuits
 
 Aucun débit avant la fin de l’essai. Sans engagement.
 
@@ -887,7 +887,7 @@ https://roamxurdzxeokuglmiji.supabase.co/functions/v1/erp-sync
 
 Écrivez-nous avec son nom : s’il accepte un webhook ou une API, il se branche presque toujours.
 
-Nous écrire Fiduciaires Voir la démo
+Nous écrire Fiduciaires
 
 ---
 
@@ -954,7 +954,7 @@ Restaurants, cafés, bars et hôtels d’une commune, d’après OpenStreetMap.
 Pour ces fonctions, le texte ou le document concerné est envoyé à Anthropic, qui fournit le modèle Claude, uniquement pour produire le résultat. Vous gardez toujours la main : chaque proposition se vérifie avant d’être enregistrée ou envoyée.
 
 Présentez SoOrder à vos clients restaurateurs.
-Devenir fournisseur Voir la démo
+Devenir fournisseur
 
 ---
 
@@ -1067,7 +1067,7 @@ Exemple d’écran, données fictives
 Le CRM est une option de l’abonnement fournisseur, valable pour tous vos commerciaux sans supplément par personne. Elle s’active et se résilie depuis votre espace pro.
 
 Présentez SoOrder à vos clients restaurateurs.
-Devenir fournisseur Voir la démo
+Devenir fournisseur
 
 ---
 
@@ -1610,7 +1610,7 @@ Le code-barres de l’article ou l’étiquette du carton est scanné avec la ca
 Les articles au poids sont pesés et facturés au poids réel. À la livraison, le client signe ou le livreur prend une photo, et les retours sont notés sur place.
 
 ## Pour aller plus loin
-Métiers Glossaire Démo
+Métiers Glossaire
 
 ## Autres questions
 Comment commander chez plusieurs fournisseurs depuis une seule application ? Comment arrêter de prendre les commandes par WhatsApp quand on est fournisseur ? Quel logiciel de prise de commande choisir pour un grossiste alimentaire en Suisse ? Comment trouver un grossiste ou un fournisseur pour son restaurant à Genève ? Comment passer ses ventes SoOrder dans Bexio ? Comment donner un prix différent à chaque client restaurant ? Comment relancer les restaurants qui ne paient pas leurs factures ? Toutes les réponses
@@ -1638,10 +1638,10 @@ SoOrder couvre la commande, la préparation, la livraison et les factures, en fr
 
 ## Comment tester sans risque
 
-Collez votre liste de prix sur la page Aperçu du catalogue pour voir le résultat sans inscription, ou essayez la démo. Vous pouvez ensuite ouvrir votre compte et inviter quelques clients pour commencer.
+Collez votre liste de prix sur la page Aperçu du catalogue pour voir le résultat sans inscription. Vous pouvez ensuite ouvrir votre compte et inviter quelques clients pour commencer.
 
 ## Pour aller plus loin
-Fournisseurs Intégrations et API Aperçu du catalogue Démo
+Fournisseurs Intégrations et API Aperçu du catalogue
 
 ## Autres questions
 Comment commander chez plusieurs fournisseurs depuis une seule application ? Comment arrêter de prendre les commandes par WhatsApp quand on est fournisseur ? Comment trouver un grossiste ou un fournisseur pour son restaurant à Genève ? Comment passer ses ventes SoOrder dans Bexio ? Comment donner un prix différent à chaque client restaurant ? Comment relancer les restaurants qui ne paient pas leurs factures ? Comment éviter les erreurs de préparation de commandes dans un dépôt alimentaire ? Toutes les réponses

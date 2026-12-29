@@ -34,7 +34,6 @@ COLS = [
     ('/fournisseurs', ('Fournisseurs', 'Lieferanten', 'Fornitori', 'Suppliers', 'Fornecedores', 'Proveedores')),
     ('#tarifs', ('Tarifs', 'Preise', 'Prezzi', 'Pricing', 'Preços', 'Precios')),
     ('/comment-ca-marche', ('Comment ça marche', 'So funktioniert es', 'Come funziona', 'How it works', 'Como funciona', 'Cómo funciona')),
-    ('/demo', ('Démo', 'Demo', 'Demo', 'Demo', 'Demonstração', 'Demo')),
     ('/application', ('Application', 'App', 'App', 'App', 'Aplicação', 'Aplicación')),
     ('/livreurs', ('App livreur', 'Fahrer-App', 'App autisti', 'Driver app', 'App do estafeta', 'App de reparto')),
     ('/nouveautes', ('Nouveautés', 'Neuigkeiten', 'Novità', 'What’s new', 'Novidades', 'Novedades')),

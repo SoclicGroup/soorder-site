@@ -43,10 +43,10 @@ class Page:
     w, h = (640, 1313) if n[0] == 'r' or n == 'f4' else (1440, 960)
     return f'<img width="{w}" height="{h}" loading="lazy" decoding="async"{cls} src="/assets/vente/{n}_{self.l}.webp" alt="{self.a(alt) if alt else ""}">'
 
-  def ctas(self, kind='', demo=True):
+  def ctas(self, kind=''):
     q = f'?type={kind}' if kind else ''
     return (f'<div class="v-ctas"><a href="{SIGN}{q}" class="v-go">{self.t("essai")}</a>'
-            + (f'<a href="{self.url("/demo")}" class="btn-line v-large">{self.t("demo")}</a>' if demo else '') + f'</div>\n<p class="v-small">{self.t("petit")}</p>')
+            + f'</div>\n<p class="v-small">{self.t("petit")}</p>')
 
   # --- Essai : commander en 3 clics chez plusieurs fournisseurs, un bon sort chez chacun ---
   def essai(self):
@@ -76,7 +76,7 @@ class Page:
 <div class="v-hero-txt">
 <h1 id="contenu" tabindex="-1" class="h1 v-h1 rise" style="--d: .1s">{self.t("h1a")}<span class="light">{self.t("h1b")}</span><span class="light"><span class="mark">{self.t("h1c")}</span></span></h1>
 <p class="lead rise" style="--d: .25s"><span>{self.t("lead_a")}</span> <span class="v-large">{self.t("lead_b")}</span></p>
-<div class="v-act rise" style="--d: .4s"><div class="v-ctas"><a href="{SIGN}" class="v-go">{self.t("essai")}</a><a href="{self.url("/demo")}" class="btn-line v-large">{self.t("demo")}</a></div>
+<div class="v-act rise" style="--d: .4s"><div class="v-ctas"><a href="{SIGN}" class="v-go">{self.t("essai")}</a></div>
 <p class="v-small"><span>{self.t("petit")}</span> <a href="{self.url("/fournisseurs")}">{self.t("vous_f")}</a></p></div>
 </div>
 {self.essai()}
@@ -217,7 +217,7 @@ class Page:
       F = TARIFS[self.l][cote]['fin']; h, t = F[0], F[1]; liens = f'<a href="{F[2][0]}" class="btn-black">{F[2][1]}</a><a href="{F[3][0]}" class="btn-line">{F[3][1]}</a>'
     else:
       h, t = f'{self.t("e_h1")}<br><span class="light">{self.t("e_h2")}</span>', self.t('e_p')
-      liens = f'<a href="{SIGN}" class="btn-black">{self.t("essai")}</a><a href="{self.url("/demo")}" class="btn-line">{self.t("demo")}</a>'
+      liens = f'<a href="{SIGN}" class="btn-black">{self.t("essai")}</a>'
     return (f'<section class="v-final"><div class="wrap v-final-g">\n<div><h2 class="h2">{h}</h2><p>{t}</p>\n<div class="v-ctas">{liens}</div></div>\n'
             + caisse + '\n</div></section>')
 

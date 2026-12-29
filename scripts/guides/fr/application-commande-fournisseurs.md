@@ -64,4 +64,4 @@ Non. Avec une application qui envoie les commandes par e-mail, un fournisseur co
 ?? Une application de commande remplace-t-elle un logiciel de stock ?
 Pas entièrement. Elle peut aider à compter ce qui reste et à commander le bon volume. Pour une gestion complète des recettes, des inventaires et des marges d’un grand groupe, un logiciel dédié reste utile.
 
-[[voir: [La démo en 30 secondes](/demo) [Pour les restaurateurs](/restaurateurs) [SoOrder ou WhatsApp](/comparatif) [Combien ça coûte](/reponses/prix-application-commande) [Questions des restaurateurs](/questions-restaurateurs)]]
+[[voir: [Pour les restaurateurs](/restaurateurs) [SoOrder ou WhatsApp](/comparatif) [Combien ça coûte](/reponses/prix-application-commande) [Questions des restaurateurs](/questions-restaurateurs)]]

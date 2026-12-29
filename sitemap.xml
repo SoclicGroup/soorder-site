@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://soorder.ch/a-propos</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/a-propos</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/aide</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://soorder.ch/aide/ajouter-fournisseur</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/aide/commander-ordinateur</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://soorder.ch/aide/demarrer-fournisseur</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://soorder.ch/aide/importer-catalogue</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://soorder.ch/aide/inviter-clients</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://soorder.ch/aide/demarrer-fournisseur</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/aide/importer-catalogue</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/aide/inviter-clients</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/aide/listes-habituelles</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://soorder.ch/aide/passer-commande</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://soorder.ch/aide/preparation-etiquettes</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/aide/qr-bon-de-livraison</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://soorder.ch/aide/recevoir-commandes</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://soorder.ch/aide/preparation-etiquettes</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/aide/qr-bon-de-livraison</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/aide/recevoir-commandes</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/aide/se-connecter</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://soorder.ch/aide/suivre-commande</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/ambassadeur</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://soorder.ch/annuaire</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/apercu-catalogue</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/annuaire</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/apercu-catalogue</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/application</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/avant-apres</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/calculateur</loc><lastmod>2026-12-24</lastmod></url>
@@ -27,32 +27,32 @@
   <url><loc>https://soorder.ch/comment-ca-marche</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/comparatif</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/confidentialite</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://soorder.ch/conseils-achats</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/conseils/application-commande-fournisseurs</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/conseils/controle-reception-marchandises</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/conseils/reduire-couts-achats-restaurant</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/crm-fournisseurs</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/a-propos</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/conseils-achats</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/conseils/application-commande-fournisseurs</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/conseils/controle-reception-marchandises</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/conseils/reduire-couts-achats-restaurant</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/crm-fournisseurs</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/a-propos</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/de/aide</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://soorder.ch/de/aide/ajouter-fournisseur</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/de/aide/commander-ordinateur</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://soorder.ch/de/aide/demarrer-fournisseur</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://soorder.ch/de/aide/importer-catalogue</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://soorder.ch/de/aide/inviter-clients</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://soorder.ch/de/aide/demarrer-fournisseur</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/aide/importer-catalogue</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/aide/inviter-clients</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/de/aide/listes-habituelles</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://soorder.ch/de/aide/passer-commande</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://soorder.ch/de/aide/preparation-etiquettes</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://soorder.ch/de/aide/qr-bon-de-livraison</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://soorder.ch/de/aide/recevoir-commandes</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://soorder.ch/de/aide/preparation-etiquettes</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/aide/qr-bon-de-livraison</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/aide/recevoir-commandes</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/de/aide/se-connecter</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://soorder.ch/de/aide/suivre-commande</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/de/ambassadeur</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://soorder.ch/de/annuaire</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/apercu-catalogue</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/de/annuaire</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/apercu-catalogue</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/de/application</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/avant-apres</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://soorder.ch/de/bestell-app-gastronomie</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/bestellsystem-gastro-lieferanten</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://soorder.ch/de/avant-apres</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/bestell-app-gastronomie</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/bestellsystem-gastro-lieferanten</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/de/calculateur</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/de/calendrier-restauration</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://soorder.ch/de/calendrier-saison</loc><lastmod>2026-12-24</lastmod></url>
@@ -61,78 +61,77 @@
   <url><loc>https://soorder.ch/de/comment-ca-marche</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/de/comparatif</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/de/confidentialite</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://soorder.ch/de/conseils-achats</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/conseils/application-commande-fournisseurs</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/conseils/controle-reception-marchandises</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/conseils/reduire-couts-achats-restaurant</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/crm-fournisseurs</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/demo</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/de/conseils-achats</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/conseils/application-commande-fournisseurs</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/conseils/controle-reception-marchandises</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/conseils/reduire-couts-achats-restaurant</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/crm-fournisseurs</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/de/devenir-fournisseur</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/de/fiduciaires</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/fournisseurs-bio</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/fournisseurs-halal</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/fournisseurs-locaux</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/fournisseurs-restaurants/boissons</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/fournisseurs-restaurants/boucherie</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/fournisseurs-restaurants/boulangerie</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/fournisseurs-restaurants/cafe-et-the</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/fournisseurs-restaurants/emballages</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/fournisseurs-restaurants/epicerie</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/fournisseurs-restaurants/fruits-et-legumes</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/fournisseurs-restaurants/poissonnerie</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/fournisseurs-restaurants/produits-laitiers</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/fournisseurs-restaurants/surgeles</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/fournisseurs-sans-gluten</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/fournisseurs</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/de/fournisseurs-bio</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/fournisseurs-halal</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/fournisseurs-locaux</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/fournisseurs-restaurants/boissons</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/fournisseurs-restaurants/boucherie</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/fournisseurs-restaurants/boulangerie</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/fournisseurs-restaurants/cafe-et-the</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/fournisseurs-restaurants/emballages</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/fournisseurs-restaurants/epicerie</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/fournisseurs-restaurants/fruits-et-legumes</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/fournisseurs-restaurants/poissonnerie</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/fournisseurs-restaurants/produits-laitiers</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/fournisseurs-restaurants/surgeles</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/fournisseurs-sans-gluten</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/fournisseurs</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/de/glossaire</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/glossaire/allergenes</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/glossaire/bon-de-commande</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/glossaire/bon-de-livraison</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/glossaire/centrale-achat</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/glossaire/chaine-du-froid</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/glossaire/colisage</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/glossaire/consigne</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/glossaire/delai-de-paiement</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/glossaire/dlc</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/glossaire/escompte</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/glossaire/fefo</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/glossaire/fiche-technique</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/glossaire/food-cost</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/glossaire/franco</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/glossaire/grossiste</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/glossaire/haccp</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/glossaire/ht-ttc</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/glossaire/inventaire</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/glossaire/mercuriale</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/glossaire/note-de-credit</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/glossaire/pertes</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/glossaire/poids-reel</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/glossaire/qr-facture</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/glossaire/rappel-produit</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/glossaire/ristourne</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/guide-excel</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/ia</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/de/glossaire/allergenes</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/glossaire/bon-de-commande</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/glossaire/bon-de-livraison</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/glossaire/centrale-achat</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/glossaire/chaine-du-froid</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/glossaire/colisage</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/glossaire/consigne</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/glossaire/delai-de-paiement</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/glossaire/dlc</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/glossaire/escompte</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/glossaire/fefo</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/glossaire/fiche-technique</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/glossaire/food-cost</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/glossaire/franco</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/glossaire/grossiste</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/glossaire/haccp</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/glossaire/ht-ttc</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/glossaire/inventaire</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/glossaire/mercuriale</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/glossaire/note-de-credit</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/glossaire/pertes</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/glossaire/poids-reel</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/glossaire/qr-facture</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/glossaire/rappel-produit</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/glossaire/ristourne</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/guide-excel</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/ia</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/de/institutions</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/de/institutions/cantines-scolaires</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/de/institutions/creches</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/de/institutions/ems</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/de/institutions/hopitaux</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/de/institutions/restaurants-entreprise</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/integrations</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://soorder.ch/de/integrations</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/de/inviter-mon-fournisseur</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://soorder.ch/de/livreurs</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/de/livreurs</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/de/marques</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://soorder.ch/de/mentions-legales</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://soorder.ch/de/metiers</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/metiers/boissons</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/metiers/boucherie</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/metiers/boulangerie</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/metiers/emballages</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/metiers/epicerie</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://soorder.ch/de/metiers/poissonnerie</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/metiers/primeur</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/de/metiers/produits-laitiers</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/de/metiers</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/metiers/boissons</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/metiers/boucherie</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/metiers/boulangerie</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/metiers/emballages</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/metiers/epicerie</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/metiers/poissonnerie</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/metiers/primeur</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/metiers/produits-laitiers</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/de/modeles-gratuits</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/de/nouveautes</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/de/outils-fournisseurs</loc><lastmod>2026-12-24</lastmod></url>
@@ -140,24 +139,23 @@
   <url><loc>https://soorder.ch/de/questions-fournisseurs</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://soorder.ch/de/questions-restaurateurs</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/de/reponses</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://soorder.ch/de/reponses/acheter-denrees-sur-facture</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/de/reponses/acheter-denrees-sur-facture</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/de/reponses/arreter-commandes-whatsapp</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://soorder.ch/de/reponses/commander-plusieurs-etablissements</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/de/reponses/commander-plusieurs-etablissements</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/de/reponses/commander-plusieurs-fournisseurs</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://soorder.ch/de/reponses/commandes-dans-bexio</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://soorder.ch/de/reponses/eviter-erreurs-preparation</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://soorder.ch/de/reponses/logiciel-commande-grossiste</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://soorder.ch/de/reponses/prix-application-commande</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/de/reponses/eviter-erreurs-preparation</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/reponses/logiciel-commande-grossiste</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/de/reponses/prix-application-commande</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/de/reponses/prix-par-client</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://soorder.ch/de/reponses/relancer-factures-impayees</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://soorder.ch/de/reponses/trouver-fournisseur-restaurant-geneve</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://soorder.ch/de/restaurateurs</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/de/restaurateurs</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/de/securite</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://soorder.ch/de/types-de-restaurant</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://soorder.ch/demo</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/devenir-fournisseur</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/en/a-propos</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/en/annuaire</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/en/a-propos</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/en/annuaire</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/en/application</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/en/calculateur</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/en/calendrier-restauration</loc><lastmod>2026-12-28</lastmod></url>
@@ -167,99 +165,97 @@
   <url><loc>https://soorder.ch/en/comment-ca-marche</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/en/comparatif</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/en/confidentialite</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://soorder.ch/en/conseils/application-commande-fournisseurs</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/en/crm-fournisseurs</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/en/demo</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/en/conseils/application-commande-fournisseurs</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/en/crm-fournisseurs</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/en/devenir-fournisseur</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/en/fournisseurs</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/en/fournisseurs</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/en/glossaire</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://soorder.ch/en/ia</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/en/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/en/ia</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/en/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/en/institutions</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/en/integrations</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://soorder.ch/en/integrations</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/en/inviter-mon-fournisseur</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://soorder.ch/en/livreurs</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/en/livreurs</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/en/mentions-legales</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://soorder.ch/en/metiers</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/en/metiers</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/en/modeles-gratuits</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/en/nouveautes</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/en/parrainage</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/en/questions-fournisseurs</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://soorder.ch/en/questions-restaurateurs</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/en/reponses</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://soorder.ch/en/restaurateurs</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/en/restaurateurs</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/en/securite</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://soorder.ch/es/application</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/es/cgu</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://soorder.ch/es/comment-ca-marche</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/es/confidentialite</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://soorder.ch/es/demo</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/es/devenir-fournisseur</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/es/fournisseurs</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/es/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/es/fournisseurs</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/es/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/es/inviter-mon-fournisseur</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://soorder.ch/es/mentions-legales</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://soorder.ch/es/questions-fournisseurs</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://soorder.ch/es/questions-restaurateurs</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://soorder.ch/es/restaurateurs</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/es/restaurateurs</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/fiduciaires</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/fournisseurs-bio</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/fournisseurs-halal</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/fournisseurs-locaux</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/fournisseurs-restaurants/boissons</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/fournisseurs-restaurants/boucherie</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/fournisseurs-restaurants/boulangerie</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/fournisseurs-restaurants/cafe-et-the</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/fournisseurs-restaurants/emballages</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/fournisseurs-restaurants/epicerie</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/fournisseurs-restaurants/fruits-et-legumes</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/fournisseurs-restaurants/poissonnerie</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/fournisseurs-restaurants/produits-laitiers</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/fournisseurs-restaurants/surgeles</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/fournisseurs-sans-gluten</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/fournisseurs</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/fournisseurs-bio</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/fournisseurs-halal</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/fournisseurs-locaux</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/fournisseurs-restaurants/boissons</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/fournisseurs-restaurants/boucherie</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/fournisseurs-restaurants/boulangerie</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/fournisseurs-restaurants/cafe-et-the</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/fournisseurs-restaurants/emballages</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/fournisseurs-restaurants/epicerie</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/fournisseurs-restaurants/fruits-et-legumes</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/fournisseurs-restaurants/poissonnerie</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/fournisseurs-restaurants/produits-laitiers</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/fournisseurs-restaurants/surgeles</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/fournisseurs-sans-gluten</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/fournisseurs</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/glossaire</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/glossaire/allergenes</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/glossaire/bon-de-commande</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/glossaire/bon-de-livraison</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/glossaire/centrale-achat</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/glossaire/chaine-du-froid</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/glossaire/colisage</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/glossaire/consigne</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/glossaire/delai-de-paiement</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/glossaire/dlc</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/glossaire/escompte</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/glossaire/fefo</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/glossaire/fiche-technique</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/glossaire/food-cost</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/glossaire/franco</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/glossaire/grossiste</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/glossaire/haccp</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/glossaire/ht-ttc</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/glossaire/inventaire</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/glossaire/mercuriale</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/glossaire/note-de-credit</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/glossaire/pertes</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/glossaire/poids-reel</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/glossaire/qr-facture</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/glossaire/rappel-produit</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/glossaire/ristourne</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/guide-excel</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/ia</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/glossaire/allergenes</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/glossaire/bon-de-commande</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/glossaire/bon-de-livraison</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/glossaire/centrale-achat</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/glossaire/chaine-du-froid</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/glossaire/colisage</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/glossaire/consigne</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/glossaire/delai-de-paiement</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/glossaire/dlc</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/glossaire/escompte</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/glossaire/fefo</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/glossaire/fiche-technique</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/glossaire/food-cost</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/glossaire/franco</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/glossaire/grossiste</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/glossaire/haccp</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/glossaire/ht-ttc</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/glossaire/inventaire</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/glossaire/mercuriale</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/glossaire/note-de-credit</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/glossaire/pertes</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/glossaire/poids-reel</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/glossaire/qr-facture</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/glossaire/rappel-produit</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/glossaire/ristourne</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/guide-excel</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/ia</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/institutions</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/institutions/cantines-scolaires</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/institutions/creches</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/institutions/ems</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/institutions/hopitaux</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/institutions/restaurants-entreprise</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/integrations</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://soorder.ch/integrations</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/inviter-mon-fournisseur</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://soorder.ch/it/a-propos</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/it/a-propos</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/it/aide</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://soorder.ch/it/ambassadeur</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://soorder.ch/it/annuaire</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/it/apercu-catalogue</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/it/annuaire</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/it/apercu-catalogue</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/it/app-ordini-ristorante</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/it/application</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/it/avant-apres</loc><lastmod>2026-12-24</lastmod></url>
@@ -271,35 +267,34 @@
   <url><loc>https://soorder.ch/it/comment-ca-marche</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/it/comparatif</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/it/confidentialite</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://soorder.ch/it/crm-fournisseurs</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/it/demo</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/it/crm-fournisseurs</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/it/devenir-fournisseur</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/it/fiduciaires</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/it/fournisseurs</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/it/fournisseurs</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/it/glossaire</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://soorder.ch/it/guide-excel</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://soorder.ch/it/ia</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/it/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/it/guide-excel</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/it/ia</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/it/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/it/institutions</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/it/institutions/cantines-scolaires</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/it/institutions/creches</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/it/institutions/ems</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/it/institutions/hopitaux</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/it/institutions/restaurants-entreprise</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/it/integrations</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://soorder.ch/it/integrations</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/it/inviter-mon-fournisseur</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://soorder.ch/it/livreurs</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/it/livreurs</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/it/marques</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/it/mentions-legales</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://soorder.ch/it/metiers</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/it/metiers/boissons</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/it/metiers/boucherie</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/it/metiers/boulangerie</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/it/metiers/emballages</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/it/metiers/epicerie</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/it/metiers/poissonnerie</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/it/metiers/primeur</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/it/metiers/produits-laitiers</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/it/metiers</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/it/metiers/boissons</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/it/metiers/boucherie</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/it/metiers/boulangerie</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/it/metiers/emballages</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/it/metiers/epicerie</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/it/metiers/poissonnerie</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/it/metiers/primeur</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/it/metiers/produits-laitiers</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/it/modeles-gratuits</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/it/nouveautes</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/it/outils-fournisseurs</loc><lastmod>2026-12-24</lastmod></url>
@@ -310,27 +305,27 @@
   <url><loc>https://soorder.ch/it/reponses/arreter-commandes-whatsapp</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://soorder.ch/it/reponses/commander-plusieurs-fournisseurs</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://soorder.ch/it/reponses/commandes-dans-bexio</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://soorder.ch/it/reponses/eviter-erreurs-preparation</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://soorder.ch/it/reponses/logiciel-commande-grossiste</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://soorder.ch/it/reponses/eviter-erreurs-preparation</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/it/reponses/logiciel-commande-grossiste</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/it/reponses/prix-par-client</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://soorder.ch/it/reponses/relancer-factures-impayees</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://soorder.ch/it/reponses/trouver-fournisseur-restaurant-geneve</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://soorder.ch/it/restaurateurs</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/it/restaurateurs</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/it/securite</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://soorder.ch/it/sistema-ordini-fornitori-ristorazione</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://soorder.ch/it/sistema-ordini-fornitori-ristorazione</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/it/types-de-restaurant</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://soorder.ch/livreurs</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/livreurs</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/marques</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/mentions-legales</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://soorder.ch/metiers</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/metiers/boissons</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/metiers/boucherie</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/metiers/boulangerie</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/metiers/emballages</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/metiers/epicerie</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://soorder.ch/metiers/poissonnerie</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/metiers/primeur</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/metiers/produits-laitiers</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/metiers</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/metiers/boissons</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/metiers/boucherie</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/metiers/boulangerie</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/metiers/emballages</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/metiers/epicerie</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/metiers/poissonnerie</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/metiers/primeur</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/metiers/produits-laitiers</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/modeles-gratuits</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/nouveautes</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://soorder.ch/outils-fournisseurs</loc><lastmod>2026-12-24</lastmod></url>
@@ -339,30 +334,29 @@
   <url><loc>https://soorder.ch/pt/cgu</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://soorder.ch/pt/comment-ca-marche</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/pt/confidentialite</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://soorder.ch/pt/demo</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/pt/devenir-fournisseur</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/pt/fournisseurs</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://soorder.ch/pt/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/pt/fournisseurs</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/pt/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/pt/inviter-mon-fournisseur</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://soorder.ch/pt/mentions-legales</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://soorder.ch/pt/questions-fournisseurs</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://soorder.ch/pt/questions-restaurateurs</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://soorder.ch/pt/restaurateurs</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/pt/restaurateurs</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/questions-fournisseurs</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://soorder.ch/questions-restaurateurs</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://soorder.ch/reponses</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://soorder.ch/reponses/acheter-denrees-sur-facture</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/reponses/acheter-denrees-sur-facture</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/reponses/arreter-commandes-whatsapp</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://soorder.ch/reponses/commander-plusieurs-etablissements</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/reponses/commander-plusieurs-etablissements</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/reponses/commander-plusieurs-fournisseurs</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://soorder.ch/reponses/commandes-dans-bexio</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://soorder.ch/reponses/eviter-erreurs-preparation</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://soorder.ch/reponses/logiciel-commande-grossiste</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://soorder.ch/reponses/prix-application-commande</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/reponses/eviter-erreurs-preparation</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/reponses/logiciel-commande-grossiste</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://soorder.ch/reponses/prix-application-commande</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/reponses/prix-par-client</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://soorder.ch/reponses/relancer-factures-impayees</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://soorder.ch/reponses/trouver-fournisseur-restaurant-geneve</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://soorder.ch/restaurateurs</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://soorder.ch/restaurateurs</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://soorder.ch/securite</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://soorder.ch/types-de-restaurant</loc><lastmod>2026-12-02</lastmod></url>
 </urlset>

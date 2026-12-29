@@ -1,11 +1,11 @@
 {
 "https://soorder.ch/": [
-"2c67666b9274",
-"2026-12-24"
+"89f98a7dac79",
+"2026-12-29"
 ],
 "https://soorder.ch/a-propos": [
-"b8901ad91728",
-"2026-12-24"
+"a3ef8c0881b1",
+"2026-12-29"
 ],
 "https://soorder.ch/aide": [
 "7ef1f0cbd633",
@@ -20,16 +20,16 @@
 "2026-12-22"
 ],
 "https://soorder.ch/aide/demarrer-fournisseur": [
-"84f1f8dda8f0",
-"2026-12-03"
+"3e95811ad1a1",
+"2026-12-29"
 ],
 "https://soorder.ch/aide/importer-catalogue": [
-"8b7dcb806da5",
-"2026-12-28"
+"0523a4f92027",
+"2026-12-29"
 ],
 "https://soorder.ch/aide/inviter-clients": [
-"248421c4ab2e",
-"2026-12-03"
+"9c896e610aed",
+"2026-12-29"
 ],
 "https://soorder.ch/aide/listes-habituelles": [
 "e7c913c7b88c",
@@ -40,16 +40,16 @@
 "2026-12-03"
 ],
 "https://soorder.ch/aide/preparation-etiquettes": [
-"c13890115ec3",
-"2026-12-24"
+"f838ae2162a9",
+"2026-12-29"
 ],
 "https://soorder.ch/aide/qr-bon-de-livraison": [
-"4335ba425899",
-"2026-12-22"
+"488ca61f2c66",
+"2026-12-29"
 ],
 "https://soorder.ch/aide/recevoir-commandes": [
-"809592dda202",
-"2026-12-03"
+"1e03c5e8864c",
+"2026-12-29"
 ],
 "https://soorder.ch/aide/se-connecter": [
 "614b6889ea3c",
@@ -64,12 +64,12 @@
 "2026-12-03"
 ],
 "https://soorder.ch/annuaire": [
-"403504c911a0",
-"2026-12-24"
+"7e53f69be3cc",
+"2026-12-29"
 ],
 "https://soorder.ch/apercu-catalogue": [
-"4a538865efdf",
-"2026-12-24"
+"50c2d7db6a8f",
+"2026-12-29"
 ],
 "https://soorder.ch/application": [
 "f6e5355817fd",
@@ -112,32 +112,32 @@
 "2026-12-03"
 ],
 "https://soorder.ch/conseils-achats": [
-"1b3f0c0740c0",
-"2026-12-24"
+"2f0030290cc0",
+"2026-12-29"
 ],
 "https://soorder.ch/conseils/application-commande-fournisseurs": [
-"5ef4c3d2994b",
-"2026-12-24"
+"1da3ea28e3c5",
+"2026-12-29"
 ],
 "https://soorder.ch/conseils/controle-reception-marchandises": [
-"2b42825f002b",
-"2026-12-24"
+"6d30b8a2b3c1",
+"2026-12-29"
 ],
 "https://soorder.ch/conseils/reduire-couts-achats-restaurant": [
-"834914e55894",
-"2026-12-24"
+"3f741235c401",
+"2026-12-29"
 ],
 "https://soorder.ch/crm-fournisseurs": [
-"120db541d152",
-"2026-12-24"
+"b9cbe106e28e",
+"2026-12-29"
 ],
 "https://soorder.ch/de/": [
-"93fa8f66377c",
-"2026-12-24"
+"f73300a52aed",
+"2026-12-29"
 ],
 "https://soorder.ch/de/a-propos": [
-"cb37a3880700",
-"2026-12-24"
+"fa226d310f03",
+"2026-12-29"
 ],
 "https://soorder.ch/de/aide": [
 "fdc32d9c2c53",
@@ -152,16 +152,16 @@
 "2026-12-22"
 ],
 "https://soorder.ch/de/aide/demarrer-fournisseur": [
-"378ca1e8d1ef",
-"2026-12-03"
+"64aafeb1188e",
+"2026-12-29"
 ],
 "https://soorder.ch/de/aide/importer-catalogue": [
-"5b9d8a643136",
-"2026-12-28"
+"5aac547d1a12",
+"2026-12-29"
 ],
 "https://soorder.ch/de/aide/inviter-clients": [
-"3e7ff0f7cd7f",
-"2026-12-03"
+"d29e3764bb1d",
+"2026-12-29"
 ],
 "https://soorder.ch/de/aide/listes-habituelles": [
 "0c72edc5c265",
@@ -172,16 +172,16 @@
 "2026-12-03"
 ],
 "https://soorder.ch/de/aide/preparation-etiquettes": [
-"135463e4204b",
-"2026-12-03"
+"bbff1277399f",
+"2026-12-29"
 ],
 "https://soorder.ch/de/aide/qr-bon-de-livraison": [
-"12df580ef4a7",
-"2026-12-22"
+"a044104e3ac8",
+"2026-12-29"
 ],
 "https://soorder.ch/de/aide/recevoir-commandes": [
-"eb24614369e2",
-"2026-12-03"
+"8c4df3af4bb0",
+"2026-12-29"
 ],
 "https://soorder.ch/de/aide/se-connecter": [
 "69534f10de92",
@@ -196,28 +196,28 @@
 "2026-12-03"
 ],
 "https://soorder.ch/de/annuaire": [
-"cf38491d7b1a",
-"2026-12-24"
+"3ac44c2160b1",
+"2026-12-29"
 ],
 "https://soorder.ch/de/apercu-catalogue": [
-"04ddeb7bfe15",
-"2026-12-24"
+"f1cee4e5363d",
+"2026-12-29"
 ],
 "https://soorder.ch/de/application": [
 "f40a71c3114d",
 "2026-12-24"
 ],
 "https://soorder.ch/de/avant-apres": [
-"37c53ed865e3",
-"2026-12-03"
+"2b1a6274334a",
+"2026-12-29"
 ],
 "https://soorder.ch/de/bestell-app-gastronomie": [
-"73735b5c7ae6",
-"2026-12-24"
+"b355d541e359",
+"2026-12-29"
 ],
 "https://soorder.ch/de/bestellsystem-gastro-lieferanten": [
-"aafea49cf560",
-"2026-12-28"
+"d51bc3af2aab",
+"2026-12-29"
 ],
 "https://soorder.ch/de/calculateur": [
 "7f953111a273",
@@ -252,28 +252,24 @@
 "2026-12-03"
 ],
 "https://soorder.ch/de/conseils-achats": [
-"30014750c620",
-"2026-12-24"
+"e6236724fc60",
+"2026-12-29"
 ],
 "https://soorder.ch/de/conseils/application-commande-fournisseurs": [
-"174152e39bb8",
-"2026-12-24"
+"fdc787b80395",
+"2026-12-29"
 ],
 "https://soorder.ch/de/conseils/controle-reception-marchandises": [
-"a89f7b417358",
-"2026-12-24"
+"a5c18e6a98b2",
+"2026-12-29"
 ],
 "https://soorder.ch/de/conseils/reduire-couts-achats-restaurant": [
-"c53c63681d44",
-"2026-12-24"
+"365b2d88bc51",
+"2026-12-29"
 ],
 "https://soorder.ch/de/crm-fournisseurs": [
-"5a92883215a9",
-"2026-12-24"
-],
-"https://soorder.ch/de/demo": [
-"57e27ffcb443",
-"2026-12-24"
+"55064b530cee",
+"2026-12-29"
 ],
 "https://soorder.ch/de/devenir-fournisseur": [
 "d110297c6a44",
@@ -284,176 +280,176 @@
 "2026-12-24"
 ],
 "https://soorder.ch/de/fournisseurs": [
-"0784b6c28a0a",
-"2026-12-24"
+"d783a9930e9e",
+"2026-12-29"
 ],
 "https://soorder.ch/de/fournisseurs-bio": [
-"520c8dc5b81b",
-"2026-12-24"
+"c6b4b53134ae",
+"2026-12-29"
 ],
 "https://soorder.ch/de/fournisseurs-halal": [
-"c8187750052a",
-"2026-12-24"
+"3378eaf03a8b",
+"2026-12-29"
 ],
 "https://soorder.ch/de/fournisseurs-locaux": [
-"5d99eeab7ff6",
-"2026-12-24"
+"83bf39e6053e",
+"2026-12-29"
 ],
 "https://soorder.ch/de/fournisseurs-restaurants/boissons": [
-"99d06a55b282",
-"2026-12-24"
+"c13238054cca",
+"2026-12-29"
 ],
 "https://soorder.ch/de/fournisseurs-restaurants/boucherie": [
-"bfe7944c52de",
-"2026-12-24"
+"2b164ed83b8c",
+"2026-12-29"
 ],
 "https://soorder.ch/de/fournisseurs-restaurants/boulangerie": [
-"79ebf9ed1328",
-"2026-12-24"
+"3f26199ef6b2",
+"2026-12-29"
 ],
 "https://soorder.ch/de/fournisseurs-restaurants/cafe-et-the": [
-"73683bedc83b",
-"2026-12-24"
+"d1f29016f082",
+"2026-12-29"
 ],
 "https://soorder.ch/de/fournisseurs-restaurants/emballages": [
-"218d2a8e216a",
-"2026-12-24"
+"e4779d5fb41f",
+"2026-12-29"
 ],
 "https://soorder.ch/de/fournisseurs-restaurants/epicerie": [
-"67e7aeb85107",
-"2026-12-24"
+"b958edf4974b",
+"2026-12-29"
 ],
 "https://soorder.ch/de/fournisseurs-restaurants/fruits-et-legumes": [
-"99d6e9922a9b",
-"2026-12-24"
+"287ccba5aa7e",
+"2026-12-29"
 ],
 "https://soorder.ch/de/fournisseurs-restaurants/poissonnerie": [
-"8fc38a45e1c3",
-"2026-12-24"
+"91f283ab381e",
+"2026-12-29"
 ],
 "https://soorder.ch/de/fournisseurs-restaurants/produits-laitiers": [
-"ebedf51b5661",
-"2026-12-24"
+"2394c09df7ae",
+"2026-12-29"
 ],
 "https://soorder.ch/de/fournisseurs-restaurants/surgeles": [
-"c9f8c77af063",
-"2026-12-24"
+"1990445b845c",
+"2026-12-29"
 ],
 "https://soorder.ch/de/fournisseurs-sans-gluten": [
-"e45d4f03b48d",
-"2026-12-24"
+"49b582cb3ab9",
+"2026-12-29"
 ],
 "https://soorder.ch/de/glossaire": [
 "04fe65dba121",
 "2026-12-24"
 ],
 "https://soorder.ch/de/glossaire/allergenes": [
-"23d6d4667e83",
-"2026-12-24"
+"85555833d010",
+"2026-12-29"
 ],
 "https://soorder.ch/de/glossaire/bon-de-commande": [
-"9cc654991a5a",
-"2026-12-24"
+"28ad07f4da83",
+"2026-12-29"
 ],
 "https://soorder.ch/de/glossaire/bon-de-livraison": [
-"aaa05c47124d",
-"2026-12-24"
+"768e151136da",
+"2026-12-29"
 ],
 "https://soorder.ch/de/glossaire/centrale-achat": [
-"8fad4ed3d922",
-"2026-12-24"
+"ef25694c1042",
+"2026-12-29"
 ],
 "https://soorder.ch/de/glossaire/chaine-du-froid": [
-"75b96a20bb62",
-"2026-12-24"
+"637438e969c7",
+"2026-12-29"
 ],
 "https://soorder.ch/de/glossaire/colisage": [
-"5d615312b5fc",
-"2026-12-24"
+"756faecbcf83",
+"2026-12-29"
 ],
 "https://soorder.ch/de/glossaire/consigne": [
-"a067f18f3dd7",
-"2026-12-24"
+"54b1ff19989a",
+"2026-12-29"
 ],
 "https://soorder.ch/de/glossaire/delai-de-paiement": [
-"359c2ff4dbbf",
-"2026-12-24"
+"ac884132f5e3",
+"2026-12-29"
 ],
 "https://soorder.ch/de/glossaire/dlc": [
-"e7bd6f1ba695",
-"2026-12-24"
+"586e584a8ab6",
+"2026-12-29"
 ],
 "https://soorder.ch/de/glossaire/escompte": [
-"43c8c77abc00",
-"2026-12-24"
+"b69be802c4c9",
+"2026-12-29"
 ],
 "https://soorder.ch/de/glossaire/fefo": [
-"5cd3c428da95",
-"2026-12-24"
+"6bbd70ce57a5",
+"2026-12-29"
 ],
 "https://soorder.ch/de/glossaire/fiche-technique": [
-"3bd57b7a212f",
-"2026-12-24"
+"587379cedf6d",
+"2026-12-29"
 ],
 "https://soorder.ch/de/glossaire/food-cost": [
-"973d1500d85d",
-"2026-12-24"
+"8d200f36168e",
+"2026-12-29"
 ],
 "https://soorder.ch/de/glossaire/franco": [
-"dcab8a9c80ec",
-"2026-12-24"
+"5bc7ed61c440",
+"2026-12-29"
 ],
 "https://soorder.ch/de/glossaire/grossiste": [
-"308057731437",
-"2026-12-24"
+"eabd1ff85815",
+"2026-12-29"
 ],
 "https://soorder.ch/de/glossaire/haccp": [
-"140a7573ae72",
-"2026-12-24"
+"f82eeaf5fa1f",
+"2026-12-29"
 ],
 "https://soorder.ch/de/glossaire/ht-ttc": [
-"54af04ab6641",
-"2026-12-24"
+"3133e3cbd51e",
+"2026-12-29"
 ],
 "https://soorder.ch/de/glossaire/inventaire": [
-"96abbe078ff1",
-"2026-12-24"
+"1e0f28da3963",
+"2026-12-29"
 ],
 "https://soorder.ch/de/glossaire/mercuriale": [
-"3409dda02fe7",
-"2026-12-24"
+"83932b1fb11f",
+"2026-12-29"
 ],
 "https://soorder.ch/de/glossaire/note-de-credit": [
-"cc878a778f83",
-"2026-12-24"
+"e273ba5fc343",
+"2026-12-29"
 ],
 "https://soorder.ch/de/glossaire/pertes": [
-"57c9834805d0",
-"2026-12-24"
+"4c69ecfd4693",
+"2026-12-29"
 ],
 "https://soorder.ch/de/glossaire/poids-reel": [
-"8d814dba16fb",
-"2026-12-24"
+"48024bb87d92",
+"2026-12-29"
 ],
 "https://soorder.ch/de/glossaire/qr-facture": [
-"f7cc1bd40621",
-"2026-12-24"
+"c748e8de371d",
+"2026-12-29"
 ],
 "https://soorder.ch/de/glossaire/rappel-produit": [
-"3662dc3f4976",
-"2026-12-24"
+"a06e648fe5bf",
+"2026-12-29"
 ],
 "https://soorder.ch/de/glossaire/ristourne": [
-"d699013d0478",
-"2026-12-24"
+"28e9b6be9d74",
+"2026-12-29"
 ],
 "https://soorder.ch/de/guide-excel": [
-"6ff3c0637d9f",
-"2026-12-24"
+"3f964146a4a7",
+"2026-12-29"
 ],
 "https://soorder.ch/de/ia": [
-"58ef26bcdef1",
-"2026-12-24"
+"fdb586fc1167",
+"2026-12-29"
 ],
 "https://soorder.ch/de/institutions": [
 "6ff875669ca5",
@@ -480,16 +476,16 @@
 "2026-12-24"
 ],
 "https://soorder.ch/de/integrations": [
-"677597fab7da",
-"2026-12-28"
+"ce156ccbfe74",
+"2026-12-29"
 ],
 "https://soorder.ch/de/inviter-mon-fournisseur": [
 "596c040dcda0",
 "2026-12-03"
 ],
 "https://soorder.ch/de/livreurs": [
-"eb75d9555e8f",
-"2026-12-24"
+"af45343f4b40",
+"2026-12-29"
 ],
 "https://soorder.ch/de/marques": [
 "21542fd25a7e",
@@ -500,40 +496,40 @@
 "2026-12-03"
 ],
 "https://soorder.ch/de/metiers": [
-"ffa1f85e29d9",
-"2026-12-24"
+"34bc93dc7e2b",
+"2026-12-29"
 ],
 "https://soorder.ch/de/metiers/boissons": [
-"88402fc02d2a",
-"2026-12-24"
+"98f3ea503ac3",
+"2026-12-29"
 ],
 "https://soorder.ch/de/metiers/boucherie": [
-"f82922b7327a",
-"2026-12-24"
+"5038b3650b9f",
+"2026-12-29"
 ],
 "https://soorder.ch/de/metiers/boulangerie": [
-"72e0952afa40",
-"2026-12-24"
+"ad8b3d4b4ce5",
+"2026-12-29"
 ],
 "https://soorder.ch/de/metiers/emballages": [
-"53f6844e88c7",
-"2026-12-24"
+"4713042d3e54",
+"2026-12-29"
 ],
 "https://soorder.ch/de/metiers/epicerie": [
-"54aa4a8c05ac",
-"2026-12-28"
+"5629bfdddf8e",
+"2026-12-29"
 ],
 "https://soorder.ch/de/metiers/poissonnerie": [
-"69f111f20ccf",
-"2026-12-24"
+"826dd9e12a8f",
+"2026-12-29"
 ],
 "https://soorder.ch/de/metiers/primeur": [
-"2f32b4530162",
-"2026-12-24"
+"1fdb3134e199",
+"2026-12-29"
 ],
 "https://soorder.ch/de/metiers/produits-laitiers": [
-"a46330318ad8",
-"2026-12-24"
+"6f8d1b93dd66",
+"2026-12-29"
 ],
 "https://soorder.ch/de/modeles-gratuits": [
 "07ed24f736b1",
@@ -564,16 +560,16 @@
 "2026-12-28"
 ],
 "https://soorder.ch/de/reponses/acheter-denrees-sur-facture": [
-"a1b5b17cd1be",
-"2026-12-24"
+"76cb3ac3c2a8",
+"2026-12-29"
 ],
 "https://soorder.ch/de/reponses/arreter-commandes-whatsapp": [
 "c093457e79a1",
 "2026-12-28"
 ],
 "https://soorder.ch/de/reponses/commander-plusieurs-etablissements": [
-"29825e9acc0b",
-"2026-12-24"
+"debd8ba4dc3d",
+"2026-12-29"
 ],
 "https://soorder.ch/de/reponses/commander-plusieurs-fournisseurs": [
 "bd8a94faed79",
@@ -584,16 +580,16 @@
 "2026-12-28"
 ],
 "https://soorder.ch/de/reponses/eviter-erreurs-preparation": [
-"66a2883e7235",
-"2026-12-28"
+"b7cbeb185116",
+"2026-12-29"
 ],
 "https://soorder.ch/de/reponses/logiciel-commande-grossiste": [
-"d15c60647392",
-"2026-12-28"
+"3265d5b6cdd5",
+"2026-12-29"
 ],
 "https://soorder.ch/de/reponses/prix-application-commande": [
-"8f432f079be8",
-"2026-12-24"
+"29ca353aaa78",
+"2026-12-29"
 ],
 "https://soorder.ch/de/reponses/prix-par-client": [
 "936af0781896",
@@ -608,8 +604,8 @@
 "2026-12-28"
 ],
 "https://soorder.ch/de/restaurateurs": [
-"958484e9b8e8",
-"2026-12-24"
+"051b0a81559f",
+"2026-12-29"
 ],
 "https://soorder.ch/de/securite": [
 "63c590702e85",
@@ -619,25 +615,21 @@
 "3bba59c8bdb1",
 "2026-12-02"
 ],
-"https://soorder.ch/demo": [
-"7d6e32d6bad3",
-"2026-12-24"
-],
 "https://soorder.ch/devenir-fournisseur": [
 "8d889baf25d7",
 "2026-12-24"
 ],
 "https://soorder.ch/en/": [
-"78aa12f87213",
-"2026-12-24"
+"23cf27c26775",
+"2026-12-29"
 ],
 "https://soorder.ch/en/a-propos": [
-"f5515610149c",
-"2026-12-24"
+"8123d9f6be88",
+"2026-12-29"
 ],
 "https://soorder.ch/en/annuaire": [
-"9be79f98c6ce",
-"2026-12-24"
+"ecbcba8a07cc",
+"2026-12-29"
 ],
 "https://soorder.ch/en/application": [
 "d2a24336c26a",
@@ -676,56 +668,52 @@
 "2026-12-03"
 ],
 "https://soorder.ch/en/conseils/application-commande-fournisseurs": [
-"039f13c6ebc6",
-"2026-12-24"
+"013f99eb0921",
+"2026-12-29"
 ],
 "https://soorder.ch/en/crm-fournisseurs": [
-"f1af7c65fbe9",
-"2026-12-24"
-],
-"https://soorder.ch/en/demo": [
-"63f03c5b88d0",
-"2026-12-24"
+"38e6178b7330",
+"2026-12-29"
 ],
 "https://soorder.ch/en/devenir-fournisseur": [
 "bceedece6199",
 "2026-12-24"
 ],
 "https://soorder.ch/en/fournisseurs": [
-"941a455917e0",
-"2026-12-24"
+"44aad59a28d3",
+"2026-12-29"
 ],
 "https://soorder.ch/en/glossaire": [
 "3f769e28930b",
 "2026-12-02"
 ],
 "https://soorder.ch/en/ia": [
-"b4af2e176cdb",
-"2026-12-24"
+"05a1e6c727a6",
+"2026-12-29"
 ],
 "https://soorder.ch/en/institutions": [
 "5e17bcae3dc7",
 "2026-12-24"
 ],
 "https://soorder.ch/en/integrations": [
-"0105562c1f72",
-"2026-12-28"
+"f49047e5119f",
+"2026-12-29"
 ],
 "https://soorder.ch/en/inviter-mon-fournisseur": [
 "47761ade641d",
 "2026-12-03"
 ],
 "https://soorder.ch/en/livreurs": [
-"43f1b4d01d7d",
-"2026-12-24"
+"24db5258f58a",
+"2026-12-29"
 ],
 "https://soorder.ch/en/mentions-legales": [
 "f934d4266432",
 "2026-12-03"
 ],
 "https://soorder.ch/en/metiers": [
-"9be08968b4eb",
-"2026-12-24"
+"1a2733ca9182",
+"2026-12-29"
 ],
 "https://soorder.ch/en/modeles-gratuits": [
 "1582df6a79f2",
@@ -752,16 +740,16 @@
 "2026-12-28"
 ],
 "https://soorder.ch/en/restaurateurs": [
-"e1c90315f145",
-"2026-12-24"
+"81619c960dce",
+"2026-12-29"
 ],
 "https://soorder.ch/en/securite": [
 "3c3d83870438",
 "2026-12-02"
 ],
 "https://soorder.ch/es/": [
-"fac1fe663702",
-"2026-12-24"
+"d719f04109b2",
+"2026-12-29"
 ],
 "https://soorder.ch/es/application": [
 "ecb794d74577",
@@ -779,17 +767,13 @@
 "46646273c65c",
 "2026-12-12"
 ],
-"https://soorder.ch/es/demo": [
-"82f32b226299",
-"2026-12-24"
-],
 "https://soorder.ch/es/devenir-fournisseur": [
 "9ccf7e36d55a",
 "2026-12-24"
 ],
 "https://soorder.ch/es/fournisseurs": [
-"f6e65abaa70e",
-"2026-12-24"
+"1682287f071c",
+"2026-12-29"
 ],
 "https://soorder.ch/es/inviter-mon-fournisseur": [
 "a70096e783e2",
@@ -808,184 +792,184 @@
 "2026-12-03"
 ],
 "https://soorder.ch/es/restaurateurs": [
-"cb3214614b15",
-"2026-12-24"
+"d9d0dd53ff9b",
+"2026-12-29"
 ],
 "https://soorder.ch/fiduciaires": [
 "bfc9ae77947d",
 "2026-12-24"
 ],
 "https://soorder.ch/fournisseurs": [
-"78cf0c6e1b7c",
-"2026-12-24"
+"fc94d6c41518",
+"2026-12-29"
 ],
 "https://soorder.ch/fournisseurs-bio": [
-"d3f7261c5aca",
-"2026-12-24"
+"b81eb499fa72",
+"2026-12-29"
 ],
 "https://soorder.ch/fournisseurs-halal": [
-"4a004520cca1",
-"2026-12-24"
+"71e38b860c50",
+"2026-12-29"
 ],
 "https://soorder.ch/fournisseurs-locaux": [
-"2240402f9de6",
-"2026-12-24"
+"07e169e9400e",
+"2026-12-29"
 ],
 "https://soorder.ch/fournisseurs-restaurants/boissons": [
-"2c2df294850e",
-"2026-12-24"
+"7bc0841d04e3",
+"2026-12-29"
 ],
 "https://soorder.ch/fournisseurs-restaurants/boucherie": [
-"d200cf3a779e",
-"2026-12-24"
+"bf3b0a6522c2",
+"2026-12-29"
 ],
 "https://soorder.ch/fournisseurs-restaurants/boulangerie": [
-"c420e5ccec5b",
-"2026-12-24"
+"3699de651747",
+"2026-12-29"
 ],
 "https://soorder.ch/fournisseurs-restaurants/cafe-et-the": [
-"8a18f14327fc",
-"2026-12-24"
+"b6689d02ef55",
+"2026-12-29"
 ],
 "https://soorder.ch/fournisseurs-restaurants/emballages": [
-"1becaf106a16",
-"2026-12-24"
+"47d288535be1",
+"2026-12-29"
 ],
 "https://soorder.ch/fournisseurs-restaurants/epicerie": [
-"5afedcfb7066",
-"2026-12-24"
+"656478c3c0be",
+"2026-12-29"
 ],
 "https://soorder.ch/fournisseurs-restaurants/fruits-et-legumes": [
-"c96125aeb1f0",
-"2026-12-24"
+"f09ce2e69a31",
+"2026-12-29"
 ],
 "https://soorder.ch/fournisseurs-restaurants/poissonnerie": [
-"702ed03a0878",
-"2026-12-24"
+"0c76dece205f",
+"2026-12-29"
 ],
 "https://soorder.ch/fournisseurs-restaurants/produits-laitiers": [
-"0f6bdc9f8382",
-"2026-12-24"
+"23e27f51e4f6",
+"2026-12-29"
 ],
 "https://soorder.ch/fournisseurs-restaurants/surgeles": [
-"a0c814ca672a",
-"2026-12-24"
+"50e798b14fb4",
+"2026-12-29"
 ],
 "https://soorder.ch/fournisseurs-sans-gluten": [
-"fafa5fb11a31",
-"2026-12-24"
+"ed342f18830f",
+"2026-12-29"
 ],
 "https://soorder.ch/glossaire": [
 "dbac6f6d9edd",
 "2026-12-24"
 ],
 "https://soorder.ch/glossaire/allergenes": [
-"048fc512d17a",
-"2026-12-24"
+"371d127341b8",
+"2026-12-29"
 ],
 "https://soorder.ch/glossaire/bon-de-commande": [
-"90f500199f80",
-"2026-12-24"
+"8f8997d7edb5",
+"2026-12-29"
 ],
 "https://soorder.ch/glossaire/bon-de-livraison": [
-"9390fe6bc2bc",
-"2026-12-24"
+"d1d75a9c16ec",
+"2026-12-29"
 ],
 "https://soorder.ch/glossaire/centrale-achat": [
-"b2c477e9af2f",
-"2026-12-24"
+"ffd84b035e2a",
+"2026-12-29"
 ],
 "https://soorder.ch/glossaire/chaine-du-froid": [
-"2e2606cc347b",
-"2026-12-24"
+"37bd71e5b307",
+"2026-12-29"
 ],
 "https://soorder.ch/glossaire/colisage": [
-"14a32e062567",
-"2026-12-24"
+"4bb104e7e7bd",
+"2026-12-29"
 ],
 "https://soorder.ch/glossaire/consigne": [
-"4d2ccfd403a2",
-"2026-12-24"
+"d1c4b7a9a3e4",
+"2026-12-29"
 ],
 "https://soorder.ch/glossaire/delai-de-paiement": [
-"5449af7a9a1b",
-"2026-12-24"
+"528700c1f094",
+"2026-12-29"
 ],
 "https://soorder.ch/glossaire/dlc": [
-"165e9c0df0b4",
-"2026-12-24"
+"88baeef63425",
+"2026-12-29"
 ],
 "https://soorder.ch/glossaire/escompte": [
-"81930ee51277",
-"2026-12-24"
+"0f45b1be94f2",
+"2026-12-29"
 ],
 "https://soorder.ch/glossaire/fefo": [
-"8e36d7dff9cb",
-"2026-12-24"
+"3f3271ead988",
+"2026-12-29"
 ],
 "https://soorder.ch/glossaire/fiche-technique": [
-"b45d620f5e20",
-"2026-12-24"
+"a815a900e22f",
+"2026-12-29"
 ],
 "https://soorder.ch/glossaire/food-cost": [
-"7b5607db97f8",
-"2026-12-24"
+"42b67c3ddfd9",
+"2026-12-29"
 ],
 "https://soorder.ch/glossaire/franco": [
-"61a01a402dcc",
-"2026-12-24"
+"e5eb826261b9",
+"2026-12-29"
 ],
 "https://soorder.ch/glossaire/grossiste": [
-"874f7d2e5885",
-"2026-12-24"
+"00b2ac8ebebf",
+"2026-12-29"
 ],
 "https://soorder.ch/glossaire/haccp": [
-"02ce751c9cac",
-"2026-12-24"
+"c0cb8c3b6b7c",
+"2026-12-29"
 ],
 "https://soorder.ch/glossaire/ht-ttc": [
-"2e2886247534",
-"2026-12-24"
+"acafab08eb52",
+"2026-12-29"
 ],
 "https://soorder.ch/glossaire/inventaire": [
-"9d1a1458b6b7",
-"2026-12-24"
+"8e995085542a",
+"2026-12-29"
 ],
 "https://soorder.ch/glossaire/mercuriale": [
-"4c94ca157d24",
-"2026-12-24"
+"0fdd8f11b36d",
+"2026-12-29"
 ],
 "https://soorder.ch/glossaire/note-de-credit": [
-"ace964b28bbf",
-"2026-12-24"
+"e9e400ebe9f5",
+"2026-12-29"
 ],
 "https://soorder.ch/glossaire/pertes": [
-"de7c6db6f8e8",
-"2026-12-24"
+"87308e7119ba",
+"2026-12-29"
 ],
 "https://soorder.ch/glossaire/poids-reel": [
-"812b53df429f",
-"2026-12-24"
+"2128ec40d9b9",
+"2026-12-29"
 ],
 "https://soorder.ch/glossaire/qr-facture": [
-"01af23db7b3c",
-"2026-12-24"
+"443965bed3e1",
+"2026-12-29"
 ],
 "https://soorder.ch/glossaire/rappel-produit": [
-"d7c4b8914784",
-"2026-12-24"
+"4fb6e75d5d91",
+"2026-12-29"
 ],
 "https://soorder.ch/glossaire/ristourne": [
-"84b66a684455",
-"2026-12-24"
+"ecd237a4635e",
+"2026-12-29"
 ],
 "https://soorder.ch/guide-excel": [
-"e6f750149c69",
-"2026-12-24"
+"5ebc86c3fbc5",
+"2026-12-29"
 ],
 "https://soorder.ch/ia": [
-"055a272ddcfc",
-"2026-12-24"
+"228cfaf74cb1",
+"2026-12-29"
 ],
 "https://soorder.ch/institutions": [
 "42973351cff5",
@@ -1012,20 +996,20 @@
 "2026-12-24"
 ],
 "https://soorder.ch/integrations": [
-"0f877b7c12ae",
-"2026-12-28"
+"4a78ae6a406e",
+"2026-12-29"
 ],
 "https://soorder.ch/inviter-mon-fournisseur": [
 "708731c60606",
 "2026-12-03"
 ],
 "https://soorder.ch/it/": [
-"c58de1d531a5",
-"2026-12-24"
+"a648115d4750",
+"2026-12-29"
 ],
 "https://soorder.ch/it/a-propos": [
-"cb7f34779e03",
-"2026-12-24"
+"5f5fd18a81d9",
+"2026-12-29"
 ],
 "https://soorder.ch/it/aide": [
 "2fb4d86daeb2",
@@ -1036,12 +1020,12 @@
 "2026-12-03"
 ],
 "https://soorder.ch/it/annuaire": [
-"9e217d6f34df",
-"2026-12-24"
+"2d7b0764b4ef",
+"2026-12-29"
 ],
 "https://soorder.ch/it/apercu-catalogue": [
-"76c90c3b8fc2",
-"2026-12-24"
+"279e6a73ab64",
+"2026-12-29"
 ],
 "https://soorder.ch/it/app-ordini-ristorante": [
 "b63b0e8455b9",
@@ -1088,12 +1072,8 @@
 "2026-12-03"
 ],
 "https://soorder.ch/it/crm-fournisseurs": [
-"070607d05c44",
-"2026-12-24"
-],
-"https://soorder.ch/it/demo": [
-"4686050f18f8",
-"2026-12-24"
+"9528f3e114e5",
+"2026-12-29"
 ],
 "https://soorder.ch/it/devenir-fournisseur": [
 "e07c7251da31",
@@ -1104,20 +1084,20 @@
 "2026-12-24"
 ],
 "https://soorder.ch/it/fournisseurs": [
-"1c02fae42136",
-"2026-12-24"
+"aef8f95de5bd",
+"2026-12-29"
 ],
 "https://soorder.ch/it/glossaire": [
 "ba04a43fa4f2",
 "2026-12-02"
 ],
 "https://soorder.ch/it/guide-excel": [
-"f665be43c8ae",
-"2026-12-03"
+"2904f2d33bcd",
+"2026-12-29"
 ],
 "https://soorder.ch/it/ia": [
-"f752200524c9",
-"2026-12-24"
+"84de8d31a66c",
+"2026-12-29"
 ],
 "https://soorder.ch/it/institutions": [
 "ea89d7eb8bb1",
@@ -1144,16 +1124,16 @@
 "2026-12-24"
 ],
 "https://soorder.ch/it/integrations": [
-"0d0ff44fdc0c",
-"2026-12-28"
+"c085c66db910",
+"2026-12-29"
 ],
 "https://soorder.ch/it/inviter-mon-fournisseur": [
 "8b0e81f03f6b",
 "2026-12-03"
 ],
 "https://soorder.ch/it/livreurs": [
-"9639f179c531",
-"2026-12-24"
+"13e480c36af2",
+"2026-12-29"
 ],
 "https://soorder.ch/it/marques": [
 "678464e2c20f",
@@ -1164,40 +1144,40 @@
 "2026-12-03"
 ],
 "https://soorder.ch/it/metiers": [
-"b168aaedfc9b",
-"2026-12-24"
+"50a5a1c9be94",
+"2026-12-29"
 ],
 "https://soorder.ch/it/metiers/boissons": [
-"c5fc6d7214c3",
-"2026-12-24"
+"8ab14c399245",
+"2026-12-29"
 ],
 "https://soorder.ch/it/metiers/boucherie": [
-"36b7238b19e7",
-"2026-12-24"
+"61ac906a875b",
+"2026-12-29"
 ],
 "https://soorder.ch/it/metiers/boulangerie": [
-"470747cb1621",
-"2026-12-24"
+"89a0e6cf44d2",
+"2026-12-29"
 ],
 "https://soorder.ch/it/metiers/emballages": [
-"068b69a1b7d6",
-"2026-12-24"
+"84350f409ff3",
+"2026-12-29"
 ],
 "https://soorder.ch/it/metiers/epicerie": [
-"4b43c650753b",
-"2026-12-24"
+"cd6cb6d76ed4",
+"2026-12-29"
 ],
 "https://soorder.ch/it/metiers/poissonnerie": [
-"a146d80a7041",
-"2026-12-24"
+"5405374e4fc7",
+"2026-12-29"
 ],
 "https://soorder.ch/it/metiers/primeur": [
-"8ea2b890a1e3",
-"2026-12-24"
+"ad379fc349f0",
+"2026-12-29"
 ],
 "https://soorder.ch/it/metiers/produits-laitiers": [
-"74f9bfc1000a",
-"2026-12-24"
+"fde6899766dd",
+"2026-12-29"
 ],
 "https://soorder.ch/it/modeles-gratuits": [
 "fcd44f984f9c",
@@ -1240,12 +1220,12 @@
 "2026-12-28"
 ],
 "https://soorder.ch/it/reponses/eviter-erreurs-preparation": [
-"bc2d9fc5a89b",
-"2026-12-28"
+"a5eb0862942b",
+"2026-12-29"
 ],
 "https://soorder.ch/it/reponses/logiciel-commande-grossiste": [
-"a3e029645a5b",
-"2026-12-28"
+"fc05c4204759",
+"2026-12-29"
 ],
 "https://soorder.ch/it/reponses/prix-par-client": [
 "dd228a2a1fa4",
@@ -1260,24 +1240,24 @@
 "2026-12-28"
 ],
 "https://soorder.ch/it/restaurateurs": [
-"f2f844e03a9c",
-"2026-12-24"
+"dd7057f4f48a",
+"2026-12-29"
 ],
 "https://soorder.ch/it/securite": [
 "1d47ed38d069",
 "2026-12-02"
 ],
 "https://soorder.ch/it/sistema-ordini-fornitori-ristorazione": [
-"d124e4581d81",
-"2026-12-28"
+"2e8bba69031a",
+"2026-12-29"
 ],
 "https://soorder.ch/it/types-de-restaurant": [
 "461d9ce22edf",
 "2026-12-02"
 ],
 "https://soorder.ch/livreurs": [
-"c45e317dddd9",
-"2026-12-24"
+"1ad640311fd2",
+"2026-12-29"
 ],
 "https://soorder.ch/marques": [
 "f6e5e0d8d1a3",
@@ -1288,40 +1268,40 @@
 "2026-12-03"
 ],
 "https://soorder.ch/metiers": [
-"646c1eaaf3bc",
-"2026-12-24"
+"ab1b8d82ac34",
+"2026-12-29"
 ],
 "https://soorder.ch/metiers/boissons": [
-"367d6cafb712",
-"2026-12-24"
+"954b17f0c0c7",
+"2026-12-29"
 ],
 "https://soorder.ch/metiers/boucherie": [
-"27817798a6f2",
-"2026-12-24"
+"a7a757360ddb",
+"2026-12-29"
 ],
 "https://soorder.ch/metiers/boulangerie": [
-"660b07e38401",
-"2026-12-24"
+"957b36e5748f",
+"2026-12-29"
 ],
 "https://soorder.ch/metiers/emballages": [
-"41ae4af80b14",
-"2026-12-24"
+"90143841f0dc",
+"2026-12-29"
 ],
 "https://soorder.ch/metiers/epicerie": [
-"16546f10407b",
-"2026-12-28"
+"b55e866975fe",
+"2026-12-29"
 ],
 "https://soorder.ch/metiers/poissonnerie": [
-"3438695e8329",
-"2026-12-24"
+"0a90f2335bbd",
+"2026-12-29"
 ],
 "https://soorder.ch/metiers/primeur": [
-"905a22d5ebe7",
-"2026-12-24"
+"41f0dcfa39a1",
+"2026-12-29"
 ],
 "https://soorder.ch/metiers/produits-laitiers": [
-"9d190056ebd6",
-"2026-12-24"
+"e6f5d42046ee",
+"2026-12-29"
 ],
 "https://soorder.ch/modeles-gratuits": [
 "514bdfc6446a",
@@ -1340,8 +1320,8 @@
 "2026-12-03"
 ],
 "https://soorder.ch/pt/": [
-"a87441e8296c",
-"2026-12-24"
+"56bfe7e92568",
+"2026-12-29"
 ],
 "https://soorder.ch/pt/application": [
 "24add63910d2",
@@ -1359,17 +1339,13 @@
 "8d3609b0af1c",
 "2026-12-12"
 ],
-"https://soorder.ch/pt/demo": [
-"72a9cdfd40c5",
-"2026-12-24"
-],
 "https://soorder.ch/pt/devenir-fournisseur": [
 "b168de632e7e",
 "2026-12-24"
 ],
 "https://soorder.ch/pt/fournisseurs": [
-"8dc3be8abd84",
-"2026-12-24"
+"1c6b0ee44432",
+"2026-12-29"
 ],
 "https://soorder.ch/pt/inviter-mon-fournisseur": [
 "17099dec3f57",
@@ -1388,8 +1364,8 @@
 "2026-12-03"
 ],
 "https://soorder.ch/pt/restaurateurs": [
-"680a5a10cf10",
-"2026-12-24"
+"64448b9c2632",
+"2026-12-29"
 ],
 "https://soorder.ch/questions-fournisseurs": [
 "8d67545af107",
@@ -1404,16 +1380,16 @@
 "2026-12-28"
 ],
 "https://soorder.ch/reponses/acheter-denrees-sur-facture": [
-"fc15ff693c2a",
-"2026-12-24"
+"b0cbccc3121f",
+"2026-12-29"
 ],
 "https://soorder.ch/reponses/arreter-commandes-whatsapp": [
 "86112a8c34d9",
 "2026-12-28"
 ],
 "https://soorder.ch/reponses/commander-plusieurs-etablissements": [
-"fa8a1e6a6121",
-"2026-12-24"
+"adcc499713d2",
+"2026-12-29"
 ],
 "https://soorder.ch/reponses/commander-plusieurs-fournisseurs": [
 "17f21346636b",
@@ -1424,16 +1400,16 @@
 "2026-12-28"
 ],
 "https://soorder.ch/reponses/eviter-erreurs-preparation": [
-"5cbe97fa5319",
-"2026-12-28"
+"44b0cd3cd943",
+"2026-12-29"
 ],
 "https://soorder.ch/reponses/logiciel-commande-grossiste": [
-"371fab44e9fe",
-"2026-12-28"
+"f3d37850bb2c",
+"2026-12-29"
 ],
 "https://soorder.ch/reponses/prix-application-commande": [
-"7bfad9630085",
-"2026-12-24"
+"435bfa078194",
+"2026-12-29"
 ],
 "https://soorder.ch/reponses/prix-par-client": [
 "d1ef5f312110",
@@ -1448,8 +1424,8 @@
 "2026-12-28"
 ],
 "https://soorder.ch/restaurateurs": [
-"ac0b446e0de1",
-"2026-12-24"
+"a3ac8dbc1575",
+"2026-12-29"
 ],
 "https://soorder.ch/securite": [
 "893449f63f85",

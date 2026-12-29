@@ -8,7 +8,7 @@ Les versions de langue (hreflang) ne citent que des pages gardées. Appelé par 
 import glob, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANGS = ('de', 'it', 'en', 'pt', 'es')
-VENTE = {'', 'restaurateurs', 'fournisseurs', 'application', 'comment-ca-marche', 'demo', 'questions-restaurateurs', 'questions-fournisseurs', 'inviter-mon-fournisseur', 'devenir-fournisseur', 'mentions-legales', 'confidentialite', 'cgu'}
+VENTE = {'', 'restaurateurs', 'fournisseurs', 'application', 'comment-ca-marche', 'questions-restaurateurs', 'questions-fournisseurs', 'inviter-mon-fournisseur', 'devenir-fournisseur', 'mentions-legales', 'confidentialite', 'cgu'}
 EN = VENTE | {'integrations', 'comparatif', 'calendrier-saison', 'calendrier-restauration', 'modeles-gratuits', 'institutions', 'metiers', 'ia', 'securite', 'livreurs', 'glossaire', 'reponses', 'parrainage', 'chaines-et-cuisines-centrales', 'calculateur', 'crm-fournisseurs', 'nouveautes'}
 # Pages trop courtes ou sans intérêt dans une recherche, dans toutes les langues (sauf si un guide les remplace)
 COURTES = {'suppression-compte', 'annuaire', 'fournisseurs-bio', 'fournisseurs-halal', 'fournisseurs-locaux', 'fournisseurs-sans-gluten', 'conseils-achats', 'lettre'}

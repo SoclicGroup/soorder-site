@@ -15,7 +15,8 @@ def _paths():
   for f in glob.glob(os.path.join(ROOT, 'en', '**', '*.html'), recursive=True):
     rel = os.path.relpath(f, os.path.join(ROOT, 'en')).replace(os.sep, '/')[:-5]
     p = '/' if rel == 'index' else '/' + (rel[:-5] if rel.endswith('/index') else rel)  # index d'un dossier : « /prix-fournisseurs/ »
-    if os.path.exists(file_of(p)) and '<!-- soorder-guide -->' not in open(f, encoding='utf-8').read(400): out.add(p)
+    tete = open(f, encoding='utf-8').read(1200)
+    if os.path.exists(file_of(p)) and '<!-- soorder-guide -->' not in tete[:400] and 'location.replace(' not in tete: out.add(p)  # une ancienne adresse redirigée n'est pas traduite
   return sorted(out | {'/', '/restaurateurs', '/fournisseurs', '/comment-ca-marche', '/questions-restaurateurs', '/merci'})
 PTES = None  # rempli après file_of
 NAMES = {'fr': ('fr', 'Français'), 'de': ('de-CH', 'Deutsch'), 'it': ('it-CH', 'Italiano'), 'en': ('en', 'English'), 'pt': ('pt', 'Português'), 'es': ('es', 'Español')}

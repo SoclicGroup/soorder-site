@@ -64,7 +64,7 @@ Auf Deutsch, Französisch, Italienisch, Englisch, Portugiesisch und Spanisch. Na
 ?? Funktioniert SoOrder in der ganzen Schweiz?
 Ja. Sie arbeiten mit Ihren bestehenden Lieferanten, in Zürich, Bern, Basel, Luzern, St. Gallen oder in der Romandie.
 
-[[voir: [Für Restaurants](/restaurateurs) [Demo in 30 Sekunden](/demo) [Bestellsysteme im Vergleich](/conseils/application-commande-fournisseurs) [Gastronomie-Lieferanten](/annuaire) [Institutionen](/institutions) [Die App](/application)]]
+[[voir: [Für Restaurants](/restaurateurs) [Bestellsysteme im Vergleich](/conseils/application-commande-fournisseurs) [Gastronomie-Lieferanten](/annuaire) [Institutionen](/institutions) [Die App](/application)]]
 =====
 path: bestellsystem-gastro-lieferanten
 type: page
@@ -126,4 +126,4 @@ Per Excel-Import, eine Zeile pro Artikel. Spalten auf Deutsch werden erkannt. Da
 ?? Ist SoOrder auf Deutsch verfügbar?
 Ja. App, Pro-Bereich, E-Mails und Mitteilungen gibt es auf Deutsch, Französisch, Italienisch, Englisch, Portugiesisch und Spanisch, je nach Sprache des Kunden.
 
-[[voir: [Für Lieferanten](/fournisseurs) [Katalog-Vorschau](/apercu-catalogue) [Integrationen und API](/integrations) [Fahrer-App](/livreurs) [Fragen der Lieferanten](/questions-fournisseurs) [Die Demo](/demo)]]
+[[voir: [Für Lieferanten](/fournisseurs) [Katalog-Vorschau](/apercu-catalogue) [Integrationen und API](/integrations) [Fahrer-App](/livreurs) [Fragen der Lieferanten](/questions-fournisseurs) ]]

@@ -236,7 +236,7 @@ for g in G:
   if g['type'] == 'categorie':
     autres = [(PAR[(l, c)]['fil'], base(l) + '/' + c) for c in CATS if c != p and (l, c) in PAR]
     if autres: main += f'<div class="gd-voir"><h2>{u["cats"]}</h2><div class="ty-links">' + ''.join(f'<a href="{b1}">{esc(a1)}</a>' for a1, b1 in autres) + '</div></div>\n'
-  main += f'<div class="gd-fin"><p>{a[0]}<small>{a[2]}</small></p><div><a href="{ins}" class="btn-black">{a[1]}</a><a href="{lien("/demo", l)}" class="btn-line">{a[3]}</a></div></div>'
+  main += f'<div class="gd-fin"><p>{a[0]}<small>{a[2]}</small></p><div><a href="{ins}" class="btn-black">{a[1]}</a></div></div>'
   i = h.index('<section class="pg"><div class="wrap pg-wrap">\n'); j = h.index('\n</div>\n</section>', i)
   h = h[:i] + '<section class="pg gd"><div class="wrap pg-wrap">\n' + main + h[j:]
   k = h.rfind('</style>', 0, h.find('</head>')); m = h.find('/* petits ecrans */'); k = m if 0 < m < k else k

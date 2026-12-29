@@ -127,7 +127,7 @@ Nein. Wenn Bestellungen per E-Mail ankommen, arbeitet der Lieferant wie bisher, 
 ?? Ersetzt eine Bestell-App eine Warenwirtschaft?
 Nicht ganz. Sie hilft beim Zählen und beim Bestellen der richtigen Menge. Für Rezepturen, Inventuren und Margen einer grossen Gruppe bleibt eine Warenwirtschaft sinnvoll.
 
-[[voir: [Demo in 30 Sekunden](/demo) [Bestell-App für die Gastronomie](/bestell-app-gastronomie) [SoOrder oder WhatsApp](/comparatif) [Was es kostet](/reponses/prix-application-commande) [Fragen der Restaurants](/questions-restaurateurs)]]
+[[voir: [Bestell-App für die Gastronomie](/bestell-app-gastronomie) [SoOrder oder WhatsApp](/comparatif) [Was es kostet](/reponses/prix-application-commande) [Fragen der Restaurants](/questions-restaurateurs)]]
 =====
 path: conseils/reduire-couts-achats-restaurant
 type: guide

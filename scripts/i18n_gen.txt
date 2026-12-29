@@ -497,7 +497,6 @@ Autres métiers|Andere Branchen|Altri mestieri|Other trades
 SoOrder pour votre métier|SoOrder für Ihre Branche|SoOrder per il vostro mestiere|SoOrder for your trade
 Présentez SoOrder à vos clients restaurateurs.|Stellen Sie SoOrder Ihren Restaurantkunden vor.|Presentate SoOrder ai vostri clienti ristoratori.|Introduce SoOrder to your restaurant customers.
 Devenir fournisseur|Lieferant werden|Diventare fornitore|Become a supplier
-Voir la démo|Demo ansehen|Vedere la demo|See the demo
 Des prix qui changent chaque semaine, des arrivages, des ruptures : vos restaurants voient tout avant de commander.|Preise, die sich jede Woche ändern, Wareneingänge, Engpässe: Ihre Restaurants sehen alles vor der Bestellung.|Prezzi che cambiano ogni settimana, arrivi, rotture di stock: i vostri ristoranti vedono tutto prima di ordinare.|Prices that change every week, new arrivals, shortages: your restaurants see everything before they order.
 Les prix changent souvent et chaque client demande le prix du jour.|Die Preise ändern sich oft, und jeder Kunde fragt nach dem Tagespreis.|I prezzi cambiano spesso e ogni cliente chiede il prezzo del giorno.|Prices change often and every customer asks for today’s price.
 Une rupture le matin, et il faut rappeler tous les clients concernés.|Ein Engpass am Morgen, und alle betroffenen Kunden müssen angerufen werden.|Una rottura di stock al mattino, e bisogna richiamare tutti i clienti interessati.|A shortage in the morning means calling every customer affected.
@@ -592,41 +591,6 @@ Le restaurant recommande sa liste habituelle en un geste, et la modifie avant l�
 SoOrder par métier|SoOrder nach Branche|SoOrder per mestiere|SoOrder by trade
 Boucherie, primeur, boissons, boulangerie, poissonnerie, produits laitiers : ce que SoOrder change pour chaque métier de la distribution alimentaire.|Metzgerei, Gemüsehandel, Getränke, Bäckerei, Fischhandel, Milchprodukte: was SoOrder für jede Branche des Lebensmittelhandels ändert.|Macelleria, frutta e verdura, bevande, panetteria, pescheria, latticini: cosa cambia SoOrder per ogni mestiere della distribuzione alimentare.|Butcher, greengrocer, drinks, bakery, fishmonger, dairy: what SoOrder changes for each food distribution trade.
 Chaque métier a ses contraintes. Voici, pour le vôtre, ce qui bloque aujourd’hui et ce que SoOrder règle.|Jede Branche hat ihre Eigenheiten. Hier, für Ihre, was heute bremst und was SoOrder löst.|Ogni mestiere ha i suoi vincoli. Ecco, per il vostro, cosa blocca oggi e cosa risolve SoOrder.|Every trade has its own constraints. Here is what holds yours back today, and what SoOrder fixes.
-Tomates grappe|Rispentomaten|Pomodori a grappolo|Vine tomatoes
-Retirer|Entfernen|Togliere|Remove
-Ajouter|Hinzufügen|Aggiungere|Add
-Salade batavia|Batavia-Salat|Insalata batavia|Batavia lettuce
-pièce|Stück|pezzo|piece
-Citrons|Zitronen|Limoni|Lemons
-Courge butternut|Butternut-Kürbis|Zucca butternut|Butternut squash
-Herbes fraîches, basilic|Frische Kräuter, Basilikum|Erbe fresche, basilico|Fresh herbs, basil
-botte|Bund|mazzo|bunch
-Piments doux|Milde Peperoni|Peperoni dolci|Sweet peppers
-Le restaurant choisit ses articles dans votre catalogue, à ses prix.|Das Restaurant wählt seine Artikel in Ihrem Katalog, zu seinen Preisen.|Il ristorante sceglie gli articoli nel vostro catalogo, ai suoi prezzi.|The restaurant picks items from your catalogue, at its prices.
-Il choisit le jour de livraison et envoie : pas d’appel, pas de message à recopier.|Es wählt den Liefertag und sendet: kein Anruf, keine Nachricht zum Abschreiben.|Sceglie il giorno di consegna e invia: nessuna chiamata, nessun messaggio da ricopiare.|It picks the delivery day and sends: no call, no message to copy out.
-Vous recevez la commande prête à préparer, puis vous la confirmez.|Sie erhalten die Bestellung bereit zum Rüsten und bestätigen sie.|Ricevete l’ordine pronto da preparare, poi lo confermate.|You receive the order ready to pick, then confirm it.
-Commande confirmée : le restaurant est prévenu dans son app.|Bestellung bestätigt: Das Restaurant wird in seiner App informiert.|Ordine confermato: il ristorante è avvisato nella sua app.|Order confirmed: the restaurant is notified in its app.
-Essayez une commande en 30 secondes|Testen Sie eine Bestellung in 30 Sekunden|Provate un ordine in 30 secondi|Try an order in 30 seconds
-Sans inscription. Vous êtes un restaurant : choisissez quelques articles, puis envoyez la commande pour voir ce que reçoit votre fournisseur. Les données sont fictives.|Ohne Anmeldung. Sie sind ein Restaurant: Wählen Sie einige Artikel und senden Sie die Bestellung, um zu sehen, was Ihr Lieferant erhält. Die Daten sind fiktiv.|Senza registrazione. Siete un ristorante: scegliete qualche articolo, poi inviate l’ordine per vedere cosa riceve il vostro fornitore. I dati sono fittizi.|No sign-up. You are a restaurant: pick a few items, then send the order to see what your supplier receives. The data is fictitious.
-Côté restaurant|Restaurantseite|Lato ristorante|Restaurant side
-Primeurs Valdor (fournisseur fictif)|Primeurs Valdor (fiktiver Lieferant)|Primeurs Valdor (fornitore fittizio)|Primeurs Valdor (fictitious supplier)
-Votre panier|Ihr Warenkorb|Il vostro carrello|Your basket
-Ajoutez des articles avec le bouton +.|Fügen Sie Artikel mit der Taste + hinzu.|Aggiungete articoli con il pulsante +.|Add items with the + button.
-Total HT|Total exkl. MWST|Totale IVA escl.|Total excl. VAT
-Livraison|Lieferung|Consegna|Delivery
-Demain|Morgen|Domani|Tomorrow
-Après-demain|Übermorgen|Dopodomani|The day after
-Envoyer la commande|Bestellung senden|Inviare l’ordine|Send the order
-Côté fournisseur|Lieferantenseite|Lato fornitore|Supplier side
-En attente d’une commande. Elle s’affiche ici dès que le restaurant l’envoie.|Warten auf eine Bestellung. Sie erscheint hier, sobald das Restaurant sie sendet.|In attesa di un ordine. Appare qui appena il ristorante lo invia.|Waiting for an order. It appears here as soon as the restaurant sends it.
-Nouvelle commande reçue|Neue Bestellung eingegangen|Nuovo ordine ricevuto|New order received
-Café Solenne (restaurant fictif)|Café Solenne (fiktives Restaurant)|Café Solenne (ristorante fittizio)|Café Solenne (fictitious restaurant)
-Liste de préparation|Rüstliste|Lista di preparazione|Picking list
-Confirmer la commande|Bestellung bestätigen|Confermare l’ordine|Confirm the order
-Recommencer|Neu beginnen|Ricominciare|Start again
-La même démo en vidéo|Dieselbe Demo als Video|La stessa demo in video|The same demo as a video
-Démo de SoOrder|SoOrder-Demo|Demo di SoOrder|SoOrder demo
-Démo interactive de SoOrder sans inscription : passez une commande comme un restaurant, puis voyez ce que reçoit le fournisseur.|Interaktive SoOrder-Demo ohne Anmeldung: Bestellen Sie wie ein Restaurant und sehen Sie, was der Lieferant erhält.|Demo interattiva di SoOrder senza registrazione: ordinate come un ristorante, poi vedete cosa riceve il fornitore.|Interactive SoOrder demo with no sign-up: order like a restaurant, then see what the supplier receives.
 Le plan d’appels du matin|Der Anrufplan am Morgen|Il piano chiamate del mattino|The morning call plan
 Chaque commercial reçoit la liste de qui appeler et pourquoi : client en retard sur son rythme, achats en baisse, offre sans réponse, tâche du jour.|Jeder Verkäufer erhält die Liste, wen er anrufen soll und warum: Kunde hinter seinem Rhythmus, rückläufige Einkäufe, unbeantwortetes Angebot, Aufgabe des Tages.|Ogni venditore riceve l’elenco di chi chiamare e perché: cliente in ritardo sul suo ritmo, acquisti in calo, offerta senza risposta, attività del giorno.|Each rep gets the list of who to call and why: customer behind their usual rhythm, falling purchases, unanswered offer, today’s task.
 Les prospects en colonnes|Interessenten in Spalten|I potenziali clienti in colonne|Prospects in columns
@@ -787,6 +751,7 @@ Ambassadeur|Botschafter|Ambasciatore|Ambassador
 articles|Artikel|articoli|items
 Collez quelques lignes à gauche pour voir l’aperçu.|Fügen Sie links einige Zeilen ein, um die Vorschau zu sehen.|Incollate qualche riga a sinistra per vedere l’anteprima.|Paste a few lines on the left to see the preview.
 Autres articles|Weitere Artikel|Altri articoli|Other items
+pièce|Stück|pezzo|piece
 lignes sans prix lisible ignorées|Zeilen ohne lesbaren Preis übersprungen|righe senza prezzo leggibile ignorate|lines without a readable price skipped
 Légumes|Gemüse|Verdure|Vegetables
 Tomates grappe; 4.20; kg|Rispentomaten; 4.20; kg|Pomodori a grappolo; 4.20; kg|Vine tomatoes; 4.20; kg
@@ -838,7 +803,10 @@ Ah et tu as encore de la burrata ? Sinon la mozza|Ach, hast du noch Burrata? Son
 Note vocale, 0:42|Sprachnachricht, 0:42|Messaggio vocale, 0:42|Voice message, 0:42
 Photo de la liste|Foto der Liste|Foto della lista|Photo of the list
 C’est bon pour demain ?|Klappt das für morgen?|Va bene per domani?|All good for tomorrow?
+Tomates grappe|Rispentomaten|Pomodori a grappolo|Vine tomatoes
 2 cartons|2 Kartons|2 cartoni|2 boxes
+Salade batavia|Batavia-Salat|Insalata batavia|Batavia lettuce
+Citrons|Zitronen|Limoni|Lemons
 6 pièces|6 Stück|6 pezzi|6 pieces
 Rien à relire ni à recopier|Nichts zu lesen oder abzutippen|Niente da rileggere o ricopiare|Nothing to read or retype
 Prix et disponibilité vus avant la commande|Preise und Verfügbarkeit vor der Bestellung sichtbar|Prezzi e disponibilità visibili prima dell’ordine|Prices and availability seen before ordering
@@ -849,6 +817,7 @@ Par WhatsApp|Per WhatsApp|Su WhatsApp|On WhatsApp
 Commande de Pizzeria Nardello|Bestellung von Pizzeria Nardello|Ordine di Pizzeria Nardello|Order from Pizzeria Nardello
 Prête à préparer|Bereit zum Rüsten|Pronto da preparare|Ready to pick
 Livraison demain matin|Lieferung morgen früh|Consegna domani mattina|Delivery tomorrow morning
+Total HT|Total exkl. MWST|Totale IVA escl.|Total excl. VAT
 Hors ligne|Offline|Offline|Offline
 Cette page n’a pas encore été ouverte sur cet appareil. Les pages déjà visitées, l’annuaire et les vitrines restent consultables. Réessayez dès que la connexion revient.|Diese Seite wurde auf diesem Gerät noch nicht geöffnet. Bereits besuchte Seiten, das Verzeichnis und die Schaufenster bleiben verfügbar. Versuchen Sie es erneut, sobald die Verbindung zurück ist.|Questa pagina non è ancora stata aperta su questo dispositivo. Le pagine già visitate, l’elenco e le vetrine restano consultabili. Riprovate appena torna la connessione.|This page has not been opened on this device yet. Pages you have visited, the directory and storefronts remain available. Try again once you are back online.
 Vous êtes hors ligne|Sie sind offline|Siete offline|You are offline
@@ -923,7 +892,7 @@ Prix par client et remises par quantité, heure limite et minimum par zone de li
 Ce que fait SoOrder|Was SoOrder macht|Cosa fa SoOrder|What SoOrder does
 SoOrder couvre la commande, la préparation, la livraison et les factures, en français, allemand, italien, anglais, portugais et espagnol, avec la TVA suisse. Les commandes peuvent partir dans votre logiciel par webhook ou par API, et les ventes s’exportent pour la comptabilité. Un CRM est disponible en option pour vos commerciaux.|SoOrder deckt Bestellung, Rüsten, Lieferung und Rechnungen ab, auf Französisch, Deutsch, Italienisch, Englisch, Portugiesisch und Spanisch, mit Schweizer MWST. Die Bestellungen können per Webhook oder API in Ihre Software gehen, und die Verkäufe lassen sich für die Buchhaltung exportieren. Ein CRM für Ihre Verkäufer ist optional verfügbar.|SoOrder copre ordine, preparazione, consegna e fatture, in francese, tedesco, italiano, inglese, portoghese e spagnolo, con l’IVA svizzera. Gli ordini possono andare nel vostro software tramite webhook o API, e le vendite si esportano per la contabilità. Un CRM per i vostri commerciali è disponibile come opzione.|SoOrder covers ordering, picking, delivery and invoices, in French, German, Italian, English, Portuguese and Spanish, with Swiss VAT. Orders can go to your software by webhook or API, and sales can be exported for your accounts. A CRM for your sales reps is available as an option.
 Comment tester sans risque|Ohne Risiko testen|Come provare senza rischi|How to try it without risk
-Collez votre liste de prix sur la page Aperçu du catalogue pour voir le résultat sans inscription, ou essayez la démo. Vous pouvez ensuite ouvrir votre compte et inviter quelques clients pour commencer.|Fügen Sie Ihre Preisliste auf der Seite Katalog-Vorschau ein, um das Ergebnis ohne Anmeldung zu sehen, oder probieren Sie die Demo. Danach eröffnen Sie Ihr Konto und laden für den Anfang einige Kunden ein.|Incollate il vostro listino nella pagina Anteprima del catalogo per vedere il risultato senza registrazione, o provate la demo. Poi aprite il vostro account e invitate alcuni clienti per iniziare.|Paste your price list on the Catalogue preview page to see the result without signing up, or try the demo. You can then open your account and invite a few customers to start.
+Collez votre liste de prix sur la page Aperçu du catalogue pour voir le résultat sans inscription. Vous pouvez ensuite ouvrir votre compte et inviter quelques clients pour commencer.|Fügen Sie Ihre Preisliste auf der Seite Katalog-Vorschau ein, um das Ergebnis ohne Anmeldung zu sehen. Danach eröffnen Sie Ihr Konto und laden für den Anfang einige Kunden ein.|Incollate il vostro listino nella pagina Anteprima del catalogo per vedere il risultato senza registrazione. Poi aprite il vostro account e invitate alcuni clienti per iniziare.|Paste your price list on the Catalogue preview page to see the result without signing up. You can then open your account and invite a few customers to start.
 Fournisseurs|Lieferanten|Fornitori|Suppliers
 Intégrations et API|Integrationen und API|Integrazioni e API|Integrations and API
 Partez des catégories dont vous avez besoin, puis comparez trois points pour chaque fournisseur : les jours de livraison dans votre quartier, le minimum de commande et l’heure limite pour être livré le lendemain. L’annuaire SoOrder réunit les fournisseurs qui livrent Genève avec ces conditions.|Gehen Sie von den Kategorien aus, die Sie brauchen, und vergleichen Sie bei jedem Lieferanten drei Punkte: die Liefertage in Ihrem Quartier, den Mindestbestellwert und den Bestellschluss für die Lieferung am nächsten Tag. Das SoOrder-Verzeichnis zeigt die Lieferanten, die Genf beliefern, mit diesen Bedingungen.|Partite dalle categorie di cui avete bisogno, poi confrontate tre punti per ogni fornitore: i giorni di consegna nel vostro quartiere, il minimo d’ordine e l’orario limite per la consegna del giorno dopo. L’elenco SoOrder riunisce i fornitori che consegnano a Ginevra con queste condizioni.|Start from the categories you need, then compare three points for each supplier: delivery days in your area, the minimum order and the cut-off time for next-day delivery. The SoOrder directory brings together the suppliers that deliver to Geneva, with these conditions.
@@ -1301,7 +1270,6 @@ La position du livreur n’est partagée qu’à des moments précis : quand il 
 Comment commencer|So beginnen Sie|Come iniziare|How to start
 Vous créez vos livreurs dans votre espace pro. Chacun installe l’app SoOrder et se connecte avec ses accès.|Sie erstellen Ihre Fahrer in Ihrem Pro-Bereich. Jeder installiert die SoOrder-App und meldet sich mit seinen Zugangsdaten an.|Create i vostri autisti nel vostro spazio pro. Ognuno installa l’app SoOrder e accede con le proprie credenziali.|You create your drivers in your pro space. Each one installs the SoOrder app and signs in with their own access.
 App livreur|Fahrer-App|App autisti|Driver app
-La démo|Die Demo|La demo|The demo
 Votre message est bien arrivé. Nous vous répondons par e-mail.|Ihre Nachricht ist angekommen. Wir antworten Ihnen per E-Mail.|Il vostro messaggio è arrivato. Vi rispondiamo per e-mail.|Your message has arrived. We will reply by email.
 En attendant|In der Zwischenzeit|Nel frattempo|In the meantime
 La suite|Wie es weitergeht|Il seguito|What happens next
@@ -1404,6 +1372,7 @@ Il faut demander au téléphone, quand quelqu’un répond.|Man muss am Telefon 
 On pose la question et on attend la réponse.|Man stellt die Frage und wartet auf die Antwort.|Si fa la domanda e si aspetta la risposta.|You ask and wait for the reply.
 On le découvre souvent sur la facture.|Man erfährt es oft erst auf der Rechnung.|Spesso lo si scopre sulla fattura.|You often find out on the invoice.
 Le catalogue montre les prix du restaurant, les articles en rupture et l’heure limite, avant d’envoyer.|Der Katalog zeigt die Preise des Restaurants, nicht verfügbare Artikel und den Bestellschluss, bevor gesendet wird.|Il catalogo mostra i prezzi del ristorante, gli articoli esauriti e l’orario limite, prima di inviare.|The catalogue shows the restaurant’s prices, out-of-stock items and the cut-off time, before sending.
+Envoyer la commande|Die Bestellung senden|Inviare l’ordine|Sending the order
 Seulement aux heures où quelqu’un décroche. Le soir, c’est le répondeur.|Nur zu Zeiten, in denen jemand abnimmt. Am Abend läuft der Anrufbeantworter.|Solo negli orari in cui qualcuno risponde. La sera c’è la segreteria.|Only when someone picks up. In the evening, it is the answering machine.
 À toute heure, mais le message se perd entre les conversations.|Jederzeit, aber die Nachricht geht zwischen den Unterhaltungen unter.|A qualsiasi ora, ma il messaggio si perde tra le conversazioni.|Any time, but the message gets lost between conversations.
 Le message peut rester dans une boîte de réception ou finir dans les indésirables.|Die Nachricht kann im Posteingang liegen bleiben oder im Spam landen.|Il messaggio può restare nella casella o finire nella posta indesiderata.|The message can sit in an inbox or end up in spam.

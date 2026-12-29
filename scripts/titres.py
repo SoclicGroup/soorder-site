@@ -34,9 +34,6 @@ T = {
  'comment-ca-marche': {
   'fr': ('Comment commander chez ses fournisseurs avec SoOrder', None), 'de': ('So bestellen Sie bei Ihren Lieferanten mit SoOrder', None), 'it': ('Come ordinare dai propri fornitori con SoOrder', None),
   'en': ('How to order from your suppliers with SoOrder', None), 'pt': ('Como encomendar aos seus fornecedores com a SoOrder', None), 'es': ('Cómo pedir a sus proveedores con SoOrder', None)},
- 'demo': {
-  'fr': ('Démo : passer une commande fournisseur en 30 secondes | SoOrder', None), 'de': ('Demo: Lieferantenbestellung in 30 Sekunden | SoOrder', None), 'it': ('Demo: un ordine al fornitore in 30 secondi | SoOrder', None),
-  'en': ('Demo: place a supplier order in 30 seconds | SoOrder', None), 'pt': ('Demonstração: uma encomenda em 30 segundos | SoOrder', None), 'es': ('Demo: un pedido a proveedores en 30 segundos | SoOrder', None)},
  'comparatif': {
   'fr': ('Commander par WhatsApp ou avec une app : le comparatif | SoOrder', None), 'de': ('Bestellen per WhatsApp oder mit einer App: Vergleich | SoOrder', None), 'it': ('Ordinare con WhatsApp o con un’app: il confronto | SoOrder', None), 'en': ('Ordering by WhatsApp or with an app: comparison | SoOrder', None)},
  'integrations': {

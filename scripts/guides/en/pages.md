@@ -181,4 +181,4 @@ Wholesalers’ web shops are free, but limited to their own range. With SoOrder,
 ?? Do my suppliers have to change the way they work?
 No. With an app that sends orders by e-mail, a supplier carries on as before, with an order that is easier to read. If they wish, they can put their catalogue online later.
 
-[[voir: [30-second demo](/demo) [For restaurants](/restaurateurs) [SoOrder or WhatsApp](/comparatif) [Restaurant suppliers](/annuaire) [Restaurant questions](/questions-restaurateurs)]]
+[[voir: [For restaurants](/restaurateurs) [SoOrder or WhatsApp](/comparatif) [Restaurant suppliers](/annuaire) [Restaurant questions](/questions-restaurateurs)]]

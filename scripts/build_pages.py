@@ -459,7 +459,7 @@ def shot(name, alt):
   wide = name.startswith('pro-'); w, h = (1600, 1000) if wide else (780, 1560)
   cls = ' wide' if wide else ''
   return f'<div class="hiw-shots{cls}"><figure><img src="/assets/ecrans/{name}_fr.webp" alt="{alt}" loading="lazy" width="{w}" height="{h}"><figcaption>{v("shot")}</figcaption></figure></div>'
-SUPCTA = lambda: f'<div class="pg-cta"><p>{v("sup_cta")}</p><a href="/devenir-fournisseur" class="btn-black">{v("sup_btn")}</a><a href="/demo" class="btn-line">{v("demo_btn")}</a></div>'
+SUPCTA = lambda: f'<div class="pg-cta"><p>{v("sup_cta")}</p><a href="/devenir-fournisseur" class="btn-black">{v("sup_btn")}</a></div>'
 
 os.makedirs(os.path.join(ROOT, 'metiers'), exist_ok=True)
 tcards = ''
@@ -476,29 +476,6 @@ for slug, img, c in TRADES:
   tcards += f'<a class="ty-card" href="/metiers/{slug}"><h2>{title}</h2><p>{intro}</p></a>'
 page('/metiers', v('trades_title') + ' | SoOrder', v('trades_desc'),
      f'<div class="pg-head"><h1>{v("trades_h1")}</h1><p>{v("trades_intro")}</p></div>\n<div class="ty-grid">{tcards}</div>\n' + SUPCTA())
-
-# Démo interactive (données fictives, aucune requête)
-prods = ''.join(f'<li class="dp" data-price="{c[2]}"><span class="dp-n">{tr(lambda l, i=i: U[l]["demo_products"][i][0])}</span>'
-                f'<span class="dp-p">CHF {c[2]:.2f} / <span class="dp-u">{tr(lambda l, i=i: U[l]["demo_products"][i][1])}</span></span>'
-                f'<span class="dp-q"><button type="button" data-act="-" aria-label="{v("demo_remove")}">−</button><b>0</b><button type="button" data-act="+" aria-label="{v("demo_add")}">+</button></span></li>'
-                for i, c in enumerate(U['fr']['demo_products']))
-dsteps = ''.join(f'<li><p>{tr(lambda l, i=i: U[l]["demo_steps"][i])}</p></li>' for i in range(3))
-caps = ''.join(f'<span data-cap="{i}" hidden>{tr(lambda l, i=i: U[l]["demo_steps"][i])}</span>' for i in range(3)) + f'<span data-cap="3" hidden>{v("demo_confirmed")}</span>'
-demo = (f'<div class="pg-head"><h1>{v("demo_h1")}</h1><p>{v("demo_intro")}</p></div>\n'
-  f'<ol class="hiw-steps demo-steps">{dsteps}</ol>\n'
-  f'<div class="demo" id="demo"><div class="demo-cap" aria-live="polite">{caps}</div>'
-  f'<section class="demo-col" aria-label="{v("demo_resto")}"><h2>{v("demo_resto")}</h2><p class="demo-who">{v("demo_supplier")}</p><ul class="demo-prods">{prods}</ul>'
-  f'<div class="demo-cart"><h3>{v("demo_cart")}</h3><p class="dc-empty">{v("demo_empty")}</p><ul class="dc-lines"></ul>'
-  f'<div class="dc-row"><span>{v("demo_total")}</span><b>CHF <span class="dc-total">0.00</span></b></div>'
-  f'<div class="dc-row"><span>{v("demo_date")}</span><span class="dc-dates"><button type="button" class="chip-d on" data-d="1">{v("demo_tomorrow")}</button><button type="button" class="chip-d" data-d="2">{v("demo_after")}</button></span></div>'
-  f'<button type="button" class="btn-black dc-send" disabled>{v("demo_send")}</button></div></section>'
-  f'<section class="demo-col demo-dark" aria-label="{v("demo_sup")}"><h2>{v("demo_sup")}</h2><p class="ds-wait">{v("demo_wait")}</p>'
-  f'<div class="ds-order" hidden><h3>{v("demo_new")}</h3><p class="demo-who">{v("demo_from")}</p><p class="ds-date"></p><h4>{v("demo_prep")}</h4><ul class="ds-lines"></ul>'
-  f'<div class="ds-total"></div><button type="button" class="btn-green ds-confirm">{v("demo_confirm")}</button><p class="ds-ok" hidden>{v("demo_confirmed")}</p>'
-  f'<button type="button" class="btn-line ds-restart" hidden>{v("demo_restart")}</button></div></section></div>\n'
-  f'<h2 class="ty-sub demo-vh">{v("demo_video")}</h2><video class="demo-video" controls muted playsinline preload="none" data-base="/assets/video/demo" width="1280" height="720" poster="/assets/video/demo-poster.webp"></video>\n'
-  + SUPCTA())
-page('/demo', v('demo_title') + ' | SoOrder', v('demo_desc'), demo, '\n<script src="/assets/demo.js" defer></script>')
 
 # CRM pour fournisseurs
 cf = ''.join(f'<div><h2>{tr(lambda l, i=i: U[l]["crm_feats"][i][0])}</h2><p>{tr(lambda l, i=i: U[l]["crm_feats"][i][1])}</p></div>' for i in range(len(U['fr']['crm_feats'])))
@@ -669,7 +646,7 @@ page('/integrations', ig('title') + ' | SoOrder', ig('desc'),
      f'<div class="pg-head"><h1>{ig("h1")}</h1><p>{ig("intro")}</p></div>\n<div class="sec-list">{items}</div>\n'
      f'<h2 class="ty-sub">{ig("api_h")}</h2>{api}\n'
      f'<h2 class="ty-sub">{ig("missing_h")}</h2><p style="max-width:760px;font-size:16px;line-height:1.7">{ig("missing_p")}</p>\n'
-     f'<div class="pg-cta"><a href="mailto:contact@soorder.ch" class="btn-black">{ig("mail")}</a><a href="/fiduciaires" class="btn-line">{w("foot_fidu") if "foot_fidu" in U3["fr"] else "Fiduciaires"}</a><a href="/demo" class="btn-line">{v("demo_btn")}</a></div>')
+     f'<div class="pg-cta"><a href="mailto:contact@soorder.ch" class="btn-black">{ig("mail")}</a><a href="/fiduciaires" class="btn-line">{w("foot_fidu") if "foot_fidu" in U3["fr"] else "Fiduciaires"}</a></div>')
 gen.append('|'.join(INTEG[l]['foot'] for l in ('fr', 'de', 'it', 'en')))
 
 # Calculateur : ajout du côté restaurant (la page est régénérée)

@@ -363,7 +363,7 @@ def line(path):
   t, d = meta(f)
   return f'- [{t}]({SITE}{path}): {d}\n'
 GROUPS = [
-  ('Pages principales', ['/', '/a-propos', '/restaurateurs', '/fournisseurs', '/questions-restaurateurs', '/comment-ca-marche', '/demo', '/calculateur', '/comparatif', '/avant-apres', '/nouveautes', '/statut']),
+  ('Pages principales', ['/', '/a-propos', '/restaurateurs', '/fournisseurs', '/questions-restaurateurs', '/comment-ca-marche', '/calculateur', '/comparatif', '/avant-apres', '/nouveautes', '/statut']),
   ('Réponses courtes', ['/reponses'] + sorted('/reponses/' + os.path.basename(x)[:-5] for x in glob.glob(os.path.join(ROOT, 'reponses', '*.html')))),
   ('Pour les fournisseurs', ['/devenir-fournisseur', '/questions-fournisseurs', '/crm-fournisseurs', '/integrations', '/ia', '/outils-fournisseurs', '/apercu-catalogue', '/fiduciaires', '/chaines-et-cuisines-centrales', '/metiers'] + sorted('/metiers/' + os.path.basename(x)[:-5] for x in glob.glob(os.path.join(ROOT, 'metiers', '*.html')))),
   ('Institutions et application', ['/institutions'] + sorted('/institutions/' + os.path.basename(x)[:-5] for x in glob.glob(os.path.join(ROOT, 'institutions', '*.html'))) + ['/livreurs', '/application']),
