@@ -72,7 +72,7 @@ SoOrder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genè
 - [Questions des fournisseurs](https://soorder.ch/questions-fournisseurs): Catalogue, prix, mise en route, livreurs, factures, arrêt de l’abonnement : les réponses aux questions que posent les fournisseurs avant de passer à SoOrder.
 - [CRM pour grossistes alimentaires et commerciaux](https://soorder.ch/crm-fournisseurs): Plan d’appels du matin, prospects, offres de prix suivies, visites sur la carte, objectifs : le CRM de SoOrder pour les fournisseurs et grossistes.
 - [API, webhook et export comptable pour vos commandes](https://soorder.ch/integrations): API, webhook signé, Make et Zapier, paiement par carte, export comptable pour Bexio ou Banana : SoOrder se branche sur les outils d’un fournisseur.
-- [Ce que fait l’IA dans SoOrder](https://soorder.ch/ia): Commandes lues dans un message ou une photo, offres préparées depuis une facture, fiches produits complétées, traductions : là où SoOrder utilise l’IA, et ce qui reste calculé simplement.
+- [Ce que fait l’IA dans SoOrder](https://soorder.ch/ia): Commandes lues dans un message ou une photo, offres tirées d’une facture, fiches produits, traductions : où SoOrder utilise l’IA, et où il calcule simplement.
 - [Outils pour faire passer vos clients sur SoOrder](https://soorder.ch/outils-fournisseurs): Affichette et étiquettes avec QR code, bouton pour votre site, catalogue PDF et lien de parrainage : de quoi amener vos restaurants à commander chez vous sur SoOrder.
 - [Aperçu de votre catalogue sur SoOrder](https://soorder.ch/apercu-catalogue): Collez votre liste de prix et voyez tout de suite à quoi ressemble votre catalogue dans SoOrder, sans inscription. Rien n’est envoyé.
 - [Fiduciaires : factures et écritures des clients restaurants](https://soorder.ch/fiduciaires): Accès en lecture seule aux factures, avoirs et écritures de vos clients qui utilisent SoOrder, avec un journal CSV prêt pour Banana, Bexio ou Excel.
@@ -129,7 +129,7 @@ SoOrder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genè
 
 - [Lieferanten-Bestellung für die Gastronomie Schweiz](https://soorder.ch/de/): Bei allen Gastro-Lieferanten in einer App bestellen: Fleisch, Gemüse, Brot, Getränke. Ihre Preise, Lieferungen und Rechnungen. 14 Tage gratis testen.
 - [Über SoOrder: die Schweizer Bestell-App für die Gastronomie](https://soorder.ch/de/a-propos): SoOrder ist eine Schweizer App aus Genf, betrieben von der Soclic Group Sàrl. Was sie macht, für wen, was sie kostet, in welchen Sprachen und wie Sie uns erreichen.
-- [App für Restaurants: bei allen Lieferanten bestellen](https://soorder.ch/de/restaurateurs): Eine App für alle Lieferanten Ihres Restaurants, auch für jene ohne Konto. CHF 29 pro Monat, 14 Tage gratis, ohne Bindung.
+- [Restaurant-App: bei allen Gastro-Lieferanten bestellen](https://soorder.ch/de/restaurateurs): Alle Ihre Gastronomie-Lieferanten in einer App, auch jene ohne Konto. CHF 29 pro Monat, 14 Tage gratis, ohne Bindung.
 - [Für Lieferanten: Restaurant-Bestellungen online](https://soorder.ch/de/fournisseurs): Bestellungen Ihrer Restaurants fertig geschrieben erhalten: Online-Katalog, Kundenpreise, Rüsten, Lieferung, QR-Rechnung. Ab CHF 99, ohne Kommission.
 - [Bestell-App für die Gastronomie: bei allen Lieferanten bestellen](https://soorder.ch/de/bestell-app-gastronomie): Die Schweizer Bestell-App für Restaurants, Cafés, Hotels und Kantinen: alle Lieferanten, Ihre Preise, eine Bestellung. CHF 29 pro Monat, 14 Tage gratis testen.
 - [Bestellsystem für Gastro-Lieferanten und Grosshändler Schweiz](https://soorder.ch/de/bestellsystem-gastro-lieferanten): Bestellsystem für Lebensmittel-Grosshändler, Metzgereien, Bäckereien und Getränkehändler: Online-Katalog, Kundenpreise, Rüsten, Touren, QR-Rechnung. Ab CHF 99.
@@ -147,8 +147,8 @@ SoOrder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genè
 - [Ordini ai fornitori per ristoranti in Svizzera](https://soorder.ch/it/): Ordinate da tutti i vostri fornitori con un’unica app: carne, verdura, pane, bevande. I vostri prezzi, consegne e fatture. 14 giorni gratuiti.
 - [SoOrder: l’app svizzera per gli acquisti dei ristoranti](https://soorder.ch/it/a-propos): SoOrder è un’app svizzera creata a Ginevra da Soclic Group Sàrl. Cosa fa, per chi, quanto costa, in quali lingue e come contattarci.
 - [Fornitori per ristoranti in Svizzera: la guida](https://soorder.ch/it/annuaire): Come trovare i fornitori per un ristorante in Svizzera: grossista o specialista, otto domande da fare, temperature alla consegna e come confrontare i prezzi.
-- [App per ordinare dai fornitori: per ristoranti, grotti e mense](https://soorder.ch/it/app-ordini-ristorante): App per ristoranti, alberghi, grotti, bar e mense in Ticino e in Svizzera: ordinare da tutti i fornitori della ristorazione in un’unica app, seguire le consegne e ritrovare le fatture.
-- [Sistema di ordini online per fornitori della ristorazione](https://soorder.ch/it/sistema-ordini-fornitori-ristorazione): Sistema di ordinazione online per grossisti della ristorazione, distributori di bevande, macellerie e fruttivendoli in Ticino e in Svizzera: i ristoranti ordinano da soli nel catalogo, con prezzi per cliente, orario limite ed esportazione per la contabilità.
+- [App per ordinare dai fornitori: per ristoranti, grotti e mense](https://soorder.ch/it/app-ordini-ristorante): App per ristoranti, hotel, bar e mense in Ticino e in Svizzera: ordinare da tutti i fornitori in un’unica app, seguire consegne e fatture.
+- [Sistema di ordini online per fornitori della ristorazione](https://soorder.ch/it/sistema-ordini-fornitori-ristorazione): Ordini online per grossisti, bevande, macellerie e fruttivendoli in Ticino e in Svizzera: i ristoranti ordinano dal catalogo, ai loro prezzi.
 - [Frutta e verdura di stagione in Svizzera: calendario](https://soorder.ch/it/calendrier-saison): Calendario di frutta e verdura di stagione in Svizzera, mese per mese: cosa si raccoglie e cosa viene dalle scorte. Una tabella chiara.
 
 ### English
@@ -216,7 +216,7 @@ SoOrder est exploité par Soclic Group Sàrl, Rue de la Navigation 1, 1201 Genè
 
 ### Pour les marques
 
-- [Espace marque : vos articles mis en avant auprès des restaurants](https://soorder.ch/marques): Brasseurs, fabricants de boissons et de produits alimentaires : campagnes « Sponsorisé par » auprès des restaurants qui commandent sur SoOrder, par zone, et rapport de marché anonyme. Crédits par carte ou TWINT, sans abonnement.
+- [Espace marque : vos articles mis en avant auprès des restaurants](https://soorder.ch/marques): Fabricants et brasseurs : mettez vos articles en avant auprès des restaurants qui commandent sur SoOrder, par zone. Carte ou TWINT, sans abonnement.
 
 ### Programmes
 

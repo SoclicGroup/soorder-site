@@ -3,7 +3,7 @@
 MARQUES = {
 'fr': {
   'title': 'Espace marque : vos articles mis en avant auprès des restaurants',
-  'desc': 'Brasseurs, fabricants de boissons et de produits alimentaires : campagnes « Sponsorisé par » auprès des restaurants qui commandent sur SoOrder, par zone, et rapport de marché anonyme. Crédits par carte ou TWINT, sans abonnement.',
+  'desc': 'Fabricants et brasseurs : mettez vos articles en avant auprès des restaurants qui commandent sur SoOrder, par zone. Carte ou TWINT, sans abonnement.',
   'h1': 'Faites connaître vos articles aux restaurants qui commandent',
   'intro': 'Brasseurs, fabricants de boissons et de produits alimentaires : vos articles sont vendus par des fournisseurs sur SoOrder. Avec l’espace marque, vous les mettez en avant dans l’application des restaurants des régions de votre choix, et vous suivez ce qui se vend. Sans abonnement : vous payez en crédits ce que vous utilisez.',
   'feats': [
@@ -33,7 +33,7 @@ MARQUES = {
 },
 'de': {
   'title': 'Markenbereich: Ihre Artikel bei Restaurants hervorheben',
-  'desc': 'Brauereien, Getränke- und Lebensmittelhersteller: Kampagnen «Gesponsert von» bei den Restaurants, die auf SoOrder bestellen, nach Region, und anonymer Marktbericht. Credits per Karte oder TWINT, ohne Abonnement.',
+  'desc': 'Für Brauereien und Hersteller: Werben Sie nach Region bei den Restaurants, die auf SoOrder bestellen. Per Karte oder TWINT, ohne Abonnement.',
   'h1': 'Machen Sie Ihre Artikel bei den bestellenden Restaurants bekannt',
   'intro': 'Brauereien, Getränke- und Lebensmittelhersteller: Ihre Artikel werden von Lieferanten auf SoOrder verkauft. Mit dem Markenbereich heben Sie sie in der App der Restaurants in den Regionen Ihrer Wahl hervor und verfolgen, was sich verkauft. Ohne Abonnement: Sie bezahlen mit Credits, was Sie nutzen.',
   'feats': [
@@ -63,7 +63,7 @@ MARQUES = {
 },
 'it': {
   'title': 'Spazio marchio: i vostri articoli in evidenza presso i ristoranti',
-  'desc': 'Birrifici, produttori di bevande e di prodotti alimentari: campagne «Sponsorizzato da» presso i ristoranti che ordinano su SoOrder, per zona, e rapporto di mercato anonimo. Crediti con carta o TWINT, senza abbonamento.',
+  'desc': 'Birrifici e produttori: i vostri articoli in evidenza presso i ristoranti che ordinano su SoOrder, per zona. Con carta o TWINT, senza abbonamento.',
   'h1': 'Fate conoscere i vostri articoli ai ristoranti che ordinano',
   'intro': 'Birrifici, produttori di bevande e di prodotti alimentari: i vostri articoli sono venduti da fornitori su SoOrder. Con lo spazio marchio li mettete in evidenza nell’app dei ristoranti delle regioni che scegliete e seguite ciò che si vende. Senza abbonamento: pagate in crediti ciò che usate.',
   'feats': [
@@ -126,7 +126,7 @@ MARQUES = {
 # Portugais et espagnol : (français, portugais, espagnol), une ligne par texte de la page
 MARQUES_PTES = [
   ('Espace marque : vos articles mis en avant auprès des restaurants', 'Espaço de marca: os seus artigos em destaque junto dos restaurantes', 'Espacio de marca: sus artículos destacados ante los restaurantes'),
-  ('Brasseurs, fabricants de boissons et de produits alimentaires : campagnes « Sponsorisé par » auprès des restaurants qui commandent sur SoOrder, par zone, et rapport de marché anonyme. Crédits par carte ou TWINT, sans abonnement.',
+  ('Fabricants et brasseurs : mettez vos articles en avant auprès des restaurants qui commandent sur SoOrder, par zone. Carte ou TWINT, sans abonnement.',
    'Cervejeiras, fabricantes de bebidas e de produtos alimentares: campanhas «Patrocinado por» junto dos restaurantes que encomendam na SoOrder, por zona, e relatório de mercado anónimo. Créditos por cartão ou TWINT, sem subscrição.',
    'Cerveceras, fabricantes de bebidas y de productos alimentarios: campañas «Patrocinado por» ante los restaurantes que piden en SoOrder, por zona, e informe de mercado anónimo. Créditos con tarjeta o TWINT, sin suscripción.'),
   ('Faites connaître vos articles aux restaurants qui commandent', 'Dê a conhecer os seus artigos aos restaurantes que encomendam', 'Dé a conocer sus artículos a los restaurantes que hacen pedidos'),

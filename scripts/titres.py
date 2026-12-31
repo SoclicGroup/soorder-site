@@ -15,7 +15,7 @@ T = {
   'es': ('Pedidos a proveedores para restaurantes en Suiza | SoOrder', 'Pida a todos sus proveedores desde una sola app: carne, verdura, pan, bebidas. Sus precios, entregas y facturas. 14 días gratis.')},
  'restaurateurs': {
   'fr': ('Application pour commander chez ses fournisseurs | SoOrder', 'L’app des restaurants pour commander chez tous leurs fournisseurs, même ceux qui ne l’utilisent pas. CHF 29 par mois, 14 jours gratuits, sans engagement.'),
-  'de': ('App für Restaurants: bei allen Lieferanten bestellen | SoOrder', 'Eine App für alle Lieferanten Ihres Restaurants, auch für jene ohne Konto. CHF 29 pro Monat, 14 Tage gratis, ohne Bindung.'),
+  'de': ('Restaurant-App: bei allen Gastro-Lieferanten bestellen | SoOrder', 'Alle Ihre Gastronomie-Lieferanten in einer App, auch jene ohne Konto. CHF 29 pro Monat, 14 Tage gratis, ohne Bindung.'),
   'it': ('App per ristoranti: ordinare da tutti i fornitori | SoOrder', 'Un’unica app per tutti i fornitori del vostro ristorante, anche quelli senza account. CHF 29 al mese, 14 giorni gratuiti, senza impegno.'),
   'en': ('App for restaurants: order from every supplier | SoOrder', 'One app for all your restaurant’s suppliers, even those without an account. CHF 29 per month, 14 days free, no commitment.'),
   'pt': ('App para restaurantes: encomendar a todos os fornecedores | SoOrder', 'Uma só app para todos os fornecedores do seu restaurante, mesmo os que não têm conta. CHF 29 por mês, 14 dias grátis, sem compromisso.'),

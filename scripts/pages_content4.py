@@ -268,7 +268,7 @@ INTEG = {
   'missing_h': 'Ihre Software ist nicht dabei?', 'missing_p': 'Schreiben Sie uns ihren Namen: Wenn sie einen Webhook oder eine API akzeptiert, lässt sie sich fast immer anschliessen.',
   'mail': 'Schreiben Sie uns', 'foot': 'Integrationen und API'},
  'it': {'title': 'Integrazioni e API', 'h1': 'Integrazioni: SoOrder con gli altri vostri software',
-  'desc': 'Webhook firmato, API per il vostro gestionale, Make e Zapier, pagamento con carta, esportazione contabile per Bexio o Banana: come SoOrder si collega agli strumenti di un fornitore.',
+  'desc': 'Webhook firmato, API, Make e Zapier, pagamento con carta, esportazione per Bexio o Banana: come SoOrder si collega agli strumenti di un fornitore.',
   'intro': 'SoOrder prende gli ordini. Gli altri vostri software mantengono il loro ruolo: contabilità, magazzino, fatturazione. Ecco cosa si collega oggi, e come.',
   'items': [('Esportazione contabile', 'Il giornale delle vendite si esporta in CSV, per mese o per trimestre: si importa in Bexio come registrazioni, si apre in Banana o si riprende in Excel.'),
             ('Webhook firmato', 'Per Abacus, Winbiz o un software interno: ogni ordine confermato parte in JSON verso l’indirizzo che scegliete, firmato con una chiave segreta. In caso di errore, SoOrder riprova per due giorni.'),

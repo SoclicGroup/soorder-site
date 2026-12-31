@@ -247,7 +247,7 @@ for f in PAGES:
 # --- 2 bis. Fiche entreprise pour Google et les assistants IA, sur l'accueil de chaque langue ---
 ORGCFG = json.loads(rd(os.path.join(DATA, 'org.json'))) if os.path.exists(os.path.join(DATA, 'org.json')) else {}
 ORG_FULL = {
-  '@type': 'Organization', '@id': SITE + '/#organization', 'name': 'SoOrder', 'alternateName': 'So Order', 'legalName': 'Soclic Group Sàrl', 'url': SITE + '/',
+  '@type': 'Organization', '@id': SITE + '/#organization', 'name': 'SoOrder', 'alternateName': ['So Order', 'Sorder'], 'legalName': 'Soclic Group Sàrl', 'url': SITE + '/',
   'logo': {'@type': 'ImageObject', 'url': SITE + '/assets/logo-carre.png', 'width': 512, 'height': 512}, 'image': SITE + '/assets/og-soorder.jpg',
   'description': 'Application suisse de commande B2B : les restaurants commandent chez tous leurs fournisseurs dans une seule application, les fournisseurs reçoivent, préparent, livrent et facturent ces commandes.',
   'taxID': 'CHE-430.016.769', 'identifier': {'@type': 'PropertyValue', 'propertyID': 'CH-UID', 'value': 'CHE-430.016.769'},
@@ -289,7 +289,7 @@ for l in ('fr', 'de', 'it', 'en', 'pt', 'es'):
     for i, x in enumerate(g):
       if x.get('@type') == 'Organization':
         g[i] = {**x, **ORG_FULL}; done = True
-      if x.get('@type') == 'WebSite': g[i] = {**x, 'inLanguage': TOUTES, 'alternateName': ['So Order', 'soorder.ch']}
+      if x.get('@type') == 'WebSite': g[i] = {**x, 'inLanguage': TOUTES, 'alternateName': ['So Order', 'Sorder', 'soorder.ch']}
       if x.get('@type') == 'WebPage': g[i] = {**x, 'name': titre, 'description': desc, 'about': {'@id': SITE + '/#app'}}
       if x.get('@type') == 'SoftwareApplication': g[i] = fiche_app(l, desc); app = True
     if '@graph' in d: d['@graph'] = g
@@ -298,7 +298,7 @@ for l in ('fr', 'de', 'it', 'en', 'pt', 'es'):
   s = re.sub(r'(<script type="application/ld\+json"(?: data-gen="(?:org|ld)")?>)(.*?)</script>', upd, s, flags=re.S)
   if not done or not app:
     s = re.sub(r'<script type="application/ld\+json" data-gen="org">.*?</script>\n?', '', s, flags=re.S)
-    s = s.replace('</head>', '<script type="application/ld+json" data-gen="org">' + json.dumps({'@context': 'https://schema.org', '@graph': ([] if done and 'data-gen="org"' not in o else [ORG_FULL, {'@type': 'WebSite', '@id': SITE + '/#website', 'url': SITE + '/', 'name': 'SoOrder', 'alternateName': ['So Order', 'soorder.ch'], 'inLanguage': TOUTES, 'publisher': {'@id': SITE + '/#organization'}}]) + ([] if app else [fiche_app(l, desc)])}, ensure_ascii=False).replace('</', '<\\/') + '</script>\n</head>', 1)
+    s = s.replace('</head>', '<script type="application/ld+json" data-gen="org">' + json.dumps({'@context': 'https://schema.org', '@graph': ([] if done and 'data-gen="org"' not in o else [ORG_FULL, {'@type': 'WebSite', '@id': SITE + '/#website', 'url': SITE + '/', 'name': 'SoOrder', 'alternateName': ['So Order', 'Sorder', 'soorder.ch'], 'inLanguage': TOUTES, 'publisher': {'@id': SITE + '/#organization'}}]) + ([] if app else [fiche_app(l, desc)])}, ensure_ascii=False).replace('</', '<\\/') + '</script>\n</head>', 1)
   if s != o: wr(f, s)
 print('fiche entreprise : accueil des 6 langues')
 
